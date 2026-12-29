@@ -1,5 +1,385 @@
 [
   {
+    "titulo_interno": "Ferramentas online essenciais para designers",
+    "categoria": "Web Design",
+    "formato": "Carrossel",
+    "gancho_capa": "Pare de sofrer com ferramentas ultrapassadas!",
+    "roteiro": [
+      {
+        "parte": "Slide 1 (Capa)",
+        "texto": "Ferramentas online que todo designer precisa conhecer hoje.",
+        "visual": "Mockup flutuante de um navegador moderno exibindo ferramentas de design com fundo escuro e tipografia bold."
+      },
+      {
+        "parte": "Slide 2",
+        "texto": "O mercado está cada vez mais competitivo. Quem não otimiza o fluxo de trabalho, fica para trás.",
+        "visual": "Gráficos abstratos em tom de neon mostrando produtividade e velocidade."
+      },
+      {
+        "parte": "Slide 3",
+        "texto": "A dependência de ferramentas online avançadas deixou de ser um diferencial e virou obrigação para criar com agilidade.",
+        "visual": "Interface abstrata de um software moderno em nuvem na tela de um monitor."
+      },
+      {
+        "parte": "Slide 4",
+        "texto": "Economize tempo em tarefas repetitivas e foque no que realmente importa: a estratégia e a criatividade.",
+        "visual": "Ícones minimalistas representando foco, velocidade e criatividade em grid alinhado."
+      },
+      {
+        "parte": "Slide 5",
+        "texto": "Quer conhecer a lista completa? Acesse o link na BIO ou confira o artigo completo no Design Culture.",
+        "visual": "Call to action limpo com seta indicando a direção do perfil, estilo dark mode."
+      }
+    ],
+    "legenda": "O mercado de design gráfico está cada vez mais competitivo.\n\nHoje em dia, depender apenas dos softwares tradicionais pode deixar o seu fluxo de trabalho lento.\n\nOs profissionais que estão se destacando usam ferramentas online avançadas para ganhar tempo, testar conceitos rapidamente e entregar projetos de alto nível com mais agilidade.\n\nQuer saber quais são as ferramentas essenciais que não podem faltar no seu dia a dia?\n\n🔗 O link completo da matéria original do Design Culture está nos meus Stories e Destaques.\n\nComenta aqui embaixo: qual ferramenta online você não vive sem?\n\n#designgrafico #produtividade #designers #webdesign #ferramentas #dicasdedesign",
+    "hashtags": "#designgrafico #produtividade #designers #webdesign #ferramentas #dicasdedesign",
+    "id": "rs-a8c59a7bdb",
+    "fonte": "Design Culture (BR)",
+    "link_original": "https://designculture.com.br/ferramentas-online-que-todo-designer-grafico-deve-conhecer-e-usar/",
+    "imagem_ref": "",
+    "criado_em": "2026-12-29 23:03 UTC"
+  },
+  {
+    "titulo_interno": "Análise de Rebranding 2026: 15 marcas que mudaram",
+    "categoria": "Branding & Marcas",
+    "formato": "Carrossel",
+    "gancho_capa": "O que mudou nas marcas em 2026?",
+    "roteiro": [
+      {
+        "parte": "Slide 1 (Capa)",
+        "texto": "O que mudou no visual das maiores marcas em 2026?",
+        "visual": "Fundo escuro moderno com tipografia bold em destaque, exibindo os logotipos borrados da Coca-Cola e da Caixa ao fundo."
+      },
+      {
+        "parte": "Slide 2",
+        "texto": "O ano de 2026 já começou movimentado para o design. Grandes marcas atualizaram suas identidades visuais.",
+        "visual": "Layout limpo com grid mostrando ícones minimalistas de empresas e uma tag destacando 'Rebranding 2026'."
+      },
+      {
+        "parte": "Slide 3",
+        "texto": "Da Caixa à Coca-Cola: ao todo, 15 empresas de peso passaram por processos recentes de rebranding.",
+        "visual": "Mockup dividido mostrando duas telas de dispositivos com aplicações de marcas famosas em transição."
+      },
+      {
+        "parte": "Slide 4",
+        "texto": "O foco dos projetos: simplificação, adaptação para o digital e resgate de essência com um toque moderno.",
+        "visual": "Gráfico simples de antes e depois abstrato, focando em linhas mais limpas e legibilidade em telas pequenas."
+      },
+      {
+        "parte": "Slide 5",
+        "texto": "Quer ver a lista completa com o que mudou, o que ficou e quem assina cada projeto?",
+        "visual": "Print estilizado da matéria do Designerd Notícias com seta indicativa para a legenda."
+      }
+    ],
+    "legenda": "O mercado de branding não para. Só em 2026, 15 marcas de peso — incluindo nomes como Caixa e Coca-Cola — já atualizaram suas identidades visuais.\n\nA grande tônica desses projetos? Simplificação, foco total no digital e adaptação para telas menores, sem perder a essência que o público já conhece.\n\nQuer conferir a lista completa com detalhes do que mudou e quem assina cada projeto? Acesse o link na minha bio ou nos Stories para ler a matéria completa no Designerd.\n\nQual dessas marcas você acha que precisava mesmo de uma mudança? Comenta aqui embaixo. 👇\n\n#branding #identidadevisual #designgrafico #webdesign #rebranding #direcaodearte",
+    "hashtags": "#branding #identidadevisual #designgrafico #webdesign #rebranding #direcaodearte",
+    "id": "rs-931bf236fb",
+    "fonte": "Designerd Notícias (BR)",
+    "link_original": "https://www.designerd.com.br/noticias/rebranding-2026",
+    "imagem_ref": "https://media.designerd.com.br/rebrand-2026-capa-corte-lossless.webp",
+    "criado_em": "2026-12-29 23:03 UTC"
+  },
+  {
+    "titulo_interno": "Calendários na Agenda com CorelDRAW",
+    "categoria": "Illustrator",
+    "formato": "Carrossel",
+    "gancho_capa": "Automatize calendários nas agendas no CorelDRAW",
+    "roteiro": [
+      {
+        "parte": "Slide 1 (Capa)",
+        "texto": "Como inserir calendários nas páginas da agenda com o CorelDRAW",
+        "visual": "Mockup de uma agenda aberta na mesa ao lado de um monitor exibindo o CorelDRAW 2026."
+      },
+      {
+        "parte": "Slide 2",
+        "texto": "O problema clássico: criar centenas de páginas de agenda manualmente é inviável e gera erros de alinhamento.",
+        "visual": "Tela dividida mostrando pilhas de papéis de um lado e um ícone de erro digital do outro."
+      },
+      {
+        "parte": "Slide 3",
+        "texto": "A solução: use a Impressão Mesclada (dados variáveis) do CorelDRAW 2026 para automatizar o processo.",
+        "visual": "Print limpo da ferramenta de impressão mesclada destacada na interface do CorelDRAW."
+      },
+      {
+        "parte": "Slide 4",
+        "texto": "Passo 1: Prepare sua planilha com os dados dos meses e dias correspondentes a cada página.",
+        "visual": "Exemplo visual de uma tabela simples formatada para importação."
+      },
+      {
+        "parte": "Slide 5",
+        "texto": "Passo 2: Vincule os campos de texto variáveis no documento mestre da sua agenda.",
+        "visual": "Indicadores visuais apontando para os campos de mesclagem na área de trabalho do software."
+      },
+      {
+        "parte": "Slide 6",
+        "texto": "Passo 3: Execute a mesclagem e gere todas as páginas personalizadas em segundos.",
+        "visual": "Animação rápida ou sequência de telas mostrando o arquivo final sendo gerado."
+      },
+      {
+        "parte": "Slide 7",
+        "texto": "Gostou da dica? Salve este post para aplicar na sua próxima produção de agendas e compartilhe com um designer!",
+        "visual": "Tela final com ícones de salvar, curtir e compartilhar, além da logo do perfil."
+      }
+    ],
+    "legenda": "Cansado de montar agendas página por página de forma manual? 🥵\n\nNo CorelDRAW 2026, você pode usar o recurso de Impressão Mesclada (dados variáveis) para inserir calendários individuais e automatizar todo o processo de produção.\n\nIsso economiza horas de trabalho e evita erros manuais chatos na hora de fechar o arquivo para a gráfica.\n\nConta aqui nos comentários: você ainda faz agendas manualmente ou já usa automação?\n\nJá aproveita e salva este post para consultar quando for criar seu próximo projeto de papelaria! 📌",
+    "hashtags": "#coreldraw #coreldraw2026 #designgrafico #papelariapersonalizada #agendas #impressaomesclada #dicadesign",
+    "id": "rs-a164a09998",
+    "fonte": "Clube do Design (BR)",
+    "link_original": "https://clube.design/como-inserir-os-calendarios-nas-paginas-da-agenda-com-a-impressao-mesclada-do-coreldraw/",
+    "imagem_ref": "",
+    "criado_em": "2026-12-29 23:03 UTC"
+  },
+  {
+    "titulo_interno": "Fonte Gratuita Feita com 50 mil Letras",
+    "categoria": "Branding & Marcas",
+    "formato": "Carrossel",
+    "gancho_capa": "Uma fonte gratuita feita por 50.000 pessoas!",
+    "roteiro": [
+      {
+        "parte": "Slide 1 (Capa)",
+        "texto": "Uma fonte gratuita feita por 50.000 pessoas!",
+        "visual": "Mockup tipográfico moderno mostrando a palavra 'Community Sans' em destaque sobre fundo escuro."
+      },
+      {
+        "parte": "Slide 2",
+        "texto": "O projeto se chama Community Sans. O objetivo é simples: criar uma tipografia que seja a média exata da caligrafia humana.",
+        "visual": "Tela dividida mostrando vários rabiscos de caligrafia diferentes se fundindo em um vetor limpo."
+      },
+      {
+        "parte": "Slide 3",
+        "texto": "Mais de 50.000 pessoas contribuíram enviando amostras de sua própria escrita à mão para compor a base do projeto.",
+        "visual": "Infográfico minimalista destacando o número '50.000' com ícones de pessoas."
+      },
+      {
+        "parte": "Slide 4",
+        "texto": "O mais legal: você ainda pode participar. A comunidade pode votar em quais formas de letras vão realmente entrar na versão final.",
+        "visual": "Print estilizado de uma interface de votação ou seleção de glifos tipográficos."
+      },
+      {
+        "parte": "Slide 5",
+        "texto": "Quer testar, votar ou baixar assim que estiver pronta? Acesse o site oficial do projeto e participe.",
+        "visual": "Call to action na tela com um balão indicando o link na bio ou nos Stories."
+      }
+    ],
+    "legenda": "Já imaginou usar uma fonte que carrega a escrita de 50 mil pessoas diferentes?\n\nO projeto Community Sans coletou amostras de caligrafia de dezenas de milhares de pessoas para criar uma tipografia que representa a média da escrita humana.\n\nO melhor de tudo é que o projeto é colaborativo e gratuito. Você ainda pode entrar na plataforma e votar em quais variações de letras devem compor a versão final da fonte.\n\n🔗 Quer conferir como ficou e participar das votações? O link original está nos meus Stories hoje!\n\nConta aqui nos comentários: você usaria uma fonte colaborativa nos seus projetos de identidade visual?",
+    "hashtags": "#branding #identidadevisual #designgrafico #tipografia #communitysans #fontesgratuitas #designers",
+    "id": "rs-c681007a5f",
+    "fonte": "Creative Bloq",
+    "link_original": "https://www.creativebloq.com/news/50-000-people-helped-make-a-free-font-that-takes-the-average-of-their-handwriting",
+    "imagem_ref": "https://cdn.mos.cms.futurecdn.net/adkCJRqnaiHXePPm2wEfuf-1920-80.jpg",
+    "criado_em": "2026-12-29 23:03 UTC"
+  },
+  {
+    "titulo_interno": "Prazo Estendido Dieline Awards 2027",
+    "categoria": "Branding & Marcas",
+    "formato": "Carrossel",
+    "gancho_capa": "Prazo prorrogado para o Dieline Awards 2027!",
+    "roteiro": [
+      {
+        "parte": "Slide 1 (Capa)",
+        "texto": "Prazo prorrogado para o Dieline Awards 2027!",
+        "visual": "Design minimalista e elegante destacando a tipografia 'DIELINE AWARDS 2027' com fundo escuro e detalhes em dourado."
+      },
+      {
+        "parte": "Slide 2",
+        "texto": "A organização anunciou que a tarifa de inverno (Winter Rate) agora vai até o dia 8 de janeiro de 2027.",
+        "visual": "Gráfico limpo destacando a data limite: 8 de janeiro de 2027, às 23h59 PT."
+      },
+      {
+        "parte": "Slide 3",
+        "texto": "Essa é a sua chance de inscrever seus projetos de design de embalagem em uma das maiores premiações globais da área.",
+        "visual": "Mockup flutuante de uma embalagem sofisticada e moderna."
+      },
+      {
+        "parte": "Slide 4",
+        "texto": "O Dieline Awards celebra o design de embalagens de consumo e reimagina o futuro das marcas através de embalagens sustentáveis e inovadoras.",
+        "visual": "Imagens em grid mostrando detalhes de embalagens premiadas."
+      },
+      {
+        "parte": "Slide 5",
+        "texto": "Aproveite a extensão do prazo para finalizar sua submissão. O link com todos os detalhes está na bio.",
+        "visual": "Tela final com chamada para ação clara e estética profissional."
+      }
+    ],
+    "legenda": "Ainda dá tempo de garantir sua inscrição no Dieline Awards 2027!\n\nO prazo com a tarifa de inverno (Winter Rate) foi estendido até a próxima sexta-feira, 8 de janeiro de 2027, às 23h59 PT.\n\nSe você trabalha com design de embalagens e quer ver seu projeto reconhecido globalmente, essa é a hora de ajustar os últimos detalhes do case e enviar.\n\n🔗 Acesse o link na minha bio para conferir as categorias e submeter seu projeto.\n\nJá conhecia ou vai inscrever algum trabalho nesta edição? Conta aqui nos comentários! 👇",
+    "hashtags": "#branding #identidadevisual #designgrafico #dielineawards #embalagens #designemdebalagens #packagingdesign",
+    "id": "rs-eb6c433feb",
+    "fonte": "The Dieline",
+    "link_original": "https://thedieline.com/dieline-awards-2027-winter-rate-extended-january-8/",
+    "imagem_ref": "https://thedieline.com/wp-content/uploads/2026/12/DA27-JAN8-blog-its-not-too-late-jin-jin.jpg",
+    "criado_em": "2026-12-29 23:03 UTC"
+  },
+  {
+    "titulo_interno": "Análise de Branding: Casa Macha por Saint-Urbain",
+    "categoria": "Branding & Marcas",
+    "formato": "Carrossel",
+    "gancho_capa": "Tipografia derretida e identidade visual bizarra e genial",
+    "roteiro": [
+      {
+        "parte": "Slide 1 (Capa)",
+        "texto": "Tipografia derretida e identidade visual bizarra e genial",
+        "visual": "Mockup estilizado da embalagem de molho da Casa Macha com fundo texturizado e cores contrastantes"
+      },
+      {
+        "parte": "Slide 2",
+        "texto": "A agência Saint-Urbain (responsável por marcas como Masani Pizza) atacou novamente com a identidade da Casa Macha.",
+        "visual": "Tela dividida mostrando elementos do projeto gráfico e tipografia personalizada"
+      },
+      {
+        "parte": "Slide 3",
+        "texto": "O projeto aposta em uma estética 'mildly unhinged' (levemente desconsertada): bela, intrigante e muito estranha.",
+        "visual": "Close-up nos detalhes gráficos excêntricos e ilustrações da marca"
+      },
+      {
+        "parte": "Slide 4",
+        "texto": "O destaque vai para a tipografia 'gloopy' (com aspecto escorrendo/derretido) e para o charmoso 'goat sucker' (chupador de cabras).",
+        "visual": "Daque em destaque para a letra tipográfica fluida e o mascote do projeto"
+      },
+      {
+        "parte": "Slide 5",
+        "texto": "É a prova de que fugir do óbvio e abraçar o esquisito cria memórias visuais fortes no design de embalagens.",
+        "visual": "Grid mostrando diferentes aplicações da identidade visual em produtos"
+      },
+      {
+        "parte": "Slide 6",
+        "texto": "O que você acha de identidades visuais mais ousadas e fora do padrão corporativo? Salve este post e comente abaixo!",
+        "visual": "Tela final com chamada para ação, ícones de salvar e compartilhar"
+      }
+    ],
+    "legenda": "Quando a gente acha que já viu de tudo no design de embalagens, a agência Saint-Urbain lança a identidade visual da Casa Macha. 🌶️✨\n\nMisturando tipografias com aspecto escorrendo ('gloopy'), elementos gráficos excêntricos e um mascote inspirado no famoso 'chupador de cabras', o projeto foge totalmente do óbvio e entrega uma estética bela, intrigante e levemente bizarra.\n\nÉ o tipo de trabalho que prova como o design ousado e fora da curva consegue capturar a atenção de imediato no PDV.\n\n💬 Me conta nos comentários: você teria coragem de apresentar um conceito tão diferentão para um cliente tradicional?\n\n🔗 Vi lá no BP&O.\n\n#branding #identidadevisual #designgrafico #embalagens #packagingdesign #samsena",
+    "hashtags": "#branding #identidadevisual #designgrafico #embalagens #packagingdesign",
+    "id": "rs-f3a5052f96",
+    "fonte": "BP&O",
+    "link_original": "https://bpando.org/2026/12/22/saint-urbain-casa-macha-salsa/",
+    "imagem_ref": "https://bpando.org/wp-content/uploads/casa-macha-saint-urbain-brand-identity-design-bpo-review-wordmark-logo-1024x576.avif",
+    "criado_em": "2026-12-29 23:04 UTC"
+  },
+  {
+    "titulo_interno": "Análise Masani Pizza por Saint-Urbain",
+    "categoria": "Branding & Marcas",
+    "formato": "Carrossel",
+    "gancho_capa": "Identidade visual impecável para pizzaria de NY",
+    "roteiro": [
+      {
+        "parte": "Slide 1 (Capa)",
+        "texto": "Identidade visual: Masani Pizza por Saint-Urbain",
+        "visual": "Mockup elegante de embalagem de pizza da Masani em fundo neutro"
+      },
+      {
+        "parte": "Slide 2",
+        "texto": "O escritório Saint-Urbain, baseado em Nova York, assina o projeto de branding da Masani Pizza.",
+        "visual": "Imagens da identidade aplicada em materiais de papelaria e menus"
+      },
+      {
+        "parte": "Slide 3",
+        "texto": "O projeto equilibra tradição e modernidade, refletindo a essência da marca no mercado norte-americano.",
+        "visual": "Detalhes tipográficos e elementos gráficos da identidade visual"
+      },
+      {
+        "parte": "Slide 4",
+        "texto": "A escolha de cores e tipografia cria uma presença de marca marcante e memorável no ponto de contato com o cliente.",
+        "visual": "Close nas aplicações da marca em sinalizações e caixas"
+      },
+      {
+        "parte": "Slide 5",
+        "texto": "O que você achou desse projeto? Salve para se inspirar e comente aqui embaixo!",
+        "visual": "Tela final com chamada para ação e branding sutil de @samsena.designer"
+      }
+    ],
+    "legenda": "Já viu essa identidade visual por aí?\n\nO escritório Saint-Urbain, de Nova York, desenvolveu o projeto de branding para a Masani Pizza. Um trabalho que une estética marcante, tipografia forte e aplicações impecáveis.\n\nO design de embalagens e pontos de contato eleva a experiência da marca no mercado.\n\nO que achou do resultado? Conta aqui nos comentários!\n\n#branding #identidadevisual #designgrafico #sainturbain #masanipizza",
+    "hashtags": "#branding #identidadevisual #designgrafico #embalagem #designers",
+    "id": "rs-b64fe7052b",
+    "fonte": "Identity Designed",
+    "link_original": "https://identitydesigned.com/masani-pizza/",
+    "imagem_ref": "https://identitydesigned.com/wp-content/uploads/2026/11/22-Masani-St-Urbain-Sketch.jpg",
+    "criado_em": "2026-12-29 23:04 UTC"
+  },
+  {
+    "titulo_interno": "Symbools: O acervo definitivo de marcas em SVG",
+    "categoria": "Branding & Marcas",
+    "formato": "Carrossel",
+    "gancho_capa": "O melhor arquivo secreto para designers gráficos",
+    "roteiro": [
+      {
+        "parte": "Slide 1 (Capa)",
+        "texto": "O melhor arquivo secreto para designers gráficos",
+        "visual": "Fundo escuro minimalista com tipografia moderna em destaque e o logo do projeto Symbools em vetor."
+      },
+      {
+        "parte": "Slide 2",
+        "texto": "Acabou de ser lançado o 'symbools', um arquivo online incrível baseado na obra clássica 'Trademarks & Symbols' de Yasaburo Kuwayama.",
+        "visual": "Mockup de um livro de design clássico ao lado de uma tela de computador mostrando marcas vetorizadas."
+      },
+      {
+        "parte": "Slide 3",
+        "texto": "O site reúne dezenas de marcas históricas e atemporais, todas redesenhadas e traçadas manualmente em SVG limpo.",
+        "visual": "Tela dividida mostrando vários logotipos geométricos clássicos em alta resolução."
+      },
+      {
+        "parte": "Slide 4",
+        "texto": "Por que isso importa para o seu processo de branding? É a referência definitiva em síntese visual, geometria e grids aplicados.",
+        "visual": "Grades de construção (grid systems) sobrepostas a um logotipo clássico minimalista."
+      },
+      {
+        "parte": "Slide 5",
+        "texto": "Quer estudar como funcionavam as grandes identidades visuais antes do digital? Salve este post e acesse symbools para elevar suas referências.",
+        "visual": "Print da tela do site symbools destacando a interface limpa e organizada."
+      }
+    ],
+    "legenda": "Já ouviu falar do 'symbools'? 🔍\n\nAcabou de ser lançado um arquivo online incrível que traz todas as marcas do clássico livro 'Trademarks & Symbols', de Yasaburo Kuwayama, redesenhadas como SVGs limpos e perfeitos.\n\nPara quem trabalha com branding e identidade visual, ter acesso a essa biblioteca de referências históricas é ouro puro. Dá para estudar proporção, síntese e o design atemporal de marcas que moldaram nossa profissão.\n\n🔗 O link para acessar está na bio do Logo Design Love.\n\n💬 Você costuma estudar marcas clássicas nos seus projetos de identidade visual? Comenta aqui embaixo!\n\n#branding #identidadevisual #designgrafico #logodesign #referencia",
+    "hashtags": "#branding #identidadevisual #designgrafico #logodesign #logodesignlove #vetor #svg",
+    "id": "rs-dc7c81acff",
+    "fonte": "Logo Design Love",
+    "link_original": "https://www.logodesignlove.com/symbools",
+    "imagem_ref": "https://www.logodesignlove.com/wp-content/uploads/2026/10/symbools-02.jpg",
+    "criado_em": "2026-12-29 23:04 UTC"
+  },
+  {
+    "titulo_interno": "Análise Editorial FutureDeluxe X",
+    "categoria": "Branding & Marcas",
+    "formato": "Carrossel",
+    "gancho_capa": "Design editorial tátil na era digital",
+    "roteiro": [
+      {
+        "parte": "Slide 1 (Capa)",
+        "texto": "Design editorial tátil na era digital",
+        "visual": "Mockup realista de um livro de capa preta com acabamento editorial sofisticado sobre fundo escuro."
+      },
+      {
+        "parte": "Slide 2",
+        "texto": "A FutureDeluxe juntou 10 anos de trabalhos em movimento em um livro impresso monumental.",
+        "visual": "Foto close-up de páginas abrindo mostrando projetos visuais complexos e modernos."
+      },
+      {
+        "parte": "Slide 3",
+        "texto": "O projeto assinado pela filthymedia usou divisórias Coral Keaykolour e sobreposições translúcidas.",
+        "visual": "Detalhe macro mostrando o papel colorido texturizado e folhas translúcidas sobrepostas."
+      },
+      {
+        "parte": "Slide 4",
+        "texto": "O resultado une o digital de vanguarda com a fisicalidade e o tato do papel impresso.",
+        "visual": "Mão folheando o livro em um ambiente minimalista com iluminação dramática."
+      },
+      {
+        "parte": "Slide 5",
+        "texto": "O bom design impresso continua vivo e essencial para marcar uma década de história.",
+        "visual": "Visão superior do livro aberto destacando o grid editorial limpo e tipografia forte."
+      },
+      {
+        "parte": "Slide 6",
+        "texto": "O que você acha de misturar motion design com projetos impressos clássicos? Comente aqui embaixo.",
+        "visual": "Card com fundo sólido escuro e texto centralizado convidando para o comentário."
+      }
+    ],
+    "legenda": "Quando o digital encontra o papel. 📖\n\nA FutureDeluxe celebrou 10 anos de trabalhos em moving-image de um jeito que a gente ama por aqui: com um projeto editorial físico e impecável.\n\nAssinado pela filthymedia, o livro físico utilizou divisórias Coral Keaykolour, sobreposições translúcidas e cores com prova d'água (wet-proofed) para trazer uma experiência tátil única para um portfólio digital.\n\nÉ a prova de que o design impresso bem executado continua tendo um poder absurdo de valorizar uma marca.\n\nO que achou dessa fusão entre motion e impresso? Deixe sua opinião nos comentários!\n\n👇 Salve este post para se inspirar e compartilhe com aquele designer que ama editorial.",
+    "hashtags": "#branding #identidadevisual #designeditorial #designgrafico #editorialdesign #futuredeluxe #samsenadesigner",
+    "id": "rs-3f1b917476",
+    "fonte": "Abduzeedo",
+    "link_original": "https://abduzeedo.com/futuredeluxe-x-editorial-design-filthymedia/",
+    "imagem_ref": "https://cms.abduzeedo.com/sites/default/files/originals/hero_how-design-publication-moving-image-archive-filthymedia-brand-identity.jpg",
+    "criado_em": "2026-12-29 23:04 UTC"
+  },
+  {
     "titulo_interno": "Análise Topzera 2026",
     "categoria": "Branding & Marcas",
     "formato": "Carrossel",
