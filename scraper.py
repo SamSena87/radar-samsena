@@ -24,6 +24,11 @@ FONTES_RSS = [
     ("Designerd (BR)", "https://www.designerd.com.br/feed/"),
     ("Choco La Design (BR)", "https://chocoladesign.com/feed"),
     ("Clube do Design (BR)", "https://clubedodesign.com/feed/"),
+    ("Designerd Notícias (BR)", "https://www.designerd.com.br/noticias/feed/"),
+    ("Portal Publicitário - Comunicação (BR)", "https://portalpublicitario.com.br/categoria/comunicacao/feed/"),
+    ("Portal Publicitário - Publicidade (BR)", "https://portalpublicitario.com.br/categoria/publicidade/feed/"),
+    ("Portal Publicitário - Design (BR)", "https://portalpublicitario.com.br/categoria/design/feed/"),
+    ("Portal Publicitário - Redes Sociais (BR)", "https://portalpublicitario.com.br/categoria/redes-sociais/feed/"),
 
     # ---------- BRANDING, MARCAS, LOGOS & IDENTIDADE VISUAL ----------
     ("The Dieline", "https://thedieline.com/feed/"),
