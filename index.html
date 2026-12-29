@@ -145,6 +145,15 @@
       border-radius: 6px;
     }
 
+    .card-img {
+      width: 100%;
+      height: 156px;
+      object-fit: cover;
+      border-radius: 8px;
+      border: 1px solid var(--border);
+      background: var(--bg);
+    }
+
     .card h2 {
       font-size: 1.02rem;
       font-weight: 600;
@@ -242,6 +251,27 @@
       line-height: 1;
     }
 
+    .img-ref-wrap {
+      display: none;
+      flex-direction: column;
+      gap: 6px;
+    }
+
+    .img-ref-wrap img {
+      width: 100%;
+      max-height: 280px;
+      object-fit: cover;
+      border-radius: 10px;
+      border: 1px solid var(--border);
+      background: var(--bg);
+    }
+
+    .img-ref-wrap a {
+      font-size: 0.78rem;
+      color: #60a5fa;
+      text-decoration: none;
+    }
+
     .section-box {
       background: var(--bg);
       border: 1px solid var(--border);
@@ -328,6 +358,7 @@
 
     <div class="filters" id="filters">
       <button class="filter-btn active" data-filter="Todos">Todos</button>
+      <button class="filter-btn" data-filter="Branding & Marcas">Branding & Marcas</button>
       <button class="filter-btn" data-filter="Photoshop">Photoshop</button>
       <button class="filter-btn" data-filter="Illustrator">Illustrator</button>
       <button class="filter-btn" data-filter="Web Design">Web Design</button>
@@ -349,6 +380,11 @@
           <h2 id="mTitle" style="margin-top:4px;font-size:1.15rem;"></h2>
         </div>
         <button class="close-btn" id="closeModal" aria-label="Fechar">&times;</button>
+      </div>
+
+      <div class="img-ref-wrap" id="mImgWrap">
+        <img id="mImg" src="" alt="Referência visual" />
+        <a id="mImgLink" href="#" target="_blank" rel="noopener">Abrir imagem original em tamanho real ↗</a>
       </div>
 
       <div class="section-box">
@@ -414,12 +450,13 @@
         return;
       }
 
-      grid.innerHTML = filtered.map((item, idx) => `
+      grid.innerHTML = filtered.map(item => `
         <article class="card">
           <div class="card-top">
             <span class="tag-cat">${item.categoria || 'Design'}</span>
             <span class="tag-fmt">${item.formato || 'Post'}</span>
           </div>
+          ${item.imagem_ref ? `<img class="card-img" src="${item.imagem_ref}" alt="Referência" loading="lazy" onerror="this.style.display='none'">` : ''}
           <h2>${item.titulo_interno || 'Sem título'}</h2>
           <div class="hook">“${item.gancho_capa || ''}”</div>
           <div class="meta">
@@ -450,6 +487,15 @@
       document.getElementById('mLegenda').textContent = `${activeItem.legenda || ''}\n\n${activeItem.hashtags || ''}`.trim();
       document.getElementById('mFonte').textContent = `Fonte: ${activeItem.fonte || ''}`;
       document.getElementById('mLink').href = activeItem.link_original || '#';
+
+      const imgWrap = document.getElementById('mImgWrap');
+      if (activeItem.imagem_ref) {
+        document.getElementById('mImg').src = activeItem.imagem_ref;
+        document.getElementById('mImgLink').href = activeItem.imagem_ref;
+        imgWrap.style.display = 'flex';
+      } else {
+        imgWrap.style.display = 'none';
+      }
 
       const roteiroEl = document.getElementById('mRoteiro');
       roteiroEl.innerHTML = (activeItem.roteiro || []).map(s => `
