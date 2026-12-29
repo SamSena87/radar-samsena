@@ -1,5 +1,145 @@
 [
   {
+    "titulo_interno": "Rebranding Graze por Studio Nari",
+    "categoria": "Branding & Marcas",
+    "formato": "Carrossel",
+    "gancho_capa": "O novo design da gigante de snacks Graze",
+    "roteiro": [
+      {
+        "parte": "Slide 1 (Capa)",
+        "texto": "O novo design da gigante de snacks Graze",
+        "visual": "Mockup limpo e moderno da nova embalagem da Graze em fundo neutro"
+      },
+      {
+        "parte": "Slide 2",
+        "texto": "A marca Graze passou de um visual comum de supermercado para um posicionamento muito mais forte e direto no mercado.",
+        "visual": "Comparativo visual ou foto em close da nova identidade aplicada"
+      },
+      {
+        "parte": "Slide 3",
+        "texto": "Criado pelo Studio Nari, o projeto traz o conceito 'We Think. You Eat' — unindo inteligência na escolha do snack com praticidade.",
+        "visual": "Tipografia em destaque com a frase do conceito e elementos gráficos da marca"
+      },
+      {
+        "parte": "Slide 4",
+        "texto": "O foco foi se destacar nas prateleiras e nos caixas de autoatendimento, onde a decisão de compra acontece em segundos.",
+        "visual": "Detalhe da embalagem mostrando o uso estratégico de cores e hierarquia visual"
+      },
+      {
+        "parte": "Slide 5",
+        "texto": "Um exemplo claro de como simplificar a identidade visual pode elevar o valor percebido de um produto de consumo diário.",
+        "visual": "Grid mostrando diferentes produtos da linha com a nova identidade"
+      },
+      {
+        "parte": "Slide 6",
+        "texto": "O que você achou desse repositioning? Deixe sua opinião nos comentários e salve para inspirar seus projetos de branding.",
+        "visual": "Call to action limpo com ícones de curtir, comentar e salvar"
+      }
+    ],
+    "legenda": "A marca de snacks saudáveis Graze acaba de ganhar um rebranding impecável assinado pelo Studio Nari.\n\nCom o conceito 'We Think. You Eat', a nova identidade visual foi pensada estrategicamente para se destacar na correria do dia a dia e nos caixas de autoatendimento.\n\nMenos excessos, mais clareza, personalidade e força de prateleira.\n\nO que achou dessa evolução? Conta aqui nos comentários!\n\n#branding #identidadevisual #designgrafico #embalagem #packagingdesign",
+    "hashtags": "#branding #identidadevisual #designgrafico #packagingdesign #studionari #grands #samsenadesigner",
+    "id": "rs-586007508b",
+    "fonte": "BP&O",
+    "link_original": "https://bpando.org/2026/12/29/we-think-you-eat-studio-nari-snack-brand-graze/",
+    "imagem_ref": "https://bpando.org/wp-content/uploads/studio-nari-graze-brand-identity-design-bpo-review-packaging-1024x576.webp",
+    "criado_em": "2026-12-29 16:52 UTC"
+  },
+  {
+    "titulo_interno": "Testes de Acessibilidade: Manual vs Automatizado",
+    "categoria": "Web Design",
+    "formato": "Carrossel",
+    "gancho_capa": "Testes de acessibilidade: O que falhou no meu projeto?",
+    "roteiro": [
+      {
+        "parte": "Slide 1 (Capa)",
+        "texto": "Manual vs Automatizado: Onde cada teste de acessibilidade falhou comigo.",
+        "visual": "Fundo escuro moderno, tipografia bold em branco e amarelo, com ícones de código e lupas."
+      },
+      {
+        "parte": "Slide 2",
+        "texto": "Priorizar a acessibilidade beneficia todos: usuários com e sem deficiência, negócios e a comunidade. Mas como testar certo?",
+        "visual": "Layout limpo com texto centralizado e destaque visual na palavra 'todos'."
+      },
+      {
+        "parte": "Slide 3",
+        "texto": "O que os Testes Automatizados fazem bem: Varreduras rápidas, checagem de contraste básica, tags ALT ausentes e erros estruturais em escala.",
+        "visual": "Mockup simples de uma tela de código ou relatório de erros com marcações verdes."
+      },
+      {
+        "parte": "Slide 4",
+        "texto": "Onde o Automatizado FALHA: Ferramentas não sentem a experiência real. Elas aprovam um botão que tecnicamente existe, mas é impossível de usar na prática.",
+        "visual": "Gráfico de alerta ou ícone de falha em destaque sobre um fundo contrastante."
+      },
+      {
+        "parte": "Slide 5",
+        "texto": "O que os Testes Manuais resolvem: Navegação real por teclado, leitura lógica de leitores de tela e usabilidade humana genuína.",
+        "visual": "Ilustração minimalista de mãos usando um teclado ou navegando."
+      },
+      {
+        "parte": "Slide 6",
+        "texto": "A solução real: Combine os dois. Use a automação para varreduras rápidas e o teste manual para validar a experiência humana.",
+        "visual": "Dois blocos lado a lado se conectando: Automação + Manual = Acessibilidade Real."
+      },
+      {
+        "parte": "Slide 7",
+        "texto": "Já testou a acessibilidade dos seus sites hoje? Salve este post e aplique no seu próximo projeto.",
+        "visual": "Ícones de salvar e compartilhar em destaque com fundo amarelo."
+      }
+    ],
+    "legenda": "Acessibilidade não é opcional, é essencial.\n\nUm estudo recente publicado na Smashing Magazine trouxe uma discussão vital sobre testes de acessibilidade: confiar apenas em ferramentas automatizadas ou apenas em testes manuais deixa buracos críticos no seu projeto.\n\nEnquanto a automação ganha tempo checando contraste, tags e erros estruturais em escala, ela falha miseravelmente em entender a experiência real de uso.\n\nPor outro lado, o teste manual valida o que realmente importa: navegação por teclado e a fluidez para quem usa leitores de tela.\n\nA regra de ouro? Combine os dois.\n\n💡 Você já inclui testes manuais na entrega dos seus sites ou só roda extensões automáticas? Me conta nos comentários!\n\n👇 Já aproveita e compartilha esse post com aquele colega designer ou dev que precisa ver isso.",
+    "hashtags": "#webdesign #acessibilidade #designdigital #uxdesign #uiux #desenvolvimentoweb #samsenadesigner",
+    "id": "rs-fb7473d9be",
+    "fonte": "Smashing Magazine",
+    "link_original": "https://smashingmagazine.com/2026/12/manual-vs-automated-accessibility-testing/",
+    "imagem_ref": "http://files.smashing.media/articles/manual-vs-automated-accessibility-testing/manual-vs-automated-accessibility-testing.jpg",
+    "criado_em": "2026-12-29 16:52 UTC"
+  },
+  {
+    "titulo_interno": "Animações úteis vs poluição visual no Web Design",
+    "categoria": "Web Design",
+    "formato": "Carrossel",
+    "gancho_capa": "Animação no site: ajuda ou atrapalha?",
+    "roteiro": [
+      {
+        "parte": "Slide 1 (Capa)",
+        "texto": "Animação no site: ajuda ou atrapalha?",
+        "visual": "Fundo escuro moderno, tipografia bold amarela e branca, icone de play minimalista."
+      },
+      {
+        "parte": "Slide 2",
+        "texto": "Uma boa animação explica um produto em segundos. Uma ruim esconde ele embaixo de poluição visual.",
+        "visual": "Comparação dividida ao meio: um lado limpo e fluido, outro caótico com excesso de elementos se movendo."
+      },
+      {
+        "parte": "Slide 3",
+        "texto": "O Webdesigner Depot analisou 12 sites que usam movimento com um propósito real, focando na experiência do usuário.",
+        "visual": "Mockup de tela de computador mostrando um site moderno com transições suaves."
+      },
+      {
+        "parte": "Slide 4",
+        "texto": "O teste principal: o que acontece quando o usuário pede 'menos movimento'? (Os resultados foram mistos).",
+        "visual": "Print estilizado de uma configuração de acessibilidade ou botão de reduzir animações."
+      },
+      {
+        "parte": "Slide 5",
+        "texto": "Regra de ouro: Se a animação não guia o usuário ou explica o produto, ela é só ruído. Menos é mais.",
+        "visual": "Texto centralizado em destaque com elementos gráficos sutis de UI/UX."
+      },
+      {
+        "parte": "Slide 6",
+        "texto": "Quer criar sites que impressionam e funcionam de verdade? Comenta aqui embaixo qual sua maior dificuldade em animação web.",
+        "visual": "Card final com foto de perfil do Samuel Sena, arroba @samsena.designer e seta para os comentários."
+      }
+    ],
+    "legenda": "Animação na Web: propósito ou pura distração?\n\nEnquanto um movimento bem pensado explica um produto em segundos, o excesso de efeitos pode destruir a usabilidade do seu site.\n\nO Webdesigner Depot separou 12 exemplos de sites que usam o movimento a favor da experiência do usuário — e testaram até como eles lidam com quem prefere menos estímulos visuais.\n\nA regra é clara: se a animação não resolve um problema ou guia o olhar, ela é só ruído.\n\n👇 Qual foi o último site que você entrou que exagerou nas animações? Me conta nos comentários.\n\n#webdesign #uuxdesign #designdeproducao #experienciadousuario #webdesigner",
+    "hashtags": "#webdesign #uuxdesign #designdeproduto #experienciadousuario #webdesigner #samsenadesigner",
+    "id": "rs-e9d53485fe",
+    "fonte": "Webdesigner Depot",
+    "link_original": "https://webdesignerdepot.com/websites-with-motion-that-helps/?utm_source=rss&utm_medium=feed&utm_campaign=latest-stories",
+    "imagem_ref": "https://d3tamksjp7q04h.cloudfront.net/2026/12/17192500/cover-motion.jpg",
+    "criado_em": "2026-12-29 16:53 UTC"
+  },
+  {
     "titulo_interno": "Análise do Rebranding PHS 2026",
     "categoria": "Novidades",
     "formato": "Carrossel",
