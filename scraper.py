@@ -11,7 +11,7 @@ from google.genai import types
 ARQUIVO_JSON = "conteudos.json"
 MAX_HISTORICO = 30
 MAX_NOVOS_POR_EXECUCAO = 4
-MODELO_GEMINI = "gemini-2.5-flash"
+MODELO_GEMINI = "gemini-3.5-flash-lite"
 
 # Fontes gringas (RSS públicos e estáveis)
 FONTES_RSS = [
