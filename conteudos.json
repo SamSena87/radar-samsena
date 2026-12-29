@@ -1,5 +1,200 @@
 [
   {
+    "titulo_interno": "Análise B9 Grand Prix 2026",
+    "categoria": "Branding & Marcas",
+    "formato": "Carrossel",
+    "gancho_capa": "As melhores campanhas de design e criatividade do ano",
+    "roteiro": [
+      {
+        "parte": "Slide 1 (Capa)",
+        "texto": "As melhores campanhas do ano: B9 Grand Prix 2026",
+        "visual": "Fundo escuro moderno, tipografia bold em destaque com o título do carrossel."
+      },
+      {
+        "parte": "Slide 2",
+        "texto": "O B9 Grand Prix selecionou as 20 ideias mais criativas e relevantes do ano.",
+        "visual": "Layout limpo com elementos gráficos em tons de azul e branco, destacando o número 20."
+      },
+      {
+        "parte": "Slide 3",
+        "texto": "A seleção abrange duas frentes principais: projetos de destaque no Brasil e no cenário internacional.",
+        "visual": "Gráfico dividido em duas colunas: Brasil vs Internacional, com ícones minimalistas."
+      },
+      {
+        "parte": "Slide 4",
+        "texto": "O que esses cases têm em comum? Estratégia afiada, execução impecável e branding que gera impacto real.",
+        "visual": "Destaque tipográfico para as palavras: Estratégia, Execução e Impacto."
+      },
+      {
+        "parte": "Slide 5",
+        "texto": "Quer elevar o nível dos seus projetos? Estude referências que vão além do óbvio. Salve este post para conferir a lista completa!",
+        "visual": "Card final com botão simulado de salvar e CTA clara."
+      }
+    ],
+    "legenda": "O B9 Grand Prix divulgou a lista com as 20 ideias mais criativas e relevantes do ano nas categorias Brasil e Internacional.\n\nAnalisar campanhas premiadas é um dos melhores exercícios para quem trabalha com design, branding e publicidade. Não para copiar, mas para entender como grandes marcas resolvem problemas complexos.\n\nJá conferiu os vencedores desta edição? Conta aqui nos comentários qual campanha chamou mais a sua atenção.\n\n#b9grandprix #branding #designgrafico #criatividade #direcaodearte",
+    "hashtags": "#b9grandprix #branding #designgrafico #criatividade #direcaodearte #marketing",
+    "id": "rs-0567f3c1a7",
+    "fonte": "B9 (BR)",
+    "link_original": "https://www.b9.com.br/b9-grand-prix-2026-melhores-campanhas-ano/",
+    "imagem_ref": "https://storage.ghost.io/c/b8/a4/b8a4ba23-e08d-42f7-b459-b1bcab5b8867/content/images/2026/12/B9-Grand-Prix-2026-Capa.png",
+    "criado_em": "2026-12-29 17:25 UTC"
+  },
+  {
+    "titulo_interno": "LFM3 mais rápido em notebooks e celulares com DFlash2",
+    "categoria": "Ferramentas IA",
+    "formato": "Reels",
+    "gancho_capa": "IA até 4,5x mais rápida no seu notebook!",
+    "roteiro": [
+      {
+        "parte": "Cena 1 (0-3s)",
+        "texto": "A Hugging Face acabou de anunciar uma atualização massiva para modelos de IA local.",
+        "visual": "Print do blog da Hugging Face sobre o LFM3 e DFlash2 em tela dividida com um notebook."
+      },
+      {
+        "parte": "Cena 2 (3-7s)",
+        "texto": "Usando novos drafters chamados DFlash2, o LFM3 agora roda até 4,5 vezes mais rápido diretamente em laptops e celulares.",
+        "visual": "Gráfico de velocidade comparando a versão anterior com a nova com DFlash2."
+      },
+      {
+        "parte": "Cena 3 (7-12s)",
+        "texto": "Isso significa inferência local muito mais fluida, abrindo espaço para aplicações pesadas rodarem sem travar no seu próprio hardware.",
+        "visual": "Interface de código rodando um modelo localmente em um ambiente de desenvolvimento."
+      },
+      {
+        "parte": "Cena 4 (12-15s)",
+        "texto": "Quer testar? O link com todos os detalhes técnicos está no post do blog da Hugging Face. Já salva esse vídeo para não esquecer.",
+        "visual": "Close no rosto do Samuel Sena apontando para baixo onde estaria o link."
+      }
+    ],
+    "legenda": "A Hugging Face e a Liquid AI trouxeram uma novidade incrível para quem roda IA localmente.\n\nCom a introdução do DFlash2 drafters, o modelo LFM3 agora consegue ser até 4,5x mais rápido em notebooks e celulares.\n\nEssa otimização é um passo gigante para processamento local, reduzindo a dependência de nuvem para tarefas mais pesadas.\n\n🔗 Quer conferir os detalhes técnicos? Dá uma olhada no post oficial no blog da Hugging Face.\n\nComenta aqui embaixo: você já roda IA direto no seu hardware ou ainda depende 100% da nuvem?\n\n#inteligenciaartificial #huggingface #ia #tecnologia #desenvolvimento #samsenadesigner",
+    "hashtags": "#inteligenciaartificial #huggingface #ia #tecnologia #desenvolvimento #samsenadesigner",
+    "id": "rs-7d88de92a2",
+    "fonte": "Hugging Face Blog",
+    "link_original": "https://huggingface.co/blog/LiquidAI/lfm3-dflash2",
+    "imagem_ref": "",
+    "criado_em": "2026-12-29 17:25 UTC"
+  },
+  {
+    "titulo_interno": "Análise de Marca: Julia Bakery por Hey Studio",
+    "categoria": "Branding & Marcas",
+    "formato": "Carrossel",
+    "gancho_capa": "Tipografia feita à mão que transborda personalidade",
+    "roteiro": [
+      {
+        "parte": "Slide 1 (Capa)",
+        "texto": "Tipografia feita à mão que transborda personalidade",
+        "visual": "Mockup limpo destacando o logotipo da Julia em um ambiente de cafeteria moderna."
+      },
+      {
+        "parte": "Slide 2",
+        "texto": "O Projeto: A Julia é uma padaria artesanal e cafeteria localizada em Poblenou, Barcelona. Comida caseira e atenção aos detalhes no dia a dia.",
+        "visual": "Foto em grid mostrando detalhes do espaço físico e produtos da padaria em Barcelona."
+      },
+      {
+        "parte": "Slide 3",
+        "texto": "O Design: O Hey Studio desenvolveu um wordmark (logotipo tipográfico) totalmente sob medida para a marca.",
+        "visual": "Close no wordmark exclusivo da Julia, destacando as curvas e formas únicas das letras."
+      },
+      {
+        "parte": "Slide 4",
+        "texto": "Por que funciona? A tipografia bespoke (exclusiva) transmite o cuidado artesanal do produto antes mesmo do cliente provar o primeiro café.",
+        "visual": "Detalhe da aplicação da identidade visual em embalagens de papel kraft da padaria."
+      },
+      {
+        "parte": "Slide 5",
+        "texto": "Lição para designers: Quando o produto é feito à mão, a identidade visual precisa carregar essa mesma alma orgânica e autêntica.",
+        "visual": "Slide com fundo neutro e texto centralizado em destaque, estilo citação de design."
+      },
+      {
+        "parte": "Slide 6",
+        "texto": "O que você achou dessa identidade visual? Salva esse post para se inspirar e me conta nos comentários!",
+        "visual": "Tela final com chamada para ação, salvamento e compartilhamento do post."
+      }
+    ],
+    "legenda": "Menos fontes genéricas, mais design com propósito. 🥖☕\n\nA Julia é uma charmosa padaria artesanal e cafeteria em Poblenou, Barcelona, onde a comida caseira e a atenção aos detalhes são o foco.\n\nPara traduzir isso visualmente, o Hey Studio criou um wordmark totalmente sob medida (bespoke), garantindo que a tipografia carregasse a mesma essência artesanal dos produtos.\n\nUm excelente exemplo de como a tipografia exclusiva constrói personalidade de marca no mundo real.\n\nO que você achou desse projeto? Comenta aqui embaixo!\n\n#branding #identidadevisual #designgrafico #logodesign #heystudio",
+    "hashtags": "#branding #identidadevisual #designgrafico #logodesign #heystudio #designers",
+    "id": "rs-7739a31979",
+    "fonte": "Logo Design Love",
+    "link_original": "https://www.logodesignlove.com/julia",
+    "imagem_ref": "https://www.logodesignlove.com/wp-content/uploads/2026/11/julia-logo-ribbon-01.jpg",
+    "criado_em": "2026-12-29 17:25 UTC"
+  },
+  {
+    "titulo_interno": "PlayStation usando dados para IA",
+    "categoria": "Ferramentas IA",
+    "formato": "Reels",
+    "gancho_capa": "A Sony está usando seus dados na IA?",
+    "roteiro": [
+      {
+        "parte": "Cena 1 (0-3s)",
+        "texto": "Atenção: a Sony pode estar treinando IA com os seus dados na PlayStation.",
+        "visual": "Close no rosto do Samuel (narrador) com fundo de tela de carregamento do PlayStation."
+      },
+      {
+        "parte": "Cena 2 (3-10s)",
+        "texto": "Segundo notificações enviadas aos usuários, a política de privacidade atualizada permite o uso de dados coletados automaticamente das contas para treinar sistemas de IA.",
+        "visual": "Gravação de tela mostrando a notificação da política de privacidade da Sony."
+      },
+      {
+        "parte": "Cena 3 (10-20s)",
+        "texto": "O detalhe que gerou polêmica: a mudança já estaria rolando há meses, mas os usuários só foram avisados formalmente semana passada.",
+        "visual": "Gráfico na tela destacando a linha do tempo entre a mudança e o aviso aos jogadores."
+      },
+      {
+        "parte": "Cena 4 (20-30s)",
+        "texto": "Isso abre mais uma discussão gigante sobre privacidade e o uso de dados de usuários sem consentimento prévio claro. Deixe sua opinião nos comentários.",
+        "visual": "Samuel na tela olhando sério para a câmera, com chamada para comentários."
+      }
+    ],
+    "legenda": "Já virou rotina: empresas mudam termos de privacidade e usam nossos dados para treinar IA sem aviso prévio claro.\n\nA Sony notificou jogadores de PlayStation sobre uma atualização na política que permite usar dados coletados automaticamente para treinar seus sistemas de IA — algo que, segundo relatos, já estaria acontecendo há meses.\n\nAté onde vai o limite do uso dos nossos dados pelas grandes techs para alimentar inteligências artificiais?\n\nDeixe sua opinião aqui nos comentários! 👇\n\n#FerramentasIA #PlayStation #Sony #Privacidade #InteligenciaArtificial #TechNews",
+    "hashtags": "#FerramentasIA #PlayStation #Sony #Privacidade #InteligenciaArtificial #TechNews",
+    "id": "rs-3536592551",
+    "fonte": "The Verge AI",
+    "link_original": "https://www.theverge.com/games/1063188/sony-playstation-policy-update-ai-training",
+    "imagem_ref": "https://platform.theverge.com/wp-content/uploads/sites/2/chorus/uploads/chorus_asset/file/22509875/acastro_210511_1777_psRestock_0006.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100",
+    "criado_em": "2026-12-29 17:25 UTC"
+  },
+  {
+    "titulo_interno": "Inscrições DIELINE Awards 2027 abertas",
+    "categoria": "Branding & Marcas",
+    "formato": "Carrossel",
+    "gancho_capa": "Qual foi o seu melhor trabalho em 2026?",
+    "roteiro": [
+      {
+        "parte": "Slide 1 (Capa)",
+        "texto": "Qual foi o seu melhor trabalho em 2026?",
+        "visual": "Mockup 3D de uma embalagem de design premiado, iluminação de estúdio escura com destaque neon, estilo moderno."
+      },
+      {
+        "parte": "Slide 2",
+        "texto": "Se você criou embalagens das quais se orgulha este ano, chegou a hora de mostrar seu talento para o mundo.",
+        "visual": "Tela dividida mostrando duas embalagens com conceitos criativos e tipografia forte."
+      },
+      {
+        "parte": "Slide 3",
+        "texto": "Estão abertas as inscrições para o DIELINE Awards 2027, um dos prêmios mais importantes de design de embalagens do planeta.",
+        "visual": "Print estilizado do site oficial do DIELINE Awards destacando o selo da edição 2027."
+      },
+      {
+        "parte": "Slide 4",
+        "texto": "Atenção ao prazo: a taxa de inverno (Winter Rate) vai até esta sexta-feira, 8 de janeiro. Inscreva-se antes para garantir o valor promocional.",
+        "visual": "Design minimalista estilo calendário destacando a data '8 de janeiro' com tipografia em destaque."
+      },
+      {
+        "parte": "Slide 5",
+        "texto": "Quer ver o seu projeto no topo da indústria global de branding? Acesse o link na bio do The Dieline e envie seu case.",
+        "visual": "Mockup de um troféu de design conceitual sobre uma mesa de trabalho minimalista com um notebook ao fundo."
+      }
+    ],
+    "legenda": "Se você desenvolveu projetos de embalagem de destaque em 2026, essa é a sua chance de ter o trabalho reconhecido internacionalmente.\n\nAs inscrições para o DIELINE Awards 2027 já estão rolando. E fica o alerta: o valor de inscrição da taxa de inverno (Winter rate) vai somente até esta sexta-feira, 8 de janeiro.\n\nJá tem projeto pronto para inscrever ou vai correr para finalizar algum antes do prazo? Conta aqui nos comentários!\n\n#branding #designgeek #embalagens #designgrafico #dielineawards",
+    "hashtags": "#branding #designgrafico #embalagens #identidadevisual #dielineawards",
+    "id": "rs-696cdba7b7",
+    "fonte": "The Dieline",
+    "link_original": "https://thedieline.com/dieline-awards-2027-best-work-of-2026/",
+    "imagem_ref": "https://thedieline.com/wp-content/uploads/2026/12/DA27-JAN8-blog-best-work-of-2026-beam.jpg",
+    "criado_em": "2026-12-29 17:25 UTC"
+  },
+  {
     "titulo_interno": "Rebranding Graze por Studio Nari",
     "categoria": "Branding & Marcas",
     "formato": "Carrossel",
