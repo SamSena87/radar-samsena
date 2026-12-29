@@ -1,5 +1,49 @@
 [
   {
+    "titulo_interno": "Análise do Rebranding PHS 2026",
+    "categoria": "Novidades",
+    "formato": "Carrossel",
+    "gancho_capa": "O melhor rebranding de 2026 até agora!",
+    "roteiro": [
+      {
+        "parte": "Slide 1 (Capa)",
+        "texto": "O melhor rebranding de 2026 é uma aula de design orgânico.",
+        "visual": "Mockup moderno e limpo da nova identidade visual com elementos botânicos."
+      },
+      {
+        "parte": "Slide 2",
+        "texto": "A vítima da vez foi a PHS. O conceito? Um belo lembrete para 'tocar na grama' e desacelerar.",
+        "visual": "Comparativo visual rápido ou destaque para o manifesto da marca."
+      },
+      {
+        "parte": "Slide 3",
+        "texto": "Esqueça o minimalismo chato. O destaque vai para um flipbook físico incrível que faz parte da entrega.",
+        "visual": "Foto em close do flipbook analógico sendo folheado."
+      },
+      {
+        "parte": "Slide 4",
+        "texto": "O logotipo animado e as ilustrações foram desenhados para crescerem como um jardim real.",
+        "visual": "GIF em loop ou print seriado mostrando a animação orgânica da logo."
+      },
+      {
+        "parte": "Slide 5",
+        "texto": "O que a gente aprende? Que misturar design digital com sensações analógicas ainda é o segredo para emocionar.",
+        "visual": "Destaque tipográfico com a frase principal do aprendizado."
+      },
+      {
+        "parte": "Slide 6",
+        "texto": "Qual foi a última grande marca que te surpreendeu de verdade? Me conta nos comentários!",
+        "visual": "Card final com identidade visual do perfil @samsena.designer e CTA para comentar."
+      }
+    ],
+    "legenda": "O design orgânico está de volta!\n\nA PHS acaba de lançar o que muitos já consideram o melhor rebranding de 2026. Em um mundo saturado de identidades corporativas frias e minimalistas iguais, eles trouxeram um respiro: um conceito que é um verdadeiro lembrete para \"tocar na grama\".\n\nO projeto se destaca por integrar um flipbook físico, um logotipo animado hipnotizante e ilustrações que parecem crescer como um jardim.\n\nÉ a prova viva de que unir o digital com a textura do mundo analógico cria conexões muito mais fortes com o público.\n\nO que você achou dessa identidade? Comenta aqui embaixo se você curte essa vibe mais orgânica ou prefere o minimalismo tradicional.\n\nE já aproveita para salvar esse post para se inspirar nos seus próximos projetos! 📌",
+    "hashtags": "#designgrafico #branding #identidadevisual #direcaodearte #designers #samsenadesigner",
+    "id": "rs-ad4d5d9a11",
+    "fonte": "Creative Bloq",
+    "link_original": "https://www.creativebloq.com/news/the-best-rebrand-of-2026-was-a-beautiful-reminder-to-touch-grass",
+    "criado_em": "2026-12-29 15:44 UTC"
+  },
+  {
     "titulo_interno": "Minimalismo e Expressão em Personagens",
     "categoria": "Illustrator",
     "formato": "Carrossel",
