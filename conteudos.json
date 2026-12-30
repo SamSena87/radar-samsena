@@ -1,5 +1,225 @@
 [
   {
+    "titulo_interno": "A Dívida de Acessibilidade no Vibe Coding",
+    "categoria": "Ferramentas IA",
+    "formato": "Carrossel",
+    "gancho_capa": "Sua IA está criando sites inacessíveis?",
+    "roteiro": [
+      {
+        "parte": "Slide 1 (Capa)",
+        "texto": "Sua IA está criando sites inacessíveis?",
+        "visual": "Fundo escuro moderno com destaque em neon verde na palavra IA. Ícone de código e acessibilidade."
+      },
+      {
+        "parte": "Slide 2",
+        "texto": "O que é o 'Vibe Coding'? É acelerar o desenvolvimento usando ferramentas de IA. Mas a velocidade tem um preço: a dívida de acessibilidade.",
+        "visual": "Gráfico simples mostrando o aumento de velocidade versus o acúmulo de erros de código."
+      },
+      {
+        "parte": "Slide 3",
+        "texto": "Por que a IA erra? As ferramentas de IA frequentemente reproduzem padrões de design inacessíveis que encontram nos dados de treino.",
+        "visual": "Ilustração minimalista de um robô gerando interfaces com falhas ocultas."
+      },
+      {
+        "parte": "Slide 4",
+        "texto": "O limite dos testes automáticos: Ferramentas automatizadas detectam erros básicos, mas falham em pegar problemas complexos de UX e navegação por teclado.",
+        "visual": "Print estilizado de um relatório de código com alertas piscando em amarelo."
+      },
+      {
+        "parte": "Slide 5",
+        "texto": "Como resolver: Construa acessibilidade em cada etapa do seu fluxo de trabalho, combinando IA com validação humana rigorosa desde o início.",
+        "visual": "Checklist limpo em cards flutuantes sobre fundo gradiente."
+      }
+    ],
+    "legenda": "Com a velocidade do 'vibe coding' e o uso massivo de IA para acelerar o desenvolvimento, a dívida de acessibilidade pode crescer rápido.\n\nAs ferramentas de IA facilitam o processo, mas muitas vezes reproduzem padrões de design inacessíveis que estavam nos dados de treino. E lembre-se: testes automatizados não pegam tudo.\n\nComo você tem lidado com a acessibilidade nos seus projetos gerados por IA? Me conta nos comentários!\n\n#webdesign #acessibilidade #inteligenciaartificial #desenvolvimentoweb #uxdesign",
+    "hashtags": "#webdesign #acessibilidade #inteligenciaartificial #desenvolvimentoweb #uxdesign",
+    "id": "rs-d87bab53a9",
+    "fonte": "Smashing Magazine",
+    "link_original": "https://smashingmagazine.com/2026/12/accessibility-debt-vibe-coding/",
+    "imagem_ref": "http://files.smashing.media/articles/accessibility-debt-vibe-coding/accessibility-debt-vibe-coding.jpg",
+    "criado_em": "2026-12-30 13:39 UTC"
+  },
+  {
+    "titulo_interno": "Análise de Identidade Visual: Field Studies Flora por 1/1 Studio",
+    "categoria": "Branding & Marcas",
+    "formato": "Carrossel",
+    "gancho_capa": "Minimalismo e elegância em nova identidade visual",
+    "roteiro": [
+      {
+        "parte": "Slide 1 (Capa)",
+        "texto": "Field Studies Flora: O novo branding que você precisa ver",
+        "visual": "Mockup limpo e elegante da identidade visual em tons naturais, destacando o logotipo."
+      },
+      {
+        "parte": "Slide 2",
+        "texto": "O projeto foi desenvolvido pelo 1/1 Studio, localizado em Auckland.",
+        "visual": "Texto em destaque com tipografia limpa sobre fundo neutro, citando o estúdio criativo."
+      },
+      {
+        "parte": "Slide 3",
+        "texto": "A proposta visual equilibra modernidade e conexão com a natureza de forma sutil.",
+        "visual": "Apresentação de elementos gráficos da marca, como padrões e detalhes de papelaria."
+      },
+      {
+        "parte": "Slide 4",
+        "texto": "A escolha tipográfica e a paleta de cores reforçam a essência do projeto.",
+        "visual": "Close-up nas aplicações impressas mostrando a textura do papel e o acabamento."
+      },
+      {
+        "parte": "Slide 5",
+        "texto": "Menos é mais: um estudo de caso perfeito para quem busca sofisticação no design.",
+        "visual": "Grid mostrando diferentes peças da identidade visual juntas (embalagens, cartões, impressos)."
+      },
+      {
+        "parte": "Slide 6",
+        "texto": "O que você achou desse projeto? Salve para se inspirar e comente abaixo!",
+        "visual": "Tela final com ícones de curtir, salvar e cometer, além da marca d'água @samsena.designer."
+      }
+    ],
+    "legenda": "Mais um projeto impecável direto do Identity Designed para inspirar o seu portfólio.\n\nA identidade visual da Field Studies Flora foi criada pelo 1/1 Studio, em Auckland, trazendo uma abordagem minimalista, elegante e com muita personalidade.\n\nO uso de uma direção de arte limpa mostra como escolhas tipográficas precisas e uma paleta de cores sóbria elevam qualquer marca.\n\nO que você achou desse resultado? Deixe sua opinião nos comentários!\n\n#branding #identidadevisual #designgrafico #designdeembalagem #1/1studio",
+    "hashtags": "#branding #identidadevisual #designgrafico #1/1studio #designers",
+    "id": "rs-505204f694",
+    "fonte": "Identity Designed",
+    "link_original": "https://identitydesigned.com/field-studies-flora/",
+    "imagem_ref": "https://identitydesigned.com/wp-content/uploads/2026/11/field-studies-flora-identity-01.jpg",
+    "criado_em": "2026-12-30 13:39 UTC"
+  },
+  {
+    "titulo_interno": "24 Fontes de Grafite para baixar",
+    "categoria": "Illustrator",
+    "formato": "Carrossel",
+    "gancho_capa": "Quer fontes de grafite reais para seus projetos?",
+    "roteiro": [
+      {
+        "parte": "Slide 1 (Capa)",
+        "texto": "Quer fontes de grafite reais para seus projetos?",
+        "visual": "Mockup de arte urbana com letras estilo grafite em destaque e fundo escuro texturizado."
+      },
+      {
+        "parte": "Slide 2",
+        "texto": "O Designerd lançou uma curadoria com 24 opções de fontes de grafite gratuitas e premium.",
+        "visual": "Print da tela do site Designerd mostrando a lista de fontes."
+      },
+      {
+        "parte": "Slide 3",
+        "texto": "A seleção inclui desde estilos de tag e letra de pixação até o clássico wildstyle.",
+        "visual": "Exemplos visuais de diferentes estilos de letras urbanas lado a lado."
+      },
+      {
+        "parte": "Slide 4",
+        "texto": "Destaque: o site conta com um gerador para você testar e escrever seu nome em letra grafite antes de baixar.",
+        "visual": "Interface demonstrando o campo de texto para digitar e testar as fontes online."
+      },
+      {
+        "parte": "Slide 5",
+        "texto": "Perfeito para dar atitude em projetos de identidade visual, cartazes e artes digitais.",
+        "visual": "Aplicação de uma das fontes de grafite em um flyer ou capa de álbum."
+      },
+      {
+        "parte": "Slide 6",
+        "texto": "Link na bio ou confira no Designerd: designerd.com.br/fontes-grafite. Já salva esse post para não perder!",
+        "visual": "Tela final com ícone de salvar em destaque e o endereço do site."
+      }
+    ],
+    "legenda": "Precisando daquele estilo urbano e autêntico nos seus freelas ou projetos pessoais?\n\nO pessoal do Designerd fez uma seleção com 24 fontes de grafite (gratuitas e premium) que vão da tag clássica até o wildstyle.\n\nO mais legal é que a página tem um gerador embutido: você digita seu texto, vê como fica em cada fonte de grafite e só depois decide qual baixar.\n\n🔗 O link completo está na minha bio ou acesse: designerd.com.br/fontes-grafite\n\nJá marca nos comentários aquele designer que ama tipografia pesada e estilo urbano! 👇",
+    "hashtags": "#designgrafico #tipografia #fontes #grafite #streetart #direcaodearte #samsena",
+    "id": "rs-1b6cfa2c47",
+    "fonte": "Designerd (BR)",
+    "link_original": "https://www.designerd.com.br/fontes-grafite",
+    "imagem_ref": "https://media.designerd.com.br/capa-fontes-grafite.jpg",
+    "criado_em": "2026-12-30 13:39 UTC"
+  },
+  {
+    "titulo_interno": "Hapvida Ads: Nova Oportunidade para Marcas de Saúde",
+    "categoria": "Branding & Marcas",
+    "formato": "Carrossel",
+    "gancho_capa": "Hapvida entra no mercado de Retail Media!",
+    "roteiro": [
+      {
+        "parte": "Slide 1 (Capa)",
+        "texto": "Hapvida lança plataforma Ads para marcas de saúde",
+        "visual": "Mockup de uma tela digital em ambiente de saúde exibindo anúncio com tipografia limpa e moderna."
+      },
+      {
+        "parte": "Slide 2",
+        "texto": "O que é o Hapvida Ads?\n\nÉ a nova plataforma de mídia da gigante da saúde que conecta anunciantes diretamente com o público do setor.",
+        "visual": "Gráfico minimalista dividindo em três pilares: Mídia Digital, Física e CRM."
+      },
+      {
+        "parte": "Slide 3",
+        "texto": "Estratégia multicanal na prática\n\nA iniciativa integra espaços físicos da rede com pontos de contato digitais e estratégias diretas de CRM.",
+        "visual": "Ícones em vetor representando telas, clínicas e dados de clientes integrados em um fluxo."
+      },
+      {
+        "parte": "Slide 4",
+        "texto": "Expansão agressiva até 2027\n\nA meta da companhia é ambiciosa: atingir a marca de 3 mil telas espalhadas pela sua rede nos próximos anos.",
+        "visual": "Linha do tempo destacando o crescimento projetado até 2027 com destaque tipográfico no número '3.000 telas'."
+      },
+      {
+        "parte": "Slide 5",
+        "texto": "O que isso muda para o mercado?\n\nGrandes marcas de saúde e bem-estar ganham um canal ultra-segmentado para atingir consumidores no momento exato de consumo de saúde.",
+        "visual": "Layout em estilo editorial destacando palavras-chave como 'Segmentação', 'Saúde' e 'Retail Media'."
+      },
+      {
+        "parte": "Slide 6 (CTA)",
+        "texto": "O que você achou dessa movimentação?\n\nO mercado de mídia out-of-home e retail media não para de crescer. Comenta aqui embaixo o que acha disso!",
+        "visual": "Tela final com fundo texturizado e elementos gráficos da identidade visual do Samuel Sena (@samsena.designer)."
+      }
+    ],
+    "legenda": "A Hapvida acaba de anunciar o lançamento do Hapvida Ads, uma nova plataforma de mídia voltada para marcas do setor de saúde e bem-estar.\n\nA iniciativa conecta anunciantes diretamente ao público por meio de canais de mídia digital, física e estratégias de CRM. E o plano de expansão é forte: a meta é alcançar 3 mil telas até 2027.\n\nEssa é mais uma prova de que o mercado de Retail Media e publicidade em espaços proprietários está em plena expansão, abrindo portas para novas estratégias de branding e mídia out-of-home.\n\n💬 O que você acha dessa estratégia? Deixa nos comentários!\n\n#branding #mkt #mercadodesaúde #retailmedia #publicidade #samuelsena",
+    "hashtags": "#branding #identidadevisual #designgrafico #webdesign #inteligenciaartificial",
+    "id": "rs-bcccfb5001",
+    "fonte": "Portal Publicitário - Comunicação (BR)",
+    "link_original": "https://portalpublicitario.com.br/hapvida-ads/",
+    "imagem_ref": "",
+    "criado_em": "2026-12-30 13:40 UTC"
+  },
+  {
+    "titulo_interno": "Trem Duna Abu Dhabi",
+    "categoria": "Branding & Marcas",
+    "formato": "Carrossel",
+    "gancho_capa": "Como transformar um trem em um verme de Duna",
+    "roteiro": [
+      {
+        "parte": "Slide 1 (Capa)",
+        "texto": "Como a Etihad Rail transformou um trem em um verme da areia",
+        "visual": "Foto de alta qualidade do trem da Etihad Rail coberto com o vinil de Shai-Hulud saindo do deserto."
+      },
+      {
+        "parte": "Slide 2",
+        "texto": "Para promover a estreia de 'Duna: Parte Três', a Etihad Rail (em Abu Dhabi) fez uma ação de marketing gigantesca no deserto.",
+        "visual": "Texto em destaque com imagem de fundo do deserto de Liwa."
+      },
+      {
+        "parte": "Slide 3",
+        "texto": "Os números da ação:\n• 4 vagões cobertos com 965 m² de vinil\n• Boca do Shai-Hulud esculpida em isopor\n• Cenário real: o deserto de Liwa (onde o filme foi rodado)",
+        "visual": "Layout em tópicos com ícones minimalistas e tipografia forte."
+      },
+      {
+        "parte": "Slide 4",
+        "texto": "Isso é OOH (Out of Home) de alto impacto. Não é só colocar um anúncio: é criar uma experiência visual memorável que conecta o produto ao universo do filme.",
+        "visual": "Close na escultura de isopor da boca do verme acoplada à frente do trem."
+      },
+      {
+        "parte": "Slide 5",
+        "texto": "O resultado? Vídeos virais no mundo todo e uma aula de como fazer marketing de entretenimento integrando design, escala e contexto.",
+        "visual": "Mockup de tela de celular mostrando o vídeo do trem em movimento."
+      },
+      {
+        "parte": "Slide 6",
+        "texto": "O que você achou dessa ação? Deixe nos comentários se você viajaria nesse trem! 🏜️",
+        "visual": "Call to action limpa com a identidade visual do perfil @samsena.designer."
+      }
+    ],
+    "legenda": "Já imaginou ver um verme gigante de Duna saindo das dunas de areia e percebendo que é um trem?\n\nA Etihad Rail, em Abu Dhabi, levou o marketing de entretenimento para outro nível para promover 'Duna: Parte Três'. Eles cobriram quatro vagões com 965 m² de vinil e esculpiram a boca de Shai-Hulud em isopor na frente do trem.\n\nO mais legal? A gravação aconteceu exatamente no deserto de Liwa, onde o diretor Denis Villeneuve rodou os filmes.\n\nIsso prova que quando o design encontra a escala certa e o contexto perfeito, a campanha faz o mundo inteiro parar para olhar.\n\n💬 Conta aqui nos comentários: qual foi a campanha de marketing mais impressionante que você viu recentemente?\n\n#branding #marketingdeconteudo #designgrafico #duna #dune #ooh #direcaodearte",
+    "hashtags": "#branding #identidadevisual #designgrafico #marketing #duna",
+    "id": "rs-6bf2dfe9bd",
+    "fonte": "B9 (BR)",
+    "link_original": "https://www.b9.com.br/etihad-rail-trem-verme-da-areia-duna-parte-tres/",
+    "imagem_ref": "https://storage.ghost.io/c/b8/a4/b8a4ba23-e08d-42f7-b459-b1bcab5b8867/content/images/2026/12/etihad-rail-train-dune3-1.jpg",
+    "criado_em": "2026-12-30 13:40 UTC"
+  },
+  {
     "titulo_interno": "Chefe de IA da Meta prevê fim do trabalho",
     "categoria": "Ferramentas IA",
     "formato": "Reels",
