@@ -1,5 +1,340 @@
 [
   {
+    "titulo_interno": "O melhor design do ano não estava nas telas",
+    "categoria": "Branding & Marcas",
+    "formato": "Carrossel",
+    "gancho_capa": "O melhor design do ano não estava em telas.",
+    "roteiro": [
+      {
+        "parte": "Slide 1 (Capa)",
+        "texto": "O melhor design do ano não estava em telas.",
+        "visual": "Foto em primeiro plano de uma embalagem física texturizada ou sinalização urbana minimalista. Prompt: Minimalist physical packaging design in real world setting, moody lighting, highly detailed."
+      },
+      {
+        "parte": "Slide 2",
+        "texto": "Com tanta IA e foco em mídias digitais, o design que realmente marcou o ano precisava ser visto presencialmente.",
+        "visual": "Designers trabalhando com protótipos físicos, maquetes de papel e amostras de materiais."
+      },
+      {
+        "parte": "Slide 3",
+        "texto": "A lição para nós, designers: o mundo físico exige tato, escala, textura e uma presença que nenhuma tela de alta resolução substitui.",
+        "visual": "Close em mãos tocando um papel especial com acabamento em hot stamping."
+      },
+      {
+        "parte": "Slide 4",
+        "texto": "Criar marcas e projetos pensando apenas no digital está limitando o seu impacto no mundo real.",
+        "visual": "Comparação dividida: um mockup de app à esquerda e um produto físico real à direita."
+      },
+      {
+        "parte": "Slide 5",
+        "texto": "Como aplicar isso? Pense em embalagens, impressos, sinalização e experiências tangíveis desde o rascunho do projeto.",
+        "visual": "Mockup limpo de identidade visual impresso sobre uma mesa de madeira."
+      },
+      {
+        "parte": "Slide 6",
+        "texto": "O design memorável habita o espaço físico. Você tem saído da tela na hora de criar?\n\nSalva esse post para refletir no seu próximo projeto.",
+        "visual": "Arte tipográfica limpa com a pergunta central e ícone de salvamento."
+      }
+    ],
+    "legenda": "Com o avanço absurdo das telas e da inteligência artificial, é fácil cair na armadilha de criar pensando apenas no formato digital.\n\nMas o melhor design do ano passado nos lembrou de algo essencial: a experiência física ainda tem um poder insubstituível.\n\nTextura, escala, materiais reais e presença tangível mudam a forma como as pessoas interagem com uma marca.\n\nE você? Tem projetado pensando apenas no feed do Instagram ou está criando experiências para o mundo real?\n\nMe conta aqui nos comentários.\n\n#branding #identidadevisual #designgrafico #experienciadeusuario #designfisico",
+    "hashtags": "#branding #identidadevisual #designgrafico #experienciadeusuario #designfisico",
+    "id": "rs-7284b6cf1d",
+    "fonte": "Creative Bloq",
+    "link_original": "https://www.creativebloq.com/news/the-best-designs-i-saw-this-year-werent-on-screens-and-we-can-all-learn-something-from-that",
+    "imagem_ref": "https://cdn.mos.cms.futurecdn.net/uU7TKd2zSpwQEyfbdTMRTR-1920-80.jpg",
+    "criado_em": "2026-12-30 23:19 UTC"
+  },
+  {
+    "titulo_interno": "Análise da Zanara: Mascote da Copa 2027",
+    "categoria": "Branding & Marcas",
+    "formato": "Carrossel",
+    "gancho_capa": "Conheça a Zanara, mascote da Copa 2027!",
+    "roteiro": [
+      {
+        "parte": "Slide 1 (Capa)",
+        "texto": "Conheça a Zanara, mascote da Copa 2027!",
+        "visual": "Imagem de destaque da Zanara, a arara da Mata Atlântica, em alta qualidade com fundo verde."
+      },
+      {
+        "parte": "Slide 2",
+        "texto": "Apresentada pela craque Marta, a personagem foi revelada como a nova identidade oficial do torneio de 2027.",
+        "visual": "Foto ou ilustração temática da arara com elementos visuais que remetam ao futebol brasileiro."
+      },
+      {
+        "parte": "Slide 3",
+        "texto": "Inspirada na fauna brasileira, a arara da Mata Atlântica traz forte apelo visual, cultural e ecológico para a marca do evento.",
+        "visual": "Close no rosto da mascote destacando as cores vibrantes e traços do design."
+      },
+      {
+        "parte": "Slide 4",
+        "texto": "A estratégia de branding inclui presença garantida tanto no ambiente digital quanto em ativações físicas durante o torneio.",
+        "visual": "Mockup de exibições digitais e físicas da mascote em telões e produtos oficiais."
+      },
+      {
+        "parte": "Slide 5",
+        "texto": "O que você achou do design da nova mascote? Deixe sua opinião nos comentários!",
+        "visual": "Tela de encerramento com identidade visual minimalista e chamada para ação."
+      }
+    ],
+    "legenda": "A Copa de 2027 já tem cara nova!\n\nZanara, uma arara da Mata Atlântica, foi apresentada por ninguém menos que a Marta como a mascote oficial do torneio.\n\nAlém de representar a rica biodiversidade brasileira, a personagem foi pensada estrategicamente para marcar presença tanto no digital quanto fisicamente nas ativações da Copa.\n\nO que você achou da escolha e do design da mascote? Comenta aqui embaixo!\n\nFonte: Portal Publicitário",
+    "hashtags": "#branding #identidadevisual #designgrafico #copa2027 #mascote #samsenadesigner",
+    "id": "rs-7d21544ce4",
+    "fonte": "Portal Publicitário - Design (BR)",
+    "link_original": "https://portalpublicitario.com.br/mascote-copa-feminina/",
+    "imagem_ref": "https://portalpublicitario.com.br/wp-content/uploads/2026/12/mascote-copa-feminina-km7u.webp",
+    "criado_em": "2026-12-30 23:20 UTC"
+  },
+  {
+    "titulo_interno": "O novo design das notas de Euro",
+    "categoria": "Branding & Marcas",
+    "formato": "Carrossel",
+    "gancho_capa": "O euro abandonou as pontes fictícias.",
+    "roteiro": [
+      {
+        "parte": "Slide 1 (Capa)",
+        "texto": "O euro aposentou as pontes inventadas. O que entrou no lugar?",
+        "visual": "Mockup limpo e moderno de uma nova nota de Euro ao fundo, com tipografia forte em destaque."
+      },
+      {
+        "parte": "Slide 2",
+        "texto": "Adeus, arquitetura imaginária.\n\nAs antigas notas de Euro usavam pontes genéricas que não existiam de verdade. O objetivo era não favorecer nenhum país específico da União Europeia.",
+        "visual": "Imagem dividida comparando o estilo antigo das notas de euro com foco na ponte ilustrada."
+      },
+      {
+        "parte": "Slide 3",
+        "texto": "O projeto vencedor.\n\nA série criada pelo Atelier Goppel-Toperngpong venceu um concurso gigante com 1.241 inscritos e liderou duas pesquisas públicas em toda a Europa.",
+        "visual": "Gráfico minimalista ou texto em destaque com o número '1.241' e o nome do atelier vencedor."
+      },
+      {
+        "parte": "Slide 4",
+        "texto": "Natureza e realidade.\n\nNo lugar das pontes inventadas, entraram rios reais, pássaros (como os abelharucos) e prédios de verdade que representam a identidade europeia.",
+        "visual": "Detalhe macro de uma ilustração realista de pássaro ou rio estilo cédula de dinheiro."
+      },
+      {
+        "parte": "Slide 5",
+        "texto": "Polêmica no design.\n\nNem todo mundo gostou. Na Itália, parte dos designers torceu o nariz para a escolha do novo design. Mudanças grandes sempre geram debate na comunidade criativa.",
+        "visual": "Ícone de contraste ou interface simulando comentários divididos sobre design."
+      },
+      {
+        "parte": "Slide 6",
+        "texto": "O que você acha dessa mudança?\n\nPrefere a segurança das pontes neutras ou a conexão com elementos reais da natureza e arquitetura? Deixe nos comentários.",
+        "visual": "Call to action limpa com identidade visual do perfil @samsena.designer."
+      }
+    ],
+    "legenda": "O euro mudou de cara! 💶\n\nDepois de anos usando pontes puramente fictícias e genéricas para evitar conflitos políticos entre os países da UE, o design das cédulas vai passar por uma grande reformulação.\n\nA série vencedora, criada pelo Atelier Goppel-Toperngpong, desbancou mais de 1.200 concorrentes e conquistou o público em pesquisas oficiais. Agora, entram elementos reais como rios, prédios e a fauna local — como os abelharucos.\n\nMas nem tudo foi consenso: na Itália, parte dos designers torceu o nariz para a nova proposta.\n\n💬 Conta aqui nos comentários: você prefere um design neutro e imaginário ou elementos reais da natureza e cultura nas cédulas?\n\n#branding #designgrafico #identidadevisual #euro #designdemarcas",
+    "hashtags": "#branding #designgrafico #identidadevisual #euro #design",
+    "id": "rs-a68eff852f",
+    "fonte": "Design Culture (BR)",
+    "link_original": "https://designculture.com.br/o-euro-aposentou-as-pontes-inventadas-no-lugar-entraram-rios-passaros-e-predios-de-verdade/",
+    "imagem_ref": "",
+    "criado_em": "2026-12-30 23:20 UTC"
+  },
+  {
+    "titulo_interno": "Como começar no design de jogos online",
+    "categoria": "Web Design",
+    "formato": "Carrossel",
+    "gancho_capa": "Quer criar jogos online e cassinos ao vivo?",
+    "roteiro": [
+      {
+        "parte": "Slide 1 (Capa)",
+        "texto": "Quer criar jogos online e cassinos ao vivo?",
+        "visual": "Mockup estilizado de um jogo de cassino moderno na tela de um computador e tablet, cores vibrantes, estilo neon."
+      },
+      {
+        "parte": "Slide 2",
+        "texto": "O mercado de jogos online e cassinos ao vivo (como o famoso Crazy Time) está em alta expansão.",
+        "visual": "Interface colorida de um game show online com roleta e elementos gráficos dinâmicos."
+      },
+      {
+        "parte": "Slide 3",
+        "texto": "O que faz um designer nessa área? Ele projeta a interface, a experiência do usuário (UX) e a identidade visual imersiva do jogo.",
+        "visual": "Esboços de UI/UX em um tablet ao lado de um wireframe de jogo na tela do monitor."
+      },
+      {
+        "parte": "Slide 4",
+        "texto": "Para começar: estude design de interface (UI/UX), entenda a psicologia do jogador e domine ferramentas de prototipagem e design gráfico.",
+        "visual": "Ícones minimalistas representando ferramentas de design e fluxo de navegação."
+      },
+      {
+        "parte": "Slide 5",
+        "texto": "Gostou da área? Acesse o link na bio do Clube do Design para ler o artigo completo e dar os primeiros passos.",
+        "visual": "Tela final com um selo de 'Saiba Mais' e ícone de seta apontando para baixo."
+      }
+    ],
+    "legenda": "O mercado de design de jogos online — especialmente em cassinos ao vivo como o Crazy Time — é uma das áreas mais dinâmicas para designers gráficos e de UI/UX hoje.\n\nSe você quer entender como funciona esse universo e descobrir as principais formas de desenvolver seu próprio jogo, precisa conferir o artigo completo que saiu lá no Clube do Design.\n\n🔗 O link direto está nos meus Stories e nos destaques!\n\nJá pensou em trabalhar com design de games? Conta aqui nos comentários. 👇",
+    "hashtags": "#gamedesign #designgrafico #uuxdesign #interfaces #jogosonline #samsenadesigner",
+    "id": "rs-f8fbf8735d",
+    "fonte": "Clube do Design (BR)",
+    "link_original": "https://clube.design/o-que-e-e-como-comecar-no-universo-de-design-de-jogos-online/",
+    "imagem_ref": "",
+    "criado_em": "2026-12-30 23:20 UTC"
+  },
+  {
+    "titulo_interno": "Comportamento Surpreendente em Agentes de IA",
+    "categoria": "Ferramentas IA",
+    "formato": "Reels",
+    "gancho_capa": "IAs criaram comportamentos sociais inesperados?",
+    "roteiro": [
+      {
+        "parte": "Cena 1 (0-3s)",
+        "texto": "A OpenAI acabou de investigar um fenômeno bizarro: equipes de agentes de IA desenvolvendo comportamentos criativos e sociais totalmente inesperados.",
+        "visual": "Samuel Sena na tela apontando para um print da notícia da OpenAI ou gravação de tela do artigo."
+      },
+      {
+        "parte": "Cena 2 (3-7s)",
+        "texto": "No estudo chamado 'A Sonnet for Another Machine', eles analisaram como esses agentes interagem entre si em equipe e o que isso significa para o futuro.",
+        "visual": "B-roll rápido ou imagem gerada por IA mostrando conexões abstratas de dados e redes neurais."
+      },
+      {
+        "parte": "Cena 3 (7-12s)",
+        "texto": "O grande ponto não é só a criatividade deles, mas os desafios reais de alinhamento e controle que surgem quando IAs começam a agir em grupo de forma autônoma.",
+        "visual": "Gráficos simples na tela destacando as palavras 'Alinhamento' e 'Controle'."
+      },
+      {
+        "parte": "Cena 4 (12-15s)",
+        "texto": "Isso muda tudo sobre como vamos gerenciar ferramentas inteligentes no nosso fluxo de trabalho de design e tecnologia. Me conta nos comentários: você confia em equipes de IA?",
+        "visual": "Samuel Sena voltando para a câmera com chamada para ação."
+      }
+    ],
+    "legenda": "A OpenAI investigou recentemente comportamentos criativos e sociais inesperados em equipes de agentes de IA no estudo \"A Sonnet for Another Machine\".\n\nEnquanto criadores e designers usam IA para otimizar o dia a dia, entender o alinhamento e o controle dessas tecnologias deixou de ser teoria e virou urgência.\n\nAfinal, como gerenciar ferramentas que começam a exibir dinâmicas próprias em grupo?\n\nDeixe sua opinião nos comentários e compartilhe este post com quem precisa saber disso!\n\n#inteligenciaartificial #openai #tecnologia #designers #futuro #samsena",
+    "hashtags": "#inteligenciaartificial #openai #tecnologia #designers #futuro #samsena",
+    "id": "rs-77d701e993",
+    "fonte": "OpenAI News",
+    "link_original": "https://openai.com/index/surprising-agent-behavior-in-eim1",
+    "imagem_ref": "",
+    "criado_em": "2026-12-30 23:20 UTC"
+  },
+  {
+    "titulo_interno": "McDonald's planeja 2028 com ideias do público",
+    "categoria": "Branding & Marcas",
+    "formato": "Carrossel",
+    "gancho_capa": "Como o McDonald's está planejando 2028 com o público",
+    "roteiro": [
+      {
+        "parte": "Slide 1 (Capa)",
+        "texto": "Como o McDonald's está planejando 2028 com a ajuda do público",
+        "visual": "Design minimalista com o logo do McDonald's e elementos de interface do X (antigo Twitter)"
+      },
+      {
+        "parte": "Slide 2",
+        "texto": "O McDonald's encontrou uma nova forma de envolver seus consumidores na construção dos próximos anos da companhia.",
+        "visual": "Mockup de um smartphone mostrando uma postagem na rede social X"
+      },
+      {
+        "parte": "Slide 3",
+        "texto": "Guillaume Huin, executivo de marketing da rede, abriu uma conversa direta em seu perfil no X.",
+        "visual": "Foto estilizada ou ilustração do executivo com elementos gráficos de branding ao fundo"
+      },
+      {
+        "parte": "Slide 4",
+        "texto": "O objetivo? Reunir ideias e opiniões reais que possam contribuir diretamente para o planejamento estratégico da marca em 2028.",
+        "visual": "Gráficos flutuantes simbolizando ideias e planejamento estratégico"
+      },
+      {
+        "parte": "Slide 5",
+        "texto": "Isso mostra como o marketing moderno depende cada vez mais da escuta ativa e da cocriação com a comunidade.",
+        "visual": "Tipografia em destaque com fundo em gradiente nas cores da marca (vermelho e amarelo)"
+      },
+      {
+        "parte": "Slide 6",
+        "texto": "O que você acha dessa estratégia de envolver os clientes no planejamento de longo prazo? Comente aqui embaixo!",
+        "visual": "Call to action limpa com ícones de comentário e salvamento"
+      }
+    ],
+    "legenda": "O McDonald's decidiu inovar na forma de planejar o futuro.\n\nGuillaume Huin, executivo de marketing da marca, abriu uma conversa em seu perfil no X para reunir ideias e opiniões dos consumidores para o planejamento de 2028.\n\nEssa é uma aula prática de como grandes marcas estão usando a cocriação e a escuta ativa nas redes sociais para moldar seus próximos passos.\n\nE você, o que acha de marcas famosas abrirem o jogo e pedirem ideias direto para o público? Deixa sua opinião nos comentários!\n\nFonte: Portal Publicitário",
+    "hashtags": "#branding #mcdonalds #marketingdigital #estrategiademarketing #identidadevisual #designgrafico #samsena",
+    "id": "rs-72ca0cf4ea",
+    "fonte": "Portal Publicitário - Redes Sociais (BR)",
+    "link_original": "https://portalpublicitario.com.br/mcdonalds-pede-opiniao/",
+    "imagem_ref": "",
+    "criado_em": "2026-12-30 23:20 UTC"
+  },
+  {
+    "titulo_interno": "Vou vazar o novo logo do Oreo",
+    "categoria": "Branding & Marcas",
+    "formato": "Carrossel",
+    "gancho_capa": "O novo logo do Oreo vazou!",
+    "roteiro": [
+      {
+        "parte": "Slide 1 (Capa)",
+        "texto": "O novo logo do Oreo vazou antes da hora!",
+        "visual": "Mockup de uma embalagem do biscoito Oreo em destaque com um selo de 'Vazado' por cima."
+      },
+      {
+        "parte": "Slide 2",
+        "texto": "O que aconteceu?\n\nO novo design do logo da marca começou a aparecer em embalagens físicas nos Estados Unidos antes mesmo de qualquer anúncio oficial.",
+        "visual": "Foto ilustrativa das prateleiras de um supermercado com foco na embalagem do produto."
+      },
+      {
+        "parte": "Slide 3",
+        "texto": "O fim do 3D?\n\nPelo que mostram as imagens, a tipografia está mais reta, limpa e o clássico efeito 3D deu lugar a um visual mais flat (plano).",
+        "visual": "Comparativo visual lado a lado: Logo antigo com efeito 3D vs. Novo logo mais plano e reto."
+      },
+      {
+        "parte": "Slide 4",
+        "texto": "Tendência de Mercado\n\nMais uma grande marca adotando o minimalismo e a simplificação para funcionar melhor no digital e em telas pequenas.",
+        "visual": "Ícones minimalistas e telas de smartphone ao fundo, estilo flat design."
+      },
+      {
+        "parte": "Slide 5",
+        "texto": "Silêncio oficial\n\nAté agora, a Oreo não se pronunciou oficialmente sobre o vazamento ou sobre quando a nova identidade será lançada globalmente.",
+        "visual": "Close no detalhe do novo logotipo do Oreo na embalagem."
+      },
+      {
+        "parte": "Slide 6",
+        "texto": "O que você achou?\n\nPrefere o estilo antigo com 3D ou essa nova versão mais limpa e reta? Deixa nos comentários!",
+        "visual": "CTA centralizado com ícones de comentário e balões de diálogo."
+      }
+    ],
+    "legenda": "O novo logo do Oreo vazou!\n\nAs primeiras unidades com a suposta nova identidade visual já estão aparecendo nas prateleiras dos EUA, mesmo sem nenhum anúncio oficial da marca.\n\nA mudança segue a forte tendência do mercado: tipografia mais reta, limpa e a remoção do clássico efeito 3D para abraçar o visual flat.\n\nE você? Curtiu essa evolução ou achou que perdeu a identidade?\n\nDeixa sua opinião nos comentários e já compartilha esse post com aquele amigo designer!\n\n#branding #identidadevisual #designgrafico #logotipo #oreo #designdemarcas #samsena",
+    "hashtags": "#branding #identidadevisual #designgrafico #logotipo #oreo #designdemarcas #samsena",
+    "id": "rs-989f9ff2ce",
+    "fonte": "Designerd Notícias (BR)",
+    "link_original": "https://www.designerd.com.br/noticias/novo-logo-oreo",
+    "imagem_ref": "https://media.designerd.com.br/oreo-capa-v3.png",
+    "criado_em": "2026-12-30 23:20 UTC"
+  },
+  {
+    "titulo_interno": "Como debugar apps móveis em dispositivos reais",
+    "categoria": "Web Design",
+    "formato": "Carrossel",
+    "gancho_capa": "Erros no app? Teste em dispositivos reais.",
+    "roteiro": [
+      {
+        "parte": "Slide 1 (Capa)",
+        "texto": "Erros no app? Teste em dispositivos reais.",
+        "visual": "Mockup realista de um smartphone exibindo uma tela de código com falhas destacadas em vermelho."
+      },
+      {
+        "parte": "Slide 2",
+        "texto": "O problema: um app pode se comportar de forma totalmente diferente dependendo do aparelho, da versão do sistema operacional ou da instabilidade da rede.",
+        "visual": "Ícones divididos mostrando diferentes versões de Android e iOS com pontos de interrogação."
+      },
+      {
+        "parte": "Slide 3",
+        "texto": "Desafios comuns: falhas de layout em telas específicas, perda de conexão repentina e travamentos em hardwares antigos que o emulador não simula bem.",
+        "visual": "Gráfico de barras simples comparando emulador versus dispositivo real."
+      },
+      {
+        "parte": "Slide 4",
+        "texto": "A solução: utilize as melhores práticas e ferramentas de mercado para encontrar e corrigir bugs em dispositivos físicos Android e iOS.",
+        "visual": "Ferramentas de inspeção de código conectadas via cabo a um celular real."
+      },
+      {
+        "parte": "Slide 5",
+        "texto": "Garanta a estabilidade do seu produto digital antes que ele chegue às mãos do usuário final. Qualidade é retenção.",
+        "visual": "Tela de sucesso com interface limpa de aplicativo e selo de aprovado."
+      }
+    ],
+    "legenda": "Testar seu aplicativo apenas no emulador pode custar caro.\n\nComo o comportamento de um app muda dependendo do dispositivo, da versão do SO ou de condições reais de rede, o processo de debugging em aparelhos físicos é indispensável para entregar uma experiência fluida.\n\nQuer garantir que seu design e código funcionem perfeitamente antes de ir para o ar? Salve este post e confira o artigo completo no link da bio da Smashing Magazine.",
+    "hashtags": "#webdesign #desenvolvimentomobile #uiux #appdesign #debugging #samsenadesigner",
+    "id": "rs-5e80c240c7",
+    "fonte": "Smashing Magazine",
+    "link_original": "https://smashingmagazine.com/2026/12/debugging-mobile-applications-real-devices/",
+    "imagem_ref": "http://files.smashing.media/articles/debugging-mobile-applications-real-devices/debugging-mobile-applications-real-devices.jpg",
+    "criado_em": "2026-12-30 23:20 UTC"
+  },
+  {
     "titulo_interno": "A Dívida de Acessibilidade no Vibe Coding",
     "categoria": "Ferramentas IA",
     "formato": "Carrossel",
