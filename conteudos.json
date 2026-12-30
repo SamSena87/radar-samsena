@@ -1,5 +1,280 @@
 [
   {
+    "titulo_interno": "Chefe de IA da Meta prevê fim do trabalho",
+    "categoria": "Ferramentas IA",
+    "formato": "Reels",
+    "gancho_capa": "O chefe de IA da Meta disse que vamos parar de trabalhar.",
+    "roteiro": [
+      {
+        "parte": "Cena 1 (0-3s)",
+        "texto": "O chefe de IA da Meta disse algo polêmico em um evento fechado.",
+        "visual": "Samuel Sena apontando para uma captura de tela da notícia do The Verge, com expressão séria."
+      },
+      {
+        "parte": "Cena 2 (3-10s)",
+        "texto": "Segundo áudios obtidos pelo The York Times, Alexandr Wang afirmou que a IA da Meta e de outras empresas vai ultrapassar totalmente a capacidade humana.",
+        "visual": "Zoom in na tela mostrando o print da matéria e trechos do texto destacado."
+      },
+      {
+        "parte": "Cena 3 (10-20s)",
+        "texto": "Ele previu uma sociedade pós-IA onde os humanos simplesmente não precisam mais trabalhar, chamando nossa inteligência atual de ultrapassada diante do que está por vir.",
+        "visual": "Gráficos abstratos de inteligência artificial gerados por IA, estilo futurista escuro."
+      },
+      {
+        "parte": "Cena 4 (20-30s)",
+        "texto": "Para nós criativos e designers, o jogo está mudando mais rápido do que imaginamos. Você está se preparando para isso? Comenta aqui embaixo.",
+        "visual": "Samuel Sena voltando para a câmera, chamando para a interação nos comentários."
+      }
+    ],
+    "legenda": "A corrida pela inteligência artificial geral (AGI) está atingindo um novo patamar de declarações ousadas.\n\nSegundo o The New York Times e o The Verge, Alexandr Wang, chefe de IA da Meta, afirmou em um evento privado para fundadores de startups que a IA vai superar a capacidade humana de forma óbvia.\n\nEle foi além, prevendo uma sociedade pós-IA onde os humanos não precisarão mais trabalhar. Declarações como essa mostram o nível de investimento e a mentalidade dos líderes das maiores techs do mundo.\n\nE você, criativo? Como enxerga o futuro da sua profissão diante dessa evolução acelerada?\n\nDeixa sua opinião nos comentários.\n\nCompartilhe esse Reel com um amigo que precisa saber disso.",
+    "hashtags": "#inteligenciaartificial #meta #tecnologia #futurotrabalho #samsenadesigner #ia #inovacao",
+    "id": "rs-1b859f3aee",
+    "fonte": "The Verge AI",
+    "link_original": "https://www.theverge.com/ai-artificial-intelligence/1063402/meta-ai-alexandr-wang-recording",
+    "imagem_ref": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/gettyimages-2279132351.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100",
+    "criado_em": "2026-12-30 04:51 UTC"
+  },
+  {
+    "titulo_interno": "Midjourney V9: Texto perfeito, 4K e Prévia ao Vivo",
+    "categoria": "Ferramentas IA",
+    "formato": "Reels",
+    "gancho_capa": "O Midjourney V9 mudou o jogo para designers.",
+    "roteiro": [
+      {
+        "parte": "Cena 1 (0-3s)",
+        "texto": "O Midjourney V9 acabou de virar o modelo padrão e trouxe três recursos que todo designer precisa testar hoje.",
+        "visual": "Tela dividida mostrando a interface do Midjourney com uma imagem gerada em alta definição."
+      },
+      {
+        "parte": "Cena 2 (3-7s)",
+        "texto": "Primeiro: ele finalmente escreve textos e diagramas legíveis direto nas imagens, sem aquelas letras tortas de antes.",
+        "visual": "Zoom em uma imagem gerada com texto perfeitamente legível e tipografia integrada."
+      },
+      {
+        "parte": "Cena 3 (7-12s)",
+        "texto": "Segundo: agora você consegue ampliar as criações direto em 4K. Terceiro: a nova prévia mostra a imagem gerando ao vivo enquanto você digita o prompt.",
+        "visual": "Gravação de tela rápida mostrando o prompt sendo digitado e a prévia carregando em tempo real."
+      },
+      {
+        "parte": "Cena 4 (12-15s)",
+        "texto": "Já testou a nova versão? Comenta aqui embaixo o que achou e me segue para mais hacks de IA e design.",
+        "visual": "Chamada visual na tela com o arroba @samsena.designer e ícone de comentário."
+      }
+    ],
+    "legenda": "O Midjourney V9 chegou chutando a porta e já se tornou o modelo padrão da plataforma.\n\nSe antes a gente sofria para criar textos limpos ou diagramas coerentes com IA, o jogo mudou. A nova versão finalmente entrega tipografia legível, além de suporte a resolução 4K nativa e uma prévia ao vivo enquanto o prompt é digitado.\n\nPara quem trabalha com design e direção de arte, é menos tempo corrigindo falhas e mais tempo focado na ideia criativa.\n\n💬 Me conta nos comentários: você já testou o V9 ou ainda está apanhando das versões antigas?\n\n#inteligenciaartificial #midjourney #designgrafico #ferramentasia #samsena",
+    "hashtags": "#inteligenciaartificial #midjourney #designgrafico #ferramentasia #direcaodearte #novidades",
+    "id": "rs-b06ae80c40",
+    "fonte": "Designerd Notícias (BR)",
+    "link_original": "https://www.designerd.com.br/noticias/midjourney-v9",
+    "imagem_ref": "https://media.designerd.com.br/mj-v9-capa.jpg",
+    "criado_em": "2026-12-30 04:51 UTC"
+  },
+  {
+    "titulo_interno": "Análise da Campanha 85 Anos Elefante",
+    "categoria": "Branding & Marcas",
+    "formato": "Carrossel",
+    "gancho_capa": "Como o extrato Elefante celebrou 85 anos",
+    "roteiro": [
+      {
+        "parte": "Slide 1 (Capa)",
+        "texto": "Como o extrato Elefante celebrou 85 anos de mercado",
+        "visual": "Design limpo com a identidade visual da marca Elefante em destaque e o número 85."
+      },
+      {
+        "parte": "Slide 2",
+        "texto": "Tradição e inovação: A marca Elefante completou 85 anos com uma estratégia focada em conectar diferentes gerações de consumidores.",
+        "visual": "Mockup de embalagens clássicas e modernas da marca lado a lado."
+      },
+      {
+        "parte": "Slide 3",
+        "texto": "Campanha Multicanal: Criada pela MRM Brasil, a comemoração explora os diferentes 'mundos' da marca através de uma forte presença publicitária.",
+        "visual": "Imagens em grid simulando peças de publicidade multicanal (digital e offline)."
+      },
+      {
+        "parte": "Slide 4",
+        "texto": "O que podemos aprender? Marcas tradicionais precisam honrar sua história enquanto se adaptam para dialogar com o público atual em vários canais.",
+        "visual": "Tipografia em destaque com setas indicando conexões de branding."
+      },
+      {
+        "parte": "Slide 5",
+        "texto": "O que você achou dessa estratégia de posicionamento de aniversário? Comente aqui embaixo!",
+        "visual": "Tela final com chamada para ação e identidade visual do @samsena.designer."
+      }
+    ],
+    "legenda": "Completar 85 anos no mercado não é para qualquer marca.\n\nO extrato Elefante celebrou seu aniversário com uma campanha multicanal criada pela MRM Brasil, explorando os diferentes mundos da marca e reforçando a conexão com o público.\n\nMais do que vender, a estratégia mostra a importância de manter a relevância ao longo das décadas sem perder a essência.\n\nO que você achou dessa comemoração? Deixe sua opinião nos comentários!\n\n#branding #identidadevisual #designgrafico #marketing #estrategiademarca",
+    "hashtags": "#branding #identidadevisual #designgrafico #marketing #estrategiademarca",
+    "id": "rs-77dbcf016d",
+    "fonte": "Portal Publicitário - Comunicação (BR)",
+    "link_original": "https://portalpublicitario.com.br/85-anos-elefante/",
+    "imagem_ref": "https://www.youtube.com/embed/BqFjuMkyC-4",
+    "criado_em": "2026-12-30 04:51 UTC"
+  },
+  {
+    "titulo_interno": "Cores de UI baseadas em Sanzō Wada",
+    "categoria": "Web Design",
+    "formato": "Carrossel",
+    "gancho_capa": "581 combinações de cores japonesas para UI",
+    "roteiro": [
+      {
+        "parte": "Slide 1 (Capa)",
+        "texto": "581 combinações de cores japonesas clássicas viraram paletas de UI!",
+        "visual": "Mockup de uma interface limpa com um painel de paletas de cores ao fundo, estilo minimalista."
+      },
+      {
+        "parte": "Slide 2",
+        "texto": "O site 'Haishoku Sokan' pegou as lendárias paletas do designer Sanzō Wada dos anos 1930...",
+        "visual": "Foto antiga de referência com padrões de cores clássicos japoneses ao lado de uma interface moderna."
+      },
+      {
+        "parte": "Slide 3",
+        "texto": "...e transformou tudo em paletas prontas para modo claro e modo escuro, com checagem de contraste.",
+        "visual": "Captura de tela dividida mostrando a mesma UI em Light Mode e Dark Mode."
+      },
+      {
+        "parte": "Slide 4",
+        "texto": "O melhor: você pode exportar direto em CSS, Tailwind ou shadcn com um clique.",
+        "visual": "Zoom em botões de exportação de código (Tailwind, CSS) com ícones limpos."
+      },
+      {
+        "parte": "Slide 5",
+        "texto": "Ferramenta 100% gratuita para acelerar seus projetos de Web Design. Salve este post para testar depois!",
+        "visual": "Interface do site Haishoku Sokan em destaque com o link visível."
+      }
+    ],
+    "legenda": "Cansado de usar sempre as mesmas paletas nos seus projetos de Web Design?\n\nO site 'Haishoku Sokan' transformou 581 combinações de cores do livro clássico do designer Sanzō Wada (publicado na década de 1930) em paletas modernas para interface.\n\nAlém de entregar combinações únicas, a ferramenta já faz a checagem de contraste para texto e permite exportar o código direto em CSS, Tailwind ou shadcn.\n\nUma mão na roda para acelerar o fluxo e fugir do óbvio no UI Design.\n\nJá conhecia essa ferramenta? Me conta nos comentários!\n\n#webdesign #uidesign #paletadecores #designgrafico #dicasweb",
+    "hashtags": "#webdesign #uidesign #paletadecores #designgrafico #dicasweb #tailwindcss #samsenadesigner",
+    "id": "rs-a3ed66c4b8",
+    "fonte": "Webdesigner Depot",
+    "link_original": "https://webdesignerdepot.com/haishoku-sokan-ui-color-palettes/?utm_source=rss&utm_medium=feed&utm_campaign=latest-stories",
+    "imagem_ref": "https://d3tamksjp7q04h.cloudfront.net/2026/12/29-haishoku-sokan/cover.jpg",
+    "criado_em": "2026-12-30 04:51 UTC"
+  },
+  {
+    "titulo_interno": "Análise de Rebranding: Byron Burgers por Interstate",
+    "categoria": "Branding & Marcas",
+    "formato": "Carrossel",
+    "gancho_capa": "Como essa hamburgueria misturou poesia e excentricidade britânica.",
+    "roteiro": [
+      {
+        "parte": "Slide 1 (Capa)",
+        "texto": "Blackletter, burgers e excentricidade britânica: o novo branding da Byron.",
+        "visual": "Mockup elegante mostrando o novo logotipo da Byron Burgers com tipografia Blackletter e identidade visual de alto contraste."
+      },
+      {
+        "parte": "Slide 2",
+        "texto": "A referência inesperada: a identidade foi inspirada no poeta romântico britânico Lord Byron e na atitude excêntrica britânica.",
+        "visual": "Layout limpo com tipografia clássica e uma foto em estilo editorial com clima britânico."
+      },
+      {
+        "parte": "Slide 3",
+        "texto": "O estúdio Interstate deu uma nova vida à marca, fugindo do óbvio mercado de fast-food com muita personalidade.",
+        "visual": "Apresentação de elementos de design, paleta de cores e detalhes tipográficos da nova identidade."
+      },
+      {
+        "parte": "Slide 4",
+        "texto": "O uso de fontes Blackletter (góticas modernizadas) traz um peso cultural forte e diferencia a marca dos concorrentes genéricos.",
+        "visual": "Close-up na tipografia Blackletter aplicada em embalagens ou sinalização."
+      },
+      {
+        "parte": "Slide 5",
+        "texto": "Lição para designers: um bom rebranding abraça a história e a cultura do país para criar conexões reais, não apenas visuais.",
+        "visual": "Cards lado a lado mostrando o antes e a força do novo conceito aplicado."
+      },
+      {
+        "parte": "Slide 6",
+        "texto": "O que você achou dessa escolha tipográfica inusitada para uma hamburgueria? Comente aqui embaixo! 👇",
+        "visual": "Tela final com chamada para ação, foto de perfil @samsena.designer e ícones de curtir e salvar."
+      }
+    ],
+    "legenda": "O design por trás de grandes marcas sempre tem uma boa história. 🍔🇬🇧\n\nA rede de hamburguerias Byron passou por um rebranding assinado pelo escritório Interstate, trazendo referências da literatura romântica britânica de Lord Byron e muita excentricidade.\n\nEm vez do visual comum de fast-food, eles apostaram em tipografia Blackletter modernizada e uma atmosfera tipicamente britânica, provando que personalidade forte vende.\n\nO que você achou dessa escolha? Usaria Blackletter em uma marca de alimentos? Deixa nos comentários!\n\n#branding #identidadevisual #designgrafico #brandingdesign #samsenadesigner",
+    "hashtags": "#branding #identidadevisual #designgrafico #brandingdesign #samsenadesigner",
+    "id": "rs-68752966e9",
+    "fonte": "BP&O",
+    "link_original": "https://bpando.org/2026/12/17/byron-burgers-britishness-interstate/",
+    "imagem_ref": "https://bpando.org/wp-content/uploads/byron-interstate-brand-identity-design-bpo-review-logo-wordmark-black-1024x576.avif",
+    "criado_em": "2026-12-30 04:51 UTC"
+  },
+  {
+    "titulo_interno": "Instagram libera Lives nos Reels e presentes no Brasil",
+    "categoria": "Novidades",
+    "formato": "Reels",
+    "gancho_capa": "Instagram libera Lives nos Reels e Presentes no Brasil!",
+    "roteiro": [
+      {
+        "parte": "Cena 1 (0-3s)",
+        "texto": "O Instagram acabou de liberar novidades gigantes para Lives e monetização no Brasil!",
+        "visual": "Samuel Sena na tela falando diretamente para a câmera, com print da notícia em destaque no fundo."
+      },
+      {
+        "parte": "Cena 2 (3-7s)",
+        "texto": "Agora você pode integrar suas transmissões ao vivo diretamente com os Reels, facilitando o alcance.",
+        "visual": "Gravação de tela mostrando a interface do Instagram com a nova função de Lives nos Reels."
+      },
+      {
+        "parte": "Cena 3 (7-12s)",
+        "texto": "Além disso, foram ampliadas as opções de monetização com presentes digitais e links de afiliados para criadores.",
+        "visual": "Gráficos animados na tela mostrando ícones de presentes digitais e monetização."
+      },
+      {
+        "parte": "Cena 4 (12-15s)",
+        "texto": "Essas ferramentas mudam o jogo para quem produz conteúdo e quer rentabilizar o perfil. Já testou alguma?",
+        "visual": "Samuel Sena apontando para baixo com texto na tela: 'Já recebeu a sua?'"
+      }
+    ],
+    "legenda": "O Instagram acabou de liberar recursos muito esperados no Brasil!\n\nAgora é possível integrar Lives diretamente aos Reels e expandir as opções de monetização com presentes digitais e links de afiliados.\n\nEssa é uma ótima oportunidade para criadores e profissionais aumentarem o alcance e rentabilizarem o conteúdo na plataforma.\n\nVocê já tem acesso a esses recursos por aí? Comenta aqui embaixo!\n\nFonte: Portal Publicitário\n\n#instagram #novidadesinstagram #criadoresdeconteudo #marketingdigital #samsena",
+    "hashtags": "#instagram #novidadesinstagram #criadoresdeconteudo #marketingdigital #samsena",
+    "id": "rs-39da062806",
+    "fonte": "Portal Publicitário - Redes Sociais (BR)",
+    "link_original": "https://portalpublicitario.com.br/instagram-lives-reels/",
+    "imagem_ref": "https://portalpublicitario.com.br/wp-content/uploads/2026/12/instagram-lives-reels-9gs6.webp",
+    "criado_em": "2026-12-30 04:52 UTC"
+  },
+  {
+    "titulo_interno": "Diagnóstico de UX para Recomendações de IA",
+    "categoria": "Ferramentas IA",
+    "formato": "Carrossel",
+    "gancho_capa": "Como desenhar recomendações de IA que o usuário controla",
+    "roteiro": [
+      {
+        "parte": "Slide 1 (Capa)",
+        "texto": "Como desenhar recomendações de IA que o usuário controla",
+        "visual": "Fundo escuro moderno com tipografia em destaque e elementos visuais de interface minimalista."
+      },
+      {
+        "parte": "Slide 2",
+        "texto": "A IA funciona melhor quando dá ao usuário o poder de tomar decisões informadas e assumir o controle dos próximos passos.",
+        "visual": "Gráfico simples mostrando a transição entre IA autônoma e IA centrada no usuário."
+      },
+      {
+        "parte": "Slide 3",
+        "texto": "A Smashing Magazine lançou um diagnóstico de 5 perguntas para designers de UX estruturarem o suporte à decisão.",
+        "visual": "Mockup limpo de um card de interface destacando os pontos de contato da IA."
+      },
+      {
+        "parte": "Slide 4",
+        "texto": "As 5 perguntas-chave: 1. Evidências\n2. Suposições\n3. Impactos\n4. Controles\n5. Racionais",
+        "visual": "Lista numerada com ícones minimalistas para cada um dos 5 pontos do diagnóstico."
+      },
+      {
+        "parte": "Slide 5",
+        "texto": "Em vez de apenas entregar um resultado pronto, a interface deve mostrar o 'porquê' e permitir ajustes manuais pelo usuário.",
+        "visual": "Comparativo visual lado a lado: 'Caixa Preta' vs 'Interface Transparente'."
+      },
+      {
+        "parte": "Slide 6",
+        "texto": "Quer projetar produtos de IA mais confiáveis e úteis? Salve este post e aplique o teste das 5 perguntas no seu próximo projeto.",
+        "visual": "Tela final com botões de salvar, compartilhar e chamada para ação."
+      }
+    ],
+    "legenda": "Criar interfaces que usam Inteligência Artificial vai muito além de colocar um chat na tela.\n\nSegundo um artigo recente da Smashing Magazine, as recomendações de IA funcionam melhor quando dão aos usuários o poder de tomar decisões reais e assumir o controle.\n\nPara ajudar nisso, o framework traz um diagnóstico simples de 5 perguntas focadas em:\n1. Evidências\n2. Suposições\n3. Impactos\n4. Controles\n5. Racionais\n\nMenos 'caixa preta', mais transparência e autonomia para quem usa.\n\nJá aplicou algo parecido nos seus projetos de UX/UI com IA? Comenta aqui embaixo.\n\n#uxdesign #uidesign #inteligenciaartificial #designdeinterface #uxui #ferramentasia",
+    "hashtags": "#uxdesign #uidesign #inteligenciaartificial #designdeinterface #uxui #ferramentasia",
+    "id": "rs-48fd6135e3",
+    "fonte": "Smashing Magazine",
+    "link_original": "https://smashingmagazine.com/2026/12/designing-ai-recommendations-users-can-own/",
+    "imagem_ref": "http://files.smashing.media/articles/designing-ai-recommendations-users-can-own/designing-ai-recommendations-users-can-own.jpg",
+    "criado_em": "2026-12-30 04:52 UTC"
+  },
+  {
     "titulo_interno": "Ferramentas online essenciais para designers",
     "categoria": "Web Design",
     "formato": "Carrossel",
