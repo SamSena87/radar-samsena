@@ -1,5 +1,415 @@
 [
   {
+    "titulo_interno": "ChatGPT Financeiro com GPT-6.3 Astra",
+    "categoria": "Ferramentas IA",
+    "formato": "Reels",
+    "gancho_capa": "O ChatGPT ficou especialista em finanças!",
+    "roteiro": [
+      {
+        "parte": "Cena 1 (0-3s)",
+        "texto": "A OpenAI acabou de lançar o novo ChatGPT voltado para serviços financeiros equipado com o GPT-6.3 Astra.",
+        "visual": "Tela dividida mostrando o logo da OpenAI e gráficos financeiros dinâmicos."
+      },
+      {
+        "parte": "Cena 2 (3-7s)",
+        "texto": "Ele agora conta com raciocínio financeiro muito mais forte e busca financeira aprimorada para dados complexos.",
+        "visual": "Interface de chat exibindo análises de mercado detalhadas sendo geradas rapidamente."
+      },
+      {
+        "parte": "Cena 3 (7-12s)",
+        "texto": "Além disso, traz ferramentas nativas de triagem de empresas e dados financeiros expandidos em tempo real.",
+        "visual": "Close em uma tela de dashboard corporativo com filtros de empresas ativados."
+      },
+      {
+        "parte": "Cena 4 (12-15s)",
+        "texto": "Para quem trabalha com análise de mercado ou consultoria, isso muda completamente o jogo.",
+        "visual": "Samuel Sena sorrindo na tela com elementos de IA ao fundo, apontando para o texto."
+      },
+      {
+        "parte": "Cena 5 (15-20s)",
+        "texto": "Comenta aqui embaixo: você usaria uma IA focada em finanças no seu dia a dia?",
+        "visual": "Texto grande na tela com a chamada para ação e animação de comentários."
+      }
+    ],
+    "legenda": "A OpenAI está expandindo os limites das IAs verticais!\n\nO novo ChatGPT para Serviços Financeiros com o GPT-6.3 Astra chegou trazendo recursos pesados para o mercado:\n\n📈 Raciocínio financeiro avançado\n🔍 Busca financeira aprimorada\n🏢 Ferramentas de triagem de empresas\n📊 Dados financeiros expandidos\n\nEssa atualização é um salto enorme para quem precisa cruzar dados complexos, analisar empresas e tomar decisões baseadas em relatórios gigantescos em segundos.\n\n💬 O que você acha dessa especialização das IAs por nicho? Deixa sua opinião nos comentários!\n\n#ferramentasia #chatgpt #openai #financas #inovacao #tecnologia #samsena",
+    "hashtags": "#ferramentasia #chatgpt #openai #financas #inovacao #tecnologia #samsena",
+    "id": "rs-84e64b8c45",
+    "fonte": "OpenAI News",
+    "link_original": "https://openai.com/index/chatgpt-financial-services-updates",
+    "imagem_ref": "",
+    "criado_em": "2026-12-31 04:55 UTC"
+  },
+  {
+    "titulo_interno": "O Futuro da IA em 2026 segundo o Google",
+    "categoria": "Ferramentas IA",
+    "formato": "Reels",
+    "gancho_capa": "O Google revelou o futuro da IA!",
+    "roteiro": [
+      {
+        "parte": "Cena 1 (0-3s)",
+        "texto": "O Google acabou de soltar um resumo insano com 60 grandes anúncios tecnológicos para 2026.",
+        "visual": "Grid escuro em 3D com blocos coloridos animados exibindo visuais de lançamentos de produtos Google."
+      },
+      {
+        "parte": "Cena 2 (3-7s)",
+        "texto": "Entre hardware, novidades de produtos e inteligência artificial, o foco está em como a tecnologia se integra no nosso dia a dia criativo.",
+        "visual": "Zoom rápido em mockups de interfaces limpas e minimalistas com gráficos escuros e tipografia sans-serif."
+      },
+      {
+        "parte": "Cena 3 (7-12s)",
+        "texto": "Para quem trabalha com design e ferramentas digitais, acompanhar essas atualizações não é opcional, é sobrevivência de mercado.",
+        "visual": "Tela dividida mostrando referências de design moderno em dark mode e ícones de IA em transição fluida."
+      },
+      {
+        "parte": "Cena 4 (12-15s)",
+        "texto": "Quer saber quais dessas novidades vão mudar a sua rotina de criação? Comenta aqui embaixo '2026' que eu te conto.",
+        "visual": "Chamada para ação em texto grande na tela com o arroba @samsena.designer em destaque."
+      }
+    ],
+    "legenda": "O Google jogou a carta do futuro na mesa!\n\nA gigante de tecnologia publicou um recap com 60 dos seus maiores anúncios e lançamentos previstos e em andamento para 2026.\n\nEnvolvendo desde novas soluções de hardware até avanços massivos em inteligência artificial e ecossistema de produtos, o movimento mostra para onde o mercado está caminhando.\n\nPara nós, designers, criativos e profissionais que usam IA todos os dias, entender essas mudanças é o que separa quem lidera o mercado de quem apenas acompanha.\n\nQual área da tecnologia te surpreendeu mais ultimamente? Conta aqui nos comentários.\n\nJá aproveita e compartilha esse post com aquele amigo que precisa ficar por dentro das novidades!",
+    "hashtags": "#ferramentasia #inteligenciaartificial #googleai #inovacao #designgrafico #tecnologia #samsenadesigner",
+    "id": "rs-aa712122c3",
+    "fonte": "Google AI Blog",
+    "link_original": "https://blog.google/innovation-and-ai/technology/ai/google-announcements-recap-2026/",
+    "imagem_ref": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/00-hero-2026-static-no-months.max-600x600.format-webp.webp",
+    "criado_em": "2026-12-31 04:55 UTC"
+  },
+  {
+    "titulo_interno": "Como remover o Gemini do Google Docs",
+    "categoria": "Ferramentas IA",
+    "formato": "Reels",
+    "gancho_capa": "Cansado do pop-up de IA no Google Docs?",
+    "roteiro": [
+      {
+        "parte": "Cena 1 (0-3s)",
+        "texto": "Cansado daqueles pop-ups irritantes do 'Escreva com Gemini' atrapalhando sua digitação no Google Docs? Veja como desativar isso agora.",
+        "visual": "Zoom in na tela de um computador mostrando o pop-up do Gemini aparecendo no Google Docs."
+      },
+      {
+        "parte": "Cena 2 (3-8s)",
+        "texto": "A boa notícia é que você não precisa conviver com eles. Vá até as configurações da sua conta e procure pelas opções de assistência inteligente e IA.",
+        "visual": "Gravação de tela rápida (screen recording) mostrando o cursor navegando pelos menus de configuração do Google Docs/Workspace."
+      },
+      {
+        "parte": "Cena 3 (8-15s)",
+        "texto": "Basta desmarcar a opção de integração com recursos de IA generativa e pronto. Documento limpo de novo, sem distrações na tela.",
+        "visual": "Print da tela destacando o botão de desativar/desmarcar a função de IA, seguido de um sinal de positivo com o documento limpo."
+      }
+    ],
+    "legenda": "Esses pop-ups de IA no Google Docs aparecendo toda hora para escrever por você estão te irritando ou você está usando?\n\nMuitas vezes a gente só quer um editor de texto limpo, sem distrações ou sugestões automáticas pulando na tela a cada parágrafo.\n\nA boa notícia é que dá para desativar essa função nas configurações da sua conta se você preferir focar 100% no seu próprio texto.\n\nJá conhecia esse caminho ou prefere deixar a IA ativada para te ajudar nos rascunhos? Me conta aqui nos comentários! 👇",
+    "hashtags": "#ferramentasia #googledocs #produtividade #dicasdetecnologia #samsena",
+    "id": "rs-524361ee29",
+    "fonte": "TechCrunch AI",
+    "link_original": "https://techcrunch.com/2026/12/30/how-to-turn-off-ai-in-your-google-docs/",
+    "imagem_ref": "",
+    "criado_em": "2026-12-31 04:55 UTC"
+  },
+  {
+    "titulo_interno": "Os carros mais lidos do Design Milk em 2026",
+    "categoria": "Branding & Marcas",
+    "formato": "Carrossel",
+    "gancho_capa": "O design automotivo que parou a internet em 2026",
+    "roteiro": [
+      {
+        "parte": "Slide 1 (Capa)",
+        "texto": "O design automotivo que parou a internet em 2026",
+        "visual": "Render 3D futurista e minimalista de um carro elétrico em tom pastel à beira-mar."
+      },
+      {
+        "parte": "Slide 2",
+        "texto": "O Design Milk revelou os 5 carros mais lidos do ano. E o foco total foi em ousadia, proporção e nostalgia moderna.",
+        "visual": "Mockup de tela de celular mostrando o artigo do Design Milk com tipografia limpa."
+      },
+      {
+        "parte": "Slide 3",
+        "texto": "Destaque 1: Um Porsche elétrico em escala de quatro quintos. Menor, agressivo e focado na pureza da forma clássica.",
+        "visual": "Close no perfil lateral de um carro esportivo compacto com linhas aerodinâmicas marcantes."
+      },
+      {
+        "parte": "Slide 4",
+        "texto": "Destaque 2: Uma picape com paleta de cores inspirada na Crayola. Brincando com o lúdico e o industrial no mesmo produto.",
+        "visual": "Picape moderna com pintura em cores vibrantes e acabamento fosco."
+      },
+      {
+        "parte": "Slide 5",
+        "texto": "Destaque 3: Um Fiat feito sob medida para o litoral. Minimalismo funcional pensado exclusivamente para o estilo de vida costeiro.",
+        "visual": "Carro compacto estilo retrô estacionado em uma estrada de terra perto da praia."
+      },
+      {
+        "parte": "Slide 6",
+        "texto": "O que a gente aprende? O design de produto e automotivo está cada vez mais corajoso, unindo nostalgia e proporções inesperadas.",
+        "visual": "Grid com os três conceitos de carros lado a lado em fundo neutro."
+      },
+      {
+        "parte": "Slide 7",
+        "texto": "Qual desses conceitos você teria na sua garagem? Comenta aqui embaixo! 👇",
+        "visual": "Tela final com branding discreto @samsena.designer e ícones de curtir e comentar."
+      }
+    ],
+    "legenda": "O Design Milk divulgou a lista com os projetos automotivos que mais chamaram atenção do público em 2026 — e o resultado prova que o design ousado veio para ficar. \n\nTivemos desde um Porsche elétrico reduzido a quatro quintos do tamanho original até uma picape com cores dignas de caixa de giz de cera e um Fiat focado na estética praiana.\n\nPara nós, designers, o mais legal é ver como proporções inusitadas e paletas de cores fora do padrão conseguem capturar a atenção e gerar desejo imediato.\n\nQual desses conceitos faz mais o seu estilo? Comenta aqui embaixo!\n\n#branding #designindustrial #designautomotivo #inovacao #designgrafico #samsena",
+    "hashtags": "#branding #designindustrial #designautomotivo #inovacao #designgrafico #samsena",
+    "id": "rs-ac3991c34d",
+    "fonte": "Design Milk",
+    "link_original": "https://design-milk.com/most-read-car-stories-2026/",
+    "imagem_ref": "https://design-milk.com/images/2026/10/garage-italia-fiat-1500x814.png",
+    "criado_em": "2026-12-31 04:55 UTC"
+  },
+  {
+    "titulo_interno": "Análise das Melhores Identidades Visuais de 2026 segundo o BP&O",
+    "categoria": "Branding & Marcas",
+    "formato": "Carrossel",
+    "gancho_capa": "O melhor do Branding mundial em 2026",
+    "roteiro": [
+      {
+        "parte": "Slide 1 (Capa)",
+        "texto": "O melhor do Branding mundial em 2026 segundo o BP&O",
+        "visual": "Design minimalista e elegante com tipografia moderna, mostrando colagem rápida de logotipos conceituais."
+      },
+      {
+        "parte": "Slide 2",
+        "texto": "O renomado portal BP&O selecionou seus 10 projetos favoritos de identidade visual do ano. Vamos aos destaques que todo designer precisa conhecer.",
+        "visual": "Fundo limpo com destaque em destaque para o selo 'BP&O Favourites 2026'."
+      },
+      {
+        "parte": "Slide 3",
+        "texto": "Destaque 1: Marblex, criado pela Koto. Um projeto de branding robusto e focado no futuro.",
+        "visual": "Mockup moderno de identidade visual tecnológica, estilo dash ou aplicativo, criado pela Koto."
+      },
+      {
+        "parte": "Slide 4",
+        "texto": "Destaque 2: HotDog, desenvolvido pela SMLXL. Minimalismo e ousadia tipográfica na mesma identidade.",
+        "visual": "Apresentação de embalagem e tipografia marcante com identidade visual contemporânea."
+      },
+      {
+        "parte": "Slide 5",
+        "texto": "Destaque 3: Evil Ray (por Seachange) e Gaptooth Soda (por Saint Urbain). Conceito e personalidade aplicados na prática.",
+        "visual": "Imagens de rótulos e latas de soda com design editorial e ilustrações conceituais."
+      },
+      {
+        "parte": "Slide 6",
+        "texto": "O que esses projetos têm em comum? Consistência conceitual, tipografias fortes e sistemas visuais altamente adaptáveis.",
+        "visual": "Gráfico simples de tópicos listando 'Conceito', 'Tipografia' e 'Adaptabilidade'."
+      },
+      {
+        "parte": "Slide 7",
+        "texto": "Qual dessas marcas você testaria no seu portfólio? Salve este post e comente qual seu estilo favorito!",
+        "visual": "Call to action claro com ícones de salvar e compartilhar."
+      }
+    ],
+    "legenda": "O portal BP&O acabou de divulgar sua lista com as 10 melhores identidades visuais de 2026, reunindo projetos de peso criados por agências renomadas.\n\nNomes como Koto (com Marblex), SMLXL (com HotDog), Seachange e Saint Urbain mostram para onde o design de marcas está caminhando: sistemas visuais fortes, tipografias marcantes e muita personalidade no packaging.\n\nAnalisar referências internacionais como essas é essencial para elevar o nível dos seus projetos de branding.\n\n💬 Qual estilo de identidade visual você mais usa nos seus projetos? Conta aqui nos comentários!\n\n🔗 Quer conferir a lista completa? O link original do BP&O está nos meus Stories.\n\n#branding #identidadevisual #designgrafico #designdeembalagem #portfólio",
+    "hashtags": "#branding #identidadevisual #designgrafico #webdesign #inteligenciaartificial",
+    "id": "rs-0704f12f53",
+    "fonte": "BP&O",
+    "link_original": "https://bpando.org/2026/12/30/best-branding-2026/",
+    "imagem_ref": "https://bpando.org/wp-content/uploads/best-branding-of-2026-bpo-ten-favourites-1024x682.jpg",
+    "criado_em": "2026-12-31 04:55 UTC"
+  },
+  {
+    "titulo_interno": "Análise de Rebranding: Eyebeam por Mother Design",
+    "categoria": "Branding & Marcas",
+    "formato": "Carrossel",
+    "gancho_capa": "A identidade visual que muda de forma",
+    "roteiro": [
+      {
+        "parte": "Slide 1 (Capa)",
+        "texto": "A identidade visual que se distorce e se adapta",
+        "visual": "Mockup tipográfico mostrando o logotipo geometricamente esticado em diferentes frames, fundo minimalista."
+      },
+      {
+        "parte": "Slide 2",
+        "texto": "O que é o Eyebeam? Fundado em 1998 por John S. Johnson, começou como um experimento na interseção entre arte e tecnologia.",
+        "visual": "Linha do tempo limpa ou foto de arquivo estilizada com tom futurista."
+      },
+      {
+        "parte": "Slide 3",
+        "texto": "O desafio da Mother Design: Criar uma marca que refletisse essa essência mutável, conectando inovação, arte digital e tecnologia.",
+        "visual": "Paleta de cores sóbria em contraste com formas geométricas flexíveis em vetor."
+      },
+      {
+        "parte": "Slide 4",
+        "texto": "A solução: Um wordmark geométrico que faz morphing, esticando-se em frames que se adaptam perfeitamente a diferentes mídias e conteúdos.",
+        "visual": "Gráfico sequencial mostrando o logotipo se transformando em três estados diferentes."
+      },
+      {
+        "parte": "Slide 5",
+        "texto": "O resultado é um sistema vivo e dinâmico, que foge do estático e traduz visualmente a evolução constante da tecnologia.",
+        "visual": "Aplicações da marca em mídias digitais, cartazes e protótipos de interfaces."
+      },
+      {
+        "parte": "Slide 6",
+        "texto": "Branding não é só um logotipo fixo. É criar sistemas adaptáveis que contam histórias. O que você achou dessa identidade? Comente aqui embaixo!",
+        "visual": "Call to action com fundo em destaque e espaço para comentários."
+      }
+    ],
+    "legenda": "Já pensou em criar uma identidade visual que literalmente muda de forma?\n\nA Mother Design desenvolveu um rebranding incrível para o Eyebeam, transformando o logotipo geométrico em um sistema que faz 'morphing', adaptando-se perfeitamente aos universos da arte e da tecnologia.\n\nFundado em 1998, o Eyebeam precisava de uma marca que refletisse sua essência mutável e inovadora. O resultado é um sistema dinâmico que foge do padrão estático.\n\nO que você acha de identidades visuais dinâmicas assim? Deixe sua opinião nos comentários!\n\n#branding #identidadevisual #designgrafico #motherdesign #designbranding",
+    "hashtags": "#branding #identidadevisual #designgrafico #motherdesign #designbranding",
+    "id": "rs-87316db853",
+    "fonte": "Abduzeedo",
+    "link_original": "https://abduzeedo.com/eyebeam-morphing-brand-identity-mother-design/",
+    "imagem_ref": "https://cms.abduzeedo.com/sites/default/files/originals/hero_eyebeam-mother-design.jpg",
+    "criado_em": "2026-12-31 04:55 UTC"
+  },
+  {
+    "titulo_interno": "Spotify Wrapped no Design e Publicidade",
+    "categoria": "Branding & Marcas",
+    "formato": "Carrossel",
+    "gancho_capa": "Sua retrospectiva de publicidade virou um Wrapped!",
+    "roteiro": [
+      {
+        "parte": "Slide 1 (Capa)",
+        "texto": "Sua retrospectiva de publicidade virou um Wrapped!",
+        "visual": "Fundo estilo Spotify Wrapped com tipografia forte e moderna nas cores verde e preto."
+      },
+      {
+        "parte": "Slide 2",
+        "texto": "O Wrapped 2026 chegou. Mas em vez de músicas, a trilha sonora foi: 'Tem como subir isso pra ontem?'",
+        "visual": "Mockup de player de música minimalista com o texto como se fosse o nome da faixa."
+      },
+      {
+        "parte": "Slide 3",
+        "texto": "A ideia é transformar frases clássicas de reuniões, prazos apertados e campanhas do ano em um carrossel de 15 cards com muito humor e identidade visual.",
+        "visual": "Layout dividido mostrando cards coloridos com frases típicas de agência."
+      },
+      {
+        "parte": "Slide 4",
+        "texto": "O passo a passo: 1. Colete as frases mais marcantes do ano com clientes e equipe. 2. Aplique a estética visual que imita a famosa retrospectiva.",
+        "visual": "Interface gráfica simulando a organização de ideias ou post-its digitais."
+      },
+      {
+        "parte": "Slide 5",
+        "texto": "Quer o prompt exato para criar esse carrossel no seu perfil? Comenta 'WRAPPED' aqui embaixo que eu te envio!",
+        "visual": "Tela final com chamada para ação destacada e elementos gráficos de design."
+      }
+    ],
+    "legenda": "O fenômeno do Spotify Wrapped invadiu a publicidade e o design!\n\nEm vez de listar as músicas mais ouvidas do ano, a ideia é usar a mesma identidade visual icônica para zoar os bastidores da profissão: prazos apertados, reuniões que poderiam ser e-mails e frases icônicas de clientes.\n\nÉ uma forma criativa, leve e super engajadora de fechar o ano no feed.\n\n💡 Quer o prompt e o passo a passo para montar esse carrossel com a sua cara?\n\nComenta 'WRAPPED' aqui nos comentários que eu te mando os detalhes!\n\n#designgrafico #publicidade #direcaodearte #socialmedia #samsena",
+    "hashtags": "#branding #identidadevisual #designgrafico #webdesign #inteligenciaartificial",
+    "id": "rs-5cd51d254b",
+    "fonte": "Portal Publicitário - Redes Sociais (BR)",
+    "link_original": "https://portalpublicitario.com.br/spotify-wrapped-2026-retrospectiva-trabalho/",
+    "imagem_ref": "https://portalpublicitario.com.br/wp-content/uploads/2026/12/spotify-wrapped-2026-prompts-passo-passo-2td6.webp",
+    "criado_em": "2026-12-31 04:56 UTC"
+  },
+  {
+    "titulo_interno": "O que a antropologia explica sobre a nossa atenção",
+    "categoria": "Branding & Marcas",
+    "formato": "Carrossel",
+    "gancho_capa": "Como a nossa atenção molda o design atual",
+    "roteiro": [
+      {
+        "parte": "Slide 1 (Capa)",
+        "texto": "Como a nossa atenção molda o design atual",
+        "visual": "Design minimalista com tipografia forte em destaque, fundo escuro e elementos de interface desfocados."
+      },
+      {
+        "parte": "Slide 2",
+        "texto": "No episódio 83 do Naruhodo Entrevista, Leticia Cesarino traz uma aula sobre como consumimos conteúdo e nos relacionamos com as plataformas.",
+        "visual": "Layout limpo com citação em destaque e foto estilizada da convidada ou ícone de podcast."
+      },
+      {
+        "parte": "Slide 3",
+        "texto": "Para quem cria marcas, interfaces ou conteúdo visual, entender o comportamento humano não é opcional — é a base de tudo.",
+        "visual": "Ícones minimalistas representando conexões, cérebro e design gráfico."
+      },
+      {
+        "parte": "Slide 4",
+        "texto": "A forma como a informação é distribuída hoje exige dos designers soluções muito mais dinâmicas e adaptadas à escassez de tempo.",
+        "visual": "Gráfico abstrato mostrando fluxo de dados e atenção."
+      },
+      {
+        "parte": "Slide 5",
+        "texto": "Quer projetar marcas e interfaces melhores? Comece entendendo para onde vai o foco do seu usuário. Ouça o episódio completo no B9.",
+        "visual": "Card final com chamada para ação, logo sutil e indicação de salvamento."
+      }
+    ],
+    "legenda": "Você já parou para pensar em como a sua atenção é disputada a cada segundo?\n\nNo episódio 83 do Naruhodo Entrevista, a conversa com Leticia Cesarino traz reflexões profundas sobre o comportamento contemporâneo e a nossa relação com as mídias.\n\nPara quem trabalha com design, branding e criação, absorver esse tipo de repertório muda completamente a forma de projetar experiências e identidades visuais.\n\nVai lá conferir no portal do B9 e depois me conta: qual foi o último insight que mudou a forma como você cria?\n\n#branding #designgrafico #comportamento #estrategia #samsenadesigner",
+    "hashtags": "#branding #designgrafico #comportamento #estrategia #samsenadesigner #b9 #naruhodo",
+    "id": "rs-6ad10ff0f8",
+    "fonte": "B9 (BR)",
+    "link_original": "https://www.b9.com.br/naruhodo/naruhodo-entrevista-83-leticia-cesarino/",
+    "imagem_ref": "https://storage.ghost.io/c/b8/a4/b8a4ba23-e08d-42f7-b459-b1bcab5b8867/content/images/2026/12/naruhodo-entrevista-capa-retangulo-83.png",
+    "criado_em": "2026-12-31 04:56 UTC"
+  },
+  {
+    "titulo_interno": "FBI investiga roubo de código do Gemini da Google",
+    "categoria": "Ferramentas IA",
+    "formato": "Reels",
+    "gancho_capa": "FBI investiga roubo de código do Gemini da Google!",
+    "roteiro": [
+      {
+        "parte": "Cena 1 (0-3s)",
+        "texto": "O FBI entrou no caso: código do Google Gemini foi roubado!",
+        "visual": "Samuel Sena na tela falando sério com prints da notícia ao fundo ou efeito de glitch"
+      },
+      {
+        "parte": "Cena 2 (3-7s)",
+        "texto": "Segundo o Financial Times, hackers conseguiram extrair códigos de dois modelos recém-lançados da inteligência artificial do Google.",
+        "visual": "Gráficos na tela simulando invasão e o logo do Google Gemini"
+      },
+      {
+        "parte": "Cena 3 (7-12s)",
+        "texto": "A gigante de tecnologia está trabalhando diretamente com a agência federal para investigar a extensão do vazamento dos novos modelos.",
+        "visual": "Texto em destaque na tela: 'Investigação em andamento'"
+      },
+      {
+        "parte": "Cena 4 (12-15s)",
+        "texto": "Isso acende um alerta gigante sobre a segurança no desenvolvimento de IAs. Me siga para não perder os próximos capítulos.",
+        "visual": "Samuel Sena apontando para o botão de seguir na tela"
+      }
+    ],
+    "legenda": "O buraco é mais embaixo.\n\nO FBI está investigando oficialmente o ataque cibernético contra o Google que resultou no roubo de códigos de dois modelos recentes do Gemini AI.\n\nA informação foi revelada pelo Financial Times, confirmando que a empresa está colaborando com a agência para apurar os danos e a extensão do que foi levado.\n\nÀ medida que as IAs avançam, a segurança dos códigos-fonte se torna o maior desafio da indústria.\n\nO que você acha dessa história toda? Comenta aqui embaixo.\n\n#inteligenciaartificial #googlegemini #cybersecurity #tecnologia #noticias",
+    "hashtags": "#inteligenciaartificial #googlegemini #cybersecurity #tecnologia #noticias",
+    "id": "rs-faf6d90829",
+    "fonte": "The Verge AI",
+    "link_original": "https://www.theverge.com/tech/1063534/google-gemini-hydrogen-carbon-ai-code-theft-fbi",
+    "imagem_ref": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/04/STK255_Google_Gemini_B_474198.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100",
+    "criado_em": "2026-12-31 04:56 UTC"
+  },
+  {
+    "titulo_interno": "Novo arquivo de design que dá crédito a todos os criadores",
+    "categoria": "Web Design",
+    "formato": "Carrossel",
+    "gancho_capa": "O fim do design anônimo na web?",
+    "roteiro": [
+      {
+        "parte": "Slide 1 (Capa)",
+        "texto": "O fim do design anônimo na web?",
+        "visual": "Mockup moderno de um site minimalista escuro mostrando interfaces de alta qualidade, com tipografia forte em destaque."
+      },
+      {
+        "parte": "Slide 2",
+        "texto": "Conheça o Memorables: um novo arquivo de design que seleciona manualmente sites, interfaces, motion design e tipografia.",
+        "visual": "Interface limpa de um site de curadoria de design, destacando diferentes categorias criativas."
+      },
+      {
+        "parte": "Slide 3",
+        "texto": "O grande diferencial: ele nomeia cada criador por trás de cada peça. Chega de créditos perdidos no portfólio.",
+        "visual": "Detalhe de um projeto mostrando avatares e nomes dos designers, desenvolvedores e tipógrafos responsáveis."
+      },
+      {
+        "parte": "Slide 4",
+        "texto": "Além disso, a plataforma agora conta com um conector próprio que permite que assistentes de IA busquem referências direto no arquivo.",
+        "visual": "Ícone de IA conectado a um banco de dados de design, estilo vetor minimalista em cores vibrantes."
+      },
+      {
+        "parte": "Slide 5",
+        "texto": "Uma ferramenta poderosa tanto para valorizar quem executa quanto para quem busca referências de alto nível.",
+        "visual": "Tela dividida mostrando navegação fluida em dispositivos móveis e desktop."
+      },
+      {
+        "parte": "Slide 6",
+        "texto": "O que você acha de plataformas que dao crédito nominal a todo o time de criação? Comente aqui embaixo! 👇",
+        "visual": "Fundo escuro com a pergunta em destaque e elementos gráficos sutis de interface."
+      }
+    ],
+    "legenda": "O reconhecimento no design acaba de ganhar um aliado de peso.\n\nO Memorables é um novo arquivo de design que faz uma curadoria manual de sites, interfaces, motion design e tipografia — mas com um detalhe fundamental: ele nomeia cada criador envolvido no projeto.\n\nAlém de valorizar quem realmente faz o trabalho acontecer, a plataforma agora integrou um conector que permite que assistentes de IA busquem referências diretamente no seu arquivo.\n\nÉ inspiração de alto nível combinada com valorização profissional e tecnologia.\n\nJá conhecia a iniciativa? Me conta nos comentários o que você acha de plataformas focadas em dar créditos nominais aos criadores. 💬\n\n#webdesign #designgrafico #uiux #referencias #diretodearte #portfólio",
+    "hashtags": "#webdesign #designgrafico #uiux #referencias #diretodearte #portfólio #samsenadesigner",
+    "id": "rs-f2862a61b7",
+    "fonte": "Webdesigner Depot",
+    "link_original": "https://webdesignerdepot.com/memorables-credited-design-archive/?utm_source=rss&utm_medium=feed&utm_campaign=latest-stories",
+    "imagem_ref": "https://d3tamksjp7q04h.cloudfront.net/2026/12/30-memorables/cover.jpg",
+    "criado_em": "2026-12-31 04:56 UTC"
+  },
+  {
     "titulo_interno": "O melhor design do ano não estava nas telas",
     "categoria": "Branding & Marcas",
     "formato": "Carrossel",
