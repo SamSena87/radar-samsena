@@ -1,5 +1,415 @@
 [
   {
+    "titulo_interno": "O custo invisível dos data centers de IA da Meta",
+    "categoria": "Ferramentas IA",
+    "formato": "Carrossel",
+    "gancho_capa": "O preço oculto da Inteligência Artificial em 2026",
+    "roteiro": [
+      {
+        "parte": "Slide 1 (Capa)",
+        "texto": "O preço oculto da Inteligência Artificial em 2026",
+        "visual": "Prompt IA: Dark cinematic data center mixed with green energy poles, dramatic lighting, 8k --ar 4:5"
+      },
+      {
+        "parte": "Slide 2",
+        "texto": "No início do ano, o novo data center de IA da Meta na Luisiana (EUA) gerou alerta.",
+        "visual": "Gráfico minimalista comparando o tamanho de uma cidade com o consumo de um data center."
+      },
+      {
+        "parte": "Slide 3",
+        "texto": "A previsão era consumir o TRIPLO de eletricidade gerada anualmente pela cidade de Nova Orleans.",
+        "visual": "Tipografia grande em destaque: '3x o consumo de Nova Orleans'."
+      },
+      {
+        "parte": "Slide 4",
+        "texto": "Para suprir essa demanda gigante do projeto de US$ 27 bilhões, a concessionária local planejou construir três novas usinas de gás.",
+        "visual": "Ícones de energia e cifrões ($27B) conectados por linhas de fluxo."
+      },
+      {
+        "parte": "Slide 5",
+        "texto": "O crescimento acelerado da IA traz uma conta pesada para a infraestrutura de energia real.",
+        "visual": "Prompt IA: Abstract server racks transitioning into glowing power lines, tech design --ar 4:5"
+      },
+      {
+        "parte": "Slide 6",
+        "texto": "Como designer ou criador, você já pensou no impacto físico e energético por trás das ferramentas que usamos todo dia?",
+        "visual": "Layout limpo com fundo escuro e tipografia moderna em destaque."
+      }
+    ],
+    "legenda": "A corrida pela Inteligência Artificial não está acontecendo apenas nas telas.\n\nUm relatório recente do The Verge mostrou o tamanho do impacto energético de projetos como o novo data center da Meta na Luisiana — avaliado em US$ 27 bilhões.\n\nA demanda por eletricidade é tão alta que superaria o consumo anual de uma cidade inteira como Nova Orleans, exigindo a construção de novas usinas de gás para abastecer a infraestrutura.\n\nA tecnologia avança rápido, mas a conta ambiental e energética dos data centers começa a cobrar seu preço no mundo real.\n\nO que você acha desse impacto? Comente aqui embaixo.\n\n#FerramentasIA #InteligenciaArtificial #DataCenter #TechNews #SamuelSena",
+    "hashtags": "#FerramentasIA #InteligenciaArtificial #DataCenter #TechNews #Inovacao #SamuelSena",
+    "id": "rs-9b43c2f9ab",
+    "fonte": "The Verge AI",
+    "link_original": "https://www.theverge.com/report/1057753/ai-tech-data-center-influence-energy-electricity-grids",
+    "imagem_ref": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/POWER-DATA.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100",
+    "criado_em": "2026-12-31 23:12 UTC"
+  },
+  {
+    "titulo_interno": "Words Meet Forms: Tipografia Conceitual",
+    "categoria": "Branding & Marcas",
+    "formato": "Carrossel",
+    "gancho_capa": "Quando a palavra vira a própria forma.",
+    "roteiro": [
+      {
+        "parte": "Slide 1 (Capa)",
+        "texto": "Quando a palavra vira a própria forma.",
+        "visual": "Layout minimalista com um pôster tipográfico do projeto Words Meet Forms em destaque no centro."
+      },
+      {
+        "parte": "Slide 2",
+        "texto": "O designer Hugo Gamblin criou o projeto 'Words Meet Forms'. A ideia é simples: transformar uma palavra do dia a dia em um pôster tipográfico conceitual.",
+        "visual": "Mockup limpo mostrando uma série de pôsteres tipográficos na parede."
+      },
+      {
+        "parte": "Slide 3",
+        "texto": "Mais do que apenas 'parecer bonito', o objetivo é dar à tipografia um papel ativo na transmissão do significado, fundindo o texto com o próprio objeto ou conceito.",
+        "visual": "Close em um dos pôsteres onde as letras se interagem diretamente com a forma visual do conceito."
+      },
+      {
+        "parte": "Slide 4",
+        "texto": "Isso prova que a tipografia vai muito além de escolher uma fonte bonita. Ela é um elemento visual narrativo poderoso na identidade visual.",
+        "visual": "Gráfico de texto dividido em duas colunas: Tipografia Comum vs Tipografia Narrativa."
+      },
+      {
+        "parte": "Slide 5",
+        "texto": "Quer elevar seus projetos de design? Pense em como o formato das letras pode contar a história antes mesmo de lerem o conteúdo. Salve este post e compartilhe com um designer!",
+        "visual": "Call to action com ícones de salvar e compartilhar, mantendo a identidade visual do perfil."
+      }
+    ],
+    "legenda": "A tipografia nunca deve ser apenas decorativa.\n\nO projeto 'Words Meet Forms', criado por Hugo Gamblin, transforma palavras cotidianas em pôsteres onde o texto e a forma se fundem, dando um propósito muito mais interessante para as letras.\n\nEsse tipo de trabalho nos lembra que o design gráfico inteligente explora o significado visual do texto, indo muito além de apenas escolher uma fonte bonita.\n\nComenta aqui embaixo: você costuma explorar tipografia experimental nos seus projetos de identidade visual?",
+    "hashtags": "#designgrafico #tipografia #branding #identidadevisual #direcaodearte #webdesignerdepot",
+    "id": "rs-795e372d15",
+    "fonte": "Webdesigner Depot",
+    "link_original": "https://webdesignerdepot.com/words-meet-forms-typographic-posters/?utm_source=rss&utm_medium=feed&utm_campaign=latest-stories",
+    "imagem_ref": "https://d3tamksjp7q04h.cloudfront.net/2026/12/31-words-meet-forms/cover.jpg",
+    "criado_em": "2026-12-31 23:12 UTC"
+  },
+  {
+    "titulo_interno": "Busque pessoas direto no ChatGPT com Firecrawl",
+    "categoria": "Ferramentas IA",
+    "formato": "Reels",
+    "gancho_capa": "Busque dados de 250M+ pessoas direto no ChatGPT!",
+    "roteiro": [
+      {
+        "parte": "Cena 1 (0-3s)",
+        "texto": "Cansado de garimpar dados na web? Acabou de lançar o Firecrawl People Search.",
+        "visual": "Print da página do Product Hunt destacando 'Firecrawl People Search' com animação de zoom."
+      },
+      {
+        "parte": "Cena 2 (3-7s)",
+        "texto": "Agora você pode pesquisar em uma base com mais de 250 milhões de pessoas diretamente dentro do ChatGPT e do Claude.",
+        "visual": "Gravação de tela rápida mostrando a interface do ChatGPT sendo utilizada com a nova ferramenta."
+      },
+      {
+        "parte": "Cena 3 (7-12s)",
+        "texto": "Isso acelera prospecção, pesquisa de mercado e networking como você nunca viu.",
+        "visual": "Gráfico dinâmico mostrando economia de tempo na prospecção de clientes."
+      },
+      {
+        "parte": "Cena 4 (12-15s)",
+        "texto": "Já conhecia essa? Comenta aqui embaixo o que achou e me segue para mais hacks de IA.",
+        "visual": "Tela final com foto do Samuel Sena (@samsena.designer) e call to action para seguir o perfil."
+      }
+    ],
+    "legenda": "A produtividade em IA não para de evoluir.\n\nO Firecrawl acabou de lançar o People Search no Product Hunt, permitindo buscar em uma base de mais de 250 milhões de pessoas diretamente no ChatGPT e no Claude.\n\nPara quem trabalha com web design, prospecção e estratégia, isso muda o jogo na hora de buscar informações qualificadas sem sair da sua IA favorita.\n\nJá testou essa novidade? Me conta nos comentários o que achou!\n\n#ferramentasia #chatgpt #produtividade #designers #samsena",
+    "hashtags": "#ferramentasia #chatgpt #claude #inteligenciaartificial #webdesign #prospeccao #samsenadesigner",
+    "id": "rs-b58ffa21d3",
+    "fonte": "Product Hunt",
+    "link_original": "https://www.producthunt.com/products/extract-by-firecrawl",
+    "imagem_ref": "",
+    "criado_em": "2026-12-31 23:13 UTC"
+  },
+  {
+    "titulo_interno": "Pantone 2027: Aqua Splash",
+    "categoria": "Branding & Marcas",
+    "formato": "Carrossel",
+    "gancho_capa": "A cor de 2027 já foi escolhida!",
+    "roteiro": [
+      {
+        "parte": "Slide 1 (Capa)",
+        "texto": "AQUA SPLASH: A cor do ano de 2027 pela Pantone",
+        "visual": "Fundo em tom azul-esverdeado vibrante (Aqua Splash), tipografia moderna e limpa em branco, com o selo simulado de cor do ano."
+      },
+      {
+        "parte": "Slide 2",
+        "texto": "O que é o Aqua Splash?\n\nÉ uma mistura equilibrada entre o azul e o verde, pensada para antecipar as tendências globais de design e comportamento.",
+        "visual": "Layout dividido mostrando a transição visual entre tons de azul e verde, formando o Aqua Splash no centro."
+      },
+      {
+        "parte": "Slide 3",
+        "texto": "O significado por trás da escolha\n\nA cor conecta diretamente conceitos fundamentais para os próximos anos:\n• Bem-estar\n• Sustentabilidade global\n• Inovação no design",
+        "visual": "Texto em tópicos organizados com ícones minimalistas em um fundo neutro escuro."
+      },
+      {
+        "parte": "Slide 4",
+        "texto": "Como isso impacta o Branding?\n\nMarcas que atuam com tecnologia, saúde, ecologia e lifestyle já devem começar a mapear essa tonalidade para futuras aplicações em identidade visual e embalagens.",
+        "visual": "Mockup simples de uma embalagem ou identidade visual aplicada usando o tom Aqua Splash como destaque."
+      },
+      {
+        "parte": "Slide 5",
+        "texto": "E aí, designer?\n\nComo você pretende aplicar essa vibe de bem-estar e sustentabilidade nos seus próximos projetos de branding?\n\nSalva esse post para não esquecer e me conta nos comentários o que achou da escolha!",
+        "visual": "Chamada para ação limpa, destacando o botão de salvar e a caixa de comentários."
+      }
+    ],
+    "legenda": "A Pantone já deu o papo sobre o futuro!\n\nO Aqua Splash foi eleito a cor do ano de 2027. Misturando azul e verde, essa tonalidade chega para conectar design, bem-estar e sustentabilidade global.\n\nPara nós que trabalhamos com branding, identidade visual e criação, antecipar essas tendências é essencial para posicionar marcas à frente do mercado.\n\nE você? O que achou dessa escolha para 2027? Deixa nos comentários!\n\nFonte: Portal Publicitário",
+    "hashtags": "#branding #identidadevisual #designgrafico #pantone #tendencias #design #samsenadesigner",
+    "id": "rs-8a9394d5d0",
+    "fonte": "Portal Publicitário - Design (BR)",
+    "link_original": "https://portalpublicitario.com.br/cor-do-ano-pantone/",
+    "imagem_ref": "https://portalpublicitario.com.br/wp-content/uploads/2026/12/cor-ano-pantone-24vi.webp",
+    "criado_em": "2026-12-31 23:13 UTC"
+  },
+  {
+    "titulo_interno": "Por que o Lápis e Papel Vencem a IA em 2026",
+    "categoria": "Branding & Marcas",
+    "formato": "Carrossel",
+    "gancho_capa": "O segredo analógico que os designers esqueceram",
+    "roteiro": [
+      {
+        "parte": "Slide 1 (Capa)",
+        "texto": "O segredo analógico que os melhores designers estão usando em 2026.",
+        "visual": "Mão segurando um lápis sobre um sketchbook com esboços rústicos e um tablet ao fundo."
+      },
+      {
+        "parte": "Slide 2",
+        "texto": "Em plena era da inteligência artificial e telas digitais, o bom e velho lápis no papel continua insubstituível.",
+        "visual": "Close em traços de grafite em papel texturizado, mostrando textura real."
+      },
+      {
+        "parte": "Slide 3",
+        "texto": "Um levantamento recente destacou artistas que provam o poder do traço físico para se destacar no digital.",
+        "visual": "Layout limpo com tipografia forte destacando a frase '100% analógico'."
+      },
+      {
+        "parte": "Slide 4",
+        "texto": "Enquanto todo mundo gera imagens iguais com IA, o traço humano traz imperfeições que geram conexão real.",
+        "visual": "Comparação visual dividida: arte gerada por IA (esquerda) vs. desenho autoral a lápis (direita)."
+      },
+      {
+        "parte": "Slide 5",
+        "texto": "A lição para nós, designers: tire um tempo da tela. O processo analógico liberta sua criatividade das amarras dos softwares.",
+        "visual": "Foto estilo flat lay de mesa de trabalho com lápis, borracha, sketchbook e uma caneca de café."
+      },
+      {
+        "parte": "Slide 6",
+        "texto": "Quando foi a última vez que você começou um projeto no papel antes de abrir o Illustrator? Conta nos comentários.",
+        "visual": "Tela final com chamada para ação clara e elementos visuais da identidade @samsena.designer."
+      }
+    ],
+    "legenda": "Em um mundo dominado por telas e inteligência artificial, o bom e velho lápis no papel nunca foi tão valioso.\n\nUm levantamento recente destacou artistas que continuam inspirando a criação analógica, provando que o traço físico traz uma autenticidade que o digital puro não consegue replicar.\n\nEnquanto muitos dependem de prompts e cliques, a imperfeição e a intenção do desenho à mão criam conexões reais e únicas.\n\nE você? Quando foi a última vez que tirou as mãos do mouse e pegou no sketchbook para começar um projeto?\n\nDeixe sua opinião nos comentários!\n\n#designgrafico #desenho #criatividade #identidadevisual #processocriativo #samsenadesigner",
+    "hashtags": "#designgrafico #desenho #criatividade #identidadevisual #processocriativo #samsenadesigner",
+    "id": "rs-417b5419d7",
+    "fonte": "Creative Bloq",
+    "link_original": "https://www.creativebloq.com/features/5-artists-who-inspired-us-to-pick-up-a-pencil-in-2026",
+    "imagem_ref": "https://cdn.mos.cms.futurecdn.net/4iskBT3HXUbVmRrZAvfyjU-1920-80.jpg",
+    "criado_em": "2026-12-31 23:13 UTC"
+  },
+  {
+    "titulo_interno": "OpenAI abre escritório no Canadá",
+    "categoria": "Ferramentas IA",
+    "formato": "Reels",
+    "gancho_capa": "OpenAI abre novo escritório e expande globalmente!",
+    "roteiro": [
+      {
+        "parte": "Cena 1 (0-3s)",
+        "texto": "A OpenAI está oficialmente abrindo um escritório em Toronto, no Canadá!",
+        "visual": "Texto grande na tela com fundo dinâmico gerado por IA mostrando tecnologia e inovação urbana."
+      },
+      {
+        "parte": "Cena 2 (3-7s)",
+        "texto": "O foco é contratar talentos locais e acelerar o desenvolvimento de soluções de inteligência artificial.",
+        "visual": "Gravação de tela mostrando o anúncio oficial no site da OpenAI ou mock-up de escritório moderno."
+      },
+      {
+        "parte": "Cena 3 (7-12s)",
+        "texto": "Empresas canadenses já estão usando IA para gerenciar inventário e revisar documentos financeiros de forma automatizada.",
+        "visual": "Exibição rápida de dashboards limpos e modernos de controle financeiro e logístico."
+      },
+      {
+        "parte": "Cena 4 (12-15s)",
+        "texto": "A expansão global da IA não para. O que você acha dessa novidade? Comenta aqui embaixo!",
+        "visual": "Samuel Sena (eu) apontando para os comentários ou logo da OpenAI em destaque."
+      }
+    ],
+    "legenda": "A OpenAI continua sua expansão global! 🌍\n\nA empresa anunciou a abertura de um novo escritório em Toronto, no Canadá, com foco em contratações locais para impulsionar ainda mais o ecossistema de inteligência artificial.\n\nAlém disso, o anúncio destaca como empresas locais já estão aplicando IA no dia a dia para otimizar processos complexos, como gestão de inventário e revisão de documentos financeiros.\n\nA IA está saindo do papel e virando infraestrutura de negócios em ritmo acelerado.\n\n💬 Conta pra mim nos comentários: como você tem usado a IA nos seus projetos e rotina de trabalho?\n\n#inteligenciaartificial #openai #tecnologia #inovacao #samsena",
+    "hashtags": "#inteligenciaartificial #openai #tecnologia #inovacao #samsena #futurodotrabalho #ia",
+    "id": "rs-b1d8e2fc81",
+    "fonte": "OpenAI News",
+    "link_original": "https://openai.com/index/opening-an-openai-office-in-canada",
+    "imagem_ref": "",
+    "criado_em": "2026-12-31 23:13 UTC"
+  },
+  {
+    "titulo_interno": "10 Tendências de Design para 2027",
+    "categoria": "Novidades",
+    "formato": "Carrossel",
+    "gancho_capa": "O que vai bombar no design em 2027?",
+    "roteiro": [
+      {
+        "parte": "Slide 1 (Capa)",
+        "texto": "O que vai bombar no design gráfico em 2027?",
+        "visual": "Design futurista e moderno com tipografia ousada e elementos visuais misturando digital e analógico."
+      },
+      {
+        "parte": "Slide 2",
+        "texto": "Com dados reunidos do Canva, Envato e Kittl, o mercado já aponta para onde vamos nos próximos anos.",
+        "visual": "Gráfico minimalista ou ícones representando as três plataformas de design."
+      },
+      {
+        "parte": "Slide 3",
+        "texto": "O que sobe: Estética feita à mão, colagens criativas, texturas com strass e a volta dos pixels.",
+        "visual": "Colagem digital misturando elementos texturizados à mão e pixels."
+      },
+      {
+        "parte": "Slide 4",
+        "texto": "O que desce: A era Y2K começa a perder força e dar espaço para novas identidades visuais.",
+        "visual": "Elemento Y2K com um risco vermelho por cima indicando queda."
+      },
+      {
+        "parte": "Slide 5",
+        "texto": "Ficar de olho nessas mudanças garante que seu portfólio continue relevante e atraente para os clientes.",
+        "visual": "Mockup de portfólio moderno exibido em tela de notebook."
+      },
+      {
+        "parte": "Slide 6",
+        "texto": "Qual dessas tendências você mais quer testar nos seus projetos? Comenta aqui embaixo!",
+        "visual": "Call to action limpa com ícone de comentário."
+      }
+    ],
+    "legenda": "O futuro do design já está sendo desenhado.\n\nCom base em dados recentes do Canva, Envato e Kittl, as tendências para 2027 apontam para uma mistura interessante: o retorno do feito à mão, colagens, strass e a estética pixelada ganham força, enquanto o estilo Y2K começa a perder espaço.\n\nComo você tem preparado o seu portfólio para acompanhar essas mudanças do mercado?\n\nDeixa nos comentários qual dessas tendências você mais curtiu e compartilha com aquele designer que precisa saber disso!\n\n#designgrafico #tendencias2027 #direcaodearte #mercadodedesign #samsenadesigner",
+    "hashtags": "#designgrafico #tendencias2027 #direcaodearte #mercadodedesign #samsenadesigner",
+    "id": "rs-d36ebf8202",
+    "fonte": "Designerd (BR)",
+    "link_original": "https://www.designerd.com.br/tendencias-design-grafico",
+    "imagem_ref": "https://media.designerd.com.br/capa-31.jpg",
+    "criado_em": "2026-12-31 23:13 UTC"
+  },
+  {
+    "titulo_interno": "Fim dos Influenciadores na TV: Lições de Branding",
+    "categoria": "Branding & Marcas",
+    "formato": "Carrossel",
+    "gancho_capa": "Por que influenciadores gigantes falham na TV?",
+    "roteiro": [
+      {
+        "parte": "Slide 1 (Capa)",
+        "texto": "Por que influenciadores gigantes falham na TV aberta?",
+        "visual": "Design minimalista com tipografia pesada em fundo escuro, destacando a pergunta central."
+      },
+      {
+        "parte": "Slide 2",
+        "texto": "O SBT anunciou o encerramento de programas com influenciadores em sua grade, incluindo a saída do 'Eita, Lucas!' prevista para 2027.",
+        "visual": "Layout em estilo de notícia de portal, com destaque para manchete limpa e direta."
+      },
+      {
+        "parte": "Slide 3",
+        "texto": "A estratégia era clara: trazer grandes personalidades da internet (como Virginia Fonseca e outros) para atrair audiência digital para a televisão.",
+        "visual": "Gráficos simples mostrando a ponte entre o ícone digital e a tela da TV tradicional."
+      },
+      {
+        "parte": "Slide 4",
+        "texto": "A grande lição: popularidade digital não se traduz automaticamente em audiência constante ou retorno comercial na TV linear.",
+        "visual": "Texto em destaque com ícones minimalistas de engajamento cruzando com uma televisão."
+      },
+      {
+        "parte": "Slide 5",
+        "texto": "No branding e no design, o contexto dita a regra. O que funciona no ecossistema rápido das redes sociais pode não prender a atenção no formato televisivo.",
+        "visual": "Comparação visual rápida entre o feed de um smartphone e a tela da TV."
+      },
+      {
+        "parte": "Slide 6",
+        "texto": "Trazer seguidores não garante retenção. O conteúdo precisa se adaptar à plataforma, e não apenas o criador.",
+        "visual": "Frase final de impacto com a identidade visual do perfil @samsena.designer no rodapé."
+      }
+    ],
+    "legenda": "A recente decisão do SBT de encerrar programas comandados por influenciadores em sua grade coloca um holofote sobre um desafio gigante do mercado: transformar popularidade digital em audiência sólida e retorno comercial na TV aberta.\n\nNomes como Virginia Fonseca e o programa 'Eita, Lucas!' (com saída prevista para 2027) mostraram que a aposta nas grandes personalidades da internet exige muito mais do que apenas um rosto famoso na tela.\n\nNo design, no branding e na estratégia de conteúdo, o contexto é rei. O que engaja no feed em segundos nem sempre segura a atenção em um formato linear de televisão.\n\nQual a sua opinião sobre essa migração do digital para a TV? Comenta aqui embaixo. 👇\n\n#branding #marketing #designgrafico #estrategia #negocios #sbt",
+    "hashtags": "#branding #marketing #designgrafico #estrategia #negocios #sbt",
+    "id": "rs-70e56ae62d",
+    "fonte": "Portal Publicitário - Comunicação (BR)",
+    "link_original": "https://portalpublicitario.com.br/influenciadores-sbt/",
+    "imagem_ref": "",
+    "criado_em": "2026-12-31 23:13 UTC"
+  },
+  {
+    "titulo_interno": "Meta lança app IRL para eventos",
+    "categoria": "Novidades",
+    "formato": "Reels",
+    "gancho_capa": "Novo app da Meta para eventos locais!",
+    "roteiro": [
+      {
+        "parte": "Cena 1 (0-3s)",
+        "texto": "A Meta acaba de anunciar o lançamento do app IRL focado em agendar eventos locais.",
+        "visual": "Print da notícia ou tela inicial simulando o novo aplicativo da Meta."
+      },
+      {
+        "parte": "Cena 2 (3-7s)",
+        "texto": "O aplicativo reúne eventos locais, permitindo filtros por categoria, integração com o calendário e compartilhamento direto com amigos.",
+        "visual": "Gravação de tela ou animação rápida mostrando filtros de categorias e integração com calendário."
+      },
+      {
+        "parte": "Cena 3 (7-12s)",
+        "texto": "O lançamento oficial está previsto para o dia 27. O que você achou dessa novidade? Comente aqui embaixo!",
+        "visual": "Samuel Sena na tela (ou mockup) apontando para os comentários com a chamada para ação."
+      }
+    ],
+    "legenda": "A Meta está chegando com novidades! O novo app IRL promete organizar a agenda de eventos locais com facilidade.\n\nCom recursos de filtro por categoria, integração com o calendário e compartilhamento com amigos, a ferramenta tem lançamento previsto para o dia 27.\n\nO que achou dessa novidade? Deixa nos comentários!\n\nFonte: Portal Publicitário",
+    "hashtags": "#meta #redessociais #novidades #marketingdigital #tecnologia #samsenadesigner",
+    "id": "rs-90697b329d",
+    "fonte": "Portal Publicitário - Redes Sociais (BR)",
+    "link_original": "https://portalpublicitario.com.br/app-irl-agenda-eventos/",
+    "imagem_ref": "https://portalpublicitario.com.br/wp-content/uploads/2026/12/app-irl-agenda-eventos-g5lf.webp",
+    "criado_em": "2026-12-31 23:13 UTC"
+  },
+  {
+    "titulo_interno": "Porsche: Comercial de 2004 continuado 20 anos depois",
+    "categoria": "Branding & Marcas",
+    "formato": "Carrossel",
+    "gancho_capa": "A propaganda de 20 anos atrás que virou realidade",
+    "roteiro": [
+      {
+        "parte": "Slide 1 (Capa)",
+        "texto": "A propaganda que esperou 20 anos para ter continuação",
+        "visual": "Mockup dividido mostrando a cena clássica de 2004 e a nova versão em tom cinematográfico"
+      },
+      {
+        "parte": "Slide 2",
+        "texto": "Em 2004, a Porsche lançou um comercial marcante criado pela agência austríaca LOOP, filmado inteiramente em 35 mm.",
+        "visual": "Frame granulado do comercial original com estética de filme analógico"
+      },
+      {
+        "parte": "Slide 3",
+        "texto": "A premissa era simples: 'Te vejo em uns vinte anos'. O ator mirim Will Ullrich interpretava o pequeno William sonhando com carros esportivos.",
+        "visual": "Close no ator mirim olhando pela janela"
+      },
+      {
+        "parte": "Slide 4",
+        "texto": "20 anos depois, a promessa foi cumprida. A nova campanha 'A Decade or Two in Between' traz o mesmo Will Ullrich de volta ao papel.",
+        "visual": "Foto do ator adulto hoje, mantendo a mesma essência da campanha"
+      },
+      {
+        "parte": "Slide 5",
+        "texto": "São sete capítulos que mostram a trajetória de William: da escola até o nascimento do seu primeiro filho — sempre acompanhado pela marca.",
+        "visual": "Carrossel rápido simulando a linha do tempo em formato de storyboard"
+      },
+      {
+        "parte": "Slide 6",
+        "texto": "Isso é branding de longo prazo. A Porsche construiu memória afetiva real, criando um laço inquebrável com o público através da nostalgia.",
+        "visual": "Texto em destaque com fundo minimalista escuro e logo da Porsche"
+      },
+      {
+        "parte": "Slide 7",
+        "texto": "O que você achou dessa estratégia de continuidade? Comenta aqui embaixo! 👇",
+        "visual": "Chamada para ação limpa, com ícones de comentário e salvamento"
+      }
+    ],
+    "legenda": "Você teria paciência para esperar 20 anos para continuar uma campanha?\n\nA Porsche e a agência LOOP cumpriram a promessa feita no clássico comercial de 2004 filmado em 35 mm.\n\nA nova campanha 'A Decade or Two in Between' traz o ator mirim Will Ullrich de volta, agora adulto, em sete capítulos que mostram sua evolução até o nascimento do primeiro filho.\n\nIsso é branding que vai muito além de vender um produto: é construir legado, memória afetiva e conexão real com a audiência.\n\nConta pra mim nos comentários: qual campanha atual você gostaria de ver continuada daqui a 20 anos?\n\n#branding #identidadevisual #designgrafico #porsche #marketing #estrategiadeconteudo",
+    "hashtags": "#branding #identidadevisual #designgrafico #marketing #porsche #publicidade",
+    "id": "rs-44d8274fd4",
+    "fonte": "B9 (BR)",
+    "link_original": "https://www.b9.com.br/porsche-a-decade-or-two-in-between-william-loop/",
+    "imagem_ref": "https://storage.ghost.io/c/b8/a4/b8a4ba23-e08d-42f7-b459-b1bcab5b8867/content/images/2026/12/porsche.jpg",
+    "criado_em": "2026-12-31 23:13 UTC"
+  },
+  {
     "titulo_interno": "Murror: Nova Ferramenta no Product Hunt",
     "categoria": "Ferramentas IA",
     "formato": "Reels",
@@ -2058,410 +2468,5 @@
     "link_original": "https://www.b9.com.br/braincast/topzera-2026/",
     "imagem_ref": "https://storage.ghost.io/c/b8/a4/b8a4ba23-e08d-42f7-b459-b1bcab5b8867/content/images/2026/12/bcast_template-YT.png",
     "criado_em": "2026-12-29 17:40 UTC"
-  },
-  {
-    "titulo_interno": "Top Projetos de Design que Pararam a Internet em 2026",
-    "categoria": "Branding & Marcas",
-    "formato": "Carrossel",
-    "gancho_capa": "O design que parou a internet em 2026",
-    "roteiro": [
-      {
-        "parte": "Slide 1 (Capa)",
-        "texto": "O design que parou a internet em 2026",
-        "visual": "Mockup 3D renderizado de um balcão de cafeteria rosa minimalista e moderno. Estilo clean e iluminação estúdio."
-      },
-      {
-        "parte": "Slide 2",
-        "texto": "O Design Milk revelou os 5 projetos que mais engajaram a indústria criativa este ano no LinkedIn.",
-        "visual": "Layout tipográfico limpo com o logo do Design Milk estilizado e destaque para o ano 2026."
-      },
-      {
-        "parte": "Slide 3",
-        "texto": "Destaque 1: Um balcão de café totalmente rosa que quebrou o padrão visual do varejo tradicional.",
-        "visual": "Close-up em alta resolução do balcão de café rosa, focando em texturas de materiais e design ergonômico."
-      },
-      {
-        "parte": "Slide 4",
-        "texto": "Destaque 2: Um pavilhão inspirado no legado de Eames, misturando arquitetura clássica e inovação.",
-        "visual": "Render arquitetônico de um pavilhão com linhas modernistas, grandes painéis de vidro e móveis icônicos."
-      },
-      {
-        "parte": "Slide 5",
-        "texto": "Destaque 3: Uma instalação artística inteiramente construída a partir de latas de tomate.",
-        "visual": "Foto conceitual de uma escultura urbana gigante feita de pilhas de latas de tomate vermelhas e metálicas."
-      },
-      {
-        "parte": "Slide 6",
-        "texto": "O que eles têm em comum? Ousadia na estética e foco total na experiência visual que gera conversa.",
-        "visual": "Gráfico minimalista dividindo 3 pilares: Ousadia, Estética e Experiência."
-      },
-      {
-        "parte": "Slide 7",
-        "texto": "Qual desses três conceitos você aplicaria no seu próximo projeto? Comenta aqui embaixo!",
-        "visual": "Card final com espaço para comentários e CTA: Siga @samsena.designer para mais insights de design."
-      }
-    ],
-    "legenda": "O design que realmente prende a atenção da indústria vai muito além do básico.\n\nO portal Design Milk divulgou os projetos que mais geraram engajamento e conversas no LinkedIn em 2026. Entre eles, um balcão de cafeteria rosa, um pavilhão inspirado em Eames e uma instalação impressionante feita inteiramente de latas de tomate.\n\nO que todos têm em comum? Eles fogem do óbvio, criam impacto visual imediato e geram desejo de compartilhamento.\n\n💬 Qual dessas ideias você achou mais interessante? Deixe sua opinião nos comentários!\n\nCompartilhe com aquele designer que precisa ver referências fora do comum hoje.",
-    "hashtags": "#branding #designgrafico #tendenciasdedesign #arquiteturadeinteriores #direcaodearte #designdeexperiencia #samsenadesigner",
-    "id": "rs-feae0688a2",
-    "fonte": "Design Milk",
-    "link_original": "https://design-milk.com/top-linkedin-posts-2026/",
-    "imagem_ref": "https://design-milk.com/images/2026/04/Eames-Pavilion-System-Kettal-6-810x540.jpg",
-    "criado_em": "2026-12-29 17:40 UTC"
-  },
-  {
-    "titulo_interno": "OpenAI Animating Worlds: O Futuro da Animação com IA",
-    "categoria": "Ferramentas IA",
-    "formato": "Reels",
-    "gancho_capa": "Animações geradas e editadas por IA",
-    "roteiro": [
-      {
-        "parte": "Cena 1 (0-3s)",
-        "texto": "A OpenAI acabou de dar um passo gigantesco na criação de vídeos. Veja o que é o 'Animating Worlds'.",
-        "visual": "Samuel Sena apontando para uma tela dividida mostrando um preview de animação gerada por IA."
-      },
-      {
-        "parte": "Cena 2 (3-10s)",
-        "texto": "A ferramenta oferece um preview profundo de como artistas podem usar IA para criar e, o mais importante, refinar animações totalmente editáveis.",
-        "visual": "Gravação de tela mostrando a interface da ferramenta da OpenAI e elementos de animação sendo ajustados."
-      },
-      {
-        "parte": "Cena 3 (10-20s)",
-        "texto": "Esqueça vídeos estáticos onde você não pode mudar nada. A proposta aqui é dar controle criativo real para o artista moldar o mundo animado.",
-        "visual": "Zoom em detalhes de edição de objetos 3D ou cenas geradas por IA."
-      },
-      {
-        "parte": "Cena 4 (20-30s)",
-        "texto": "O futuro da produção de conteúdo e motion design está mudando rápido. Você já testou alguma ferramenta de vídeo por IA? Comenta aqui embaixo.",
-        "visual": "Samuel Sena na câmera com texto grande na tela: 'O que achou dessa novidade?'"
-      }
-    ],
-    "legenda": "A OpenAI liberou um preview de como artistas poderão usar IA para criar e refinar animações totalmente editáveis.\n\nO grande diferencial do 'Animating Worlds' não é apenas gerar imagens em movimento, mas dar controle para o artista refinar e editar o conteúdo.\n\nO mercado de motion design e produção visual está evoluindo em ritmo acelerado.\n\n🔗 Quer conferir os detalhes direto da fonte? O link oficial está na minha bio/stories.\n\n👇 Me conta nos comentários: você já usa IA nos seus projetos de animação ou ainda tem pé atrás?\n\n#inteligenciaartificial #openai #animacao #motiondesign #ia #ferramentasia #designgrafico",
-    "hashtags": "#inteligenciaartificial #openai #animacao #motiondesign #ia #ferramentasia #designgrafico",
-    "id": "rs-b8db9f7af6",
-    "fonte": "OpenAI News",
-    "link_original": "https://openai.com/index/animating-worlds",
-    "imagem_ref": "",
-    "criado_em": "2026-12-29 17:40 UTC"
-  },
-  {
-    "titulo_interno": "Análise do Rebranding e Nova Embalagem do Azeite Liza",
-    "categoria": "Branding & Marcas",
-    "formato": "Carrossel",
-    "gancho_capa": "Liza mudou tudo! O novo design dos azeites",
-    "roteiro": [
-      {
-        "parte": "Slide 1 (Capa)",
-        "texto": "Azeite Liza ganha design contemporâneo e embalagens renovadas",
-        "visual": "Mockup elegante da nova garrafa de azeite Liza em fundo limpo e minimalista"
-      },
-      {
-        "parte": "Slide 2",
-        "texto": "A marca expandiu o portfólio no Brasil com o lançamento de azeites extravirgem e a renovação visual de toda a linha de óleos.",
-        "visual": "Comparativo visual ou mosaico mostrando as novas embalagens lado a lado"
-      },
-      {
-        "parte": "Slide 3",
-        "texto": "O projeto traz um posicionamento mais contemporâneo, alinhado às tendências atuais de design de embalagem no mercado de consumo.",
-        "visual": "Close nos detalhes tipográficos e rótulos das novas garrafas"
-      },
-      {
-        "parte": "Slide 4",
-        "texto": "A estratégia inclui versões voltadas para o uso cotidiano e também uma opção premium de origem portuguesa.",
-        "visual": "Destaque visual separando a linha cotidiana da linha premium"
-      },
-      {
-        "parte": "Slide 5",
-        "texto": "O que você achou dessa evolução no design de gôndola? Comenta aqui embaixo! 👇",
-        "visual": "Tela final com chamada para ação e identidade visual do perfil @samsena.designer"
-      }
-    ],
-    "legenda": "A Liza acabou de anunciar uma grande renovação nas suas embalagens e a chegada de novos azeites extravirgem ao mercado brasileiro! 🫒✨\n\nA marca apostou em um design contemporâneo para reposicionar sua linha de óleos e azeites, trazendo desde opções para o uso do dia a dia até uma versão premium de origem portuguesa.\n\nEssa movimentação mostra como o design de embalagem é essencial para atualizar o posicionamento de marcas consolidadas e se destacar nas gôndolas.\n\nConta aqui nos comentários: o que você achou dessa nova identidade visual?\n\n🔗 Quer saber mais? Acesse o link na bio ou nos stories para ler a matéria completa no Portal Publicitário.\n\n#branding #identidadevisual #designgrafico #embalagem #designcomtemporaneo #mercadodesign",
-    "hashtags": "#branding #identidadevisual #designgrafico #embalagem #designcomtemporaneo #mercadodesign",
-    "id": "rs-53e1e29cad",
-    "fonte": "Portal Publicitário - Design (BR)",
-    "link_original": "https://portalpublicitario.com.br/liza-azeite-embalagens/",
-    "imagem_ref": "https://portalpublicitario.com.br/wp-content/uploads/2026/12/liza-lanca-azeite-extravirgem-pet-400-h23y.webp",
-    "criado_em": "2026-12-29 17:40 UTC"
-  },
-  {
-    "titulo_interno": "Análise de Marca: Jewel por Bielke&Yang",
-    "categoria": "Branding & Marcas",
-    "formato": "Carrossel",
-    "gancho_capa": "Quando a embalagem vira identidade visual.",
-    "roteiro": [
-      {
-        "parte": "Slide 1 (Capa)",
-        "texto": "Quando a embalagem vira identidade visual.",
-        "visual": "Mockup limpo e moderno de um CD jewel case com design minimalista norueguês, iluminação de estúdio."
-      },
-      {
-        "parte": "Slide 2",
-        "texto": "O estúdio Bielke&Yang criou a identidade da Jewel, uma marca norueguesa focada em música física.",
-        "visual": "Close em detalhes de tipografia e materiais impressos com acabamento de alta qualidade."
-      },
-      {
-        "parte": "Slide 3",
-        "texto": "A grande sacada: transformar a clássica caixa de CD (jewel case) em uma fonte tipográfica customizada.",
-        "visual": "Tela dividida mostrando a caixa de CD física ao lado da fonte tipográfica gerada a partir de sua estrutura."
-      },
-      {
-        "parte": "Slide 4",
-        "texto": "O projeto une nostalgia pura com engenharia de design, criando nomes de modelos hi-fi e embalagens exclusivas feitas na Noruega.",
-        "visual": "Fotos de produtos de áudio e embalagens minimalistas organizadas em um grid limpo."
-      },
-      {
-        "parte": "Slide 5",
-        "texto": "Branding de alto nível não é só sobre o logo. É sobre traduzir a essência física do produto em todo o sistema visual.",
-        "visual": "Exposição de elementos da marca (cartões, manuais, caixas) espalhados em uma mesa de design de carvalho."
-      },
-      {
-        "parte": "Slide 6",
-        "texto": "O que você achou dessa fusão entre design analógico e tipografia? Comenta aqui embaixo! 👇",
-        "visual": "Tela final com chamada para ação, @samsena.designer e ícones de curtir/salvar."
-      }
-    ],
-    "legenda": "A nostalgia encontra a engenharia no novo projeto do estúdio Bielke&Yang para a Jewel, uma marca norueguesa de música física.\n\nEles pegaram o conceito clássico da caixa de CD (o famoso jewel case) e transformaram a estrutura em uma fonte tipográfica customizada exclusiva, além de desenvolver nomes de modelos hi-fi e embalagens impecáveis.\n\nÉ a prova de que o branding físico e tátil ainda tem um espaço gigante e sofisticado no mercado.\n\nO que você achou dessa solução de design? Deixa sua opinião nos comentários!\n\nSalva esse post para se inspirar nas suas próximas criações de identidade visual. 💾",
-    "hashtags": "#branding #identidadevisual #designgrafico #bielkeyang #embalagem #designembalagem #portfoliodesign #samsena",
-    "id": "rs-d4451ba7d7",
-    "fonte": "Abduzeedo",
-    "link_original": "https://abduzeedo.com/jewel-brand-identity-nostalgia-plus-engineering/",
-    "imagem_ref": "https://cms.abduzeedo.com/sites/default/files/originals/jewel-hero-1600.jpg",
-    "criado_em": "2026-12-29 17:40 UTC"
-  },
-  {
-    "titulo_interno": "Análise de Embalagem: Piropo Hot Sauce por Oveja & Remi",
-    "categoria": "Branding & Marcas",
-    "formato": "Carrossel",
-    "gancho_capa": "O design de embalagem que flerta com você.",
-    "roteiro": [
-      {
-        "parte": "Slide 1 (Capa)",
-        "texto": "O design de embalagem que flerta com você.",
-        "visual": "Mockup em alta resolução da garrafa de molho de pimenta Piropo em destaque, mostrando os lábios compresas e presas."
-      },
-      {
-        "parte": "Slide 2",
-        "texto": "O Conceito: Na Argentina, as refeições duram horas, regadas a Malbec, comida e muita conversa.",
-        "visual": "Foto estilo lifestyle de um churrasco argentino ànoite, com foco desfoque nas garrafas de vinho e comida na mesa."
-      },
-      {
-        "parte": "Slide 3",
-        "texto": "O Nome: 'Piropo' significa elogio ou flerte. O branding traduz isso literalmente para a garrafa.",
-        "visual": "Tipografia em destaque com a palavra PIROPO e seu significado em tipografia limpa e moderna."
-      },
-      {
-        "parte": "Slide 4",
-        "texto": "O Visual: Criado pelo estúdio Oveja & Remi, o packaging traz um par de lábios com presas marcantes.",
-        "visual": "Close-up na ilustração dos lábios com presas na embalagem, destacando o acabamento e a paleta de cores vibrante."
-      },
-      {
-        "parte": "Slide 5",
-        "texto": "O Resultado: Uma embalagem que faz o primeiro movimento, unindo picância, personalidade e atitude na mesa.",
-        "visual": "Grid mostrando diferentes ângulos da garrafa e detalhes gráficos da identidade visual criada pela Oveja & Remi."
-      }
-    ],
-    "legenda": "Já pensou em criar uma embalagem que literalmente flerta com o consumidor?\n\nO estúdio Oveja & Remi desenvolveu o branding e o packaging para o molho de pimenta argentino Piropo.\n\nInspirado nas longas noites de asado, vinho Malbec e conversas, o nome 'Piropo' (que significa elogio ou flerte) ganhou vida através de um par de lábios marcantes com presas.\n\nUm exemplo perfeito de como o design de embalagem vai muito além de conter o produto: ele cria personalidade, conta uma história e interage com quem consome.\n\nO que você achou dessa direção criativa?\n\nDeixe sua opinião nos comentários e compartilhe com aquele designer que ama branding e packaging!\n\n#branding #identidadevisual #designgrafico #packagingdesign #embalagem",
-    "hashtags": "#branding #identidadevisual #designgrafico #packagingdesign #embalagem",
-    "id": "rs-78c06e822d",
-    "fonte": "BP&O",
-    "link_original": "https://bpando.org/2026/12/23/fire-power-piropo-hot-sauce-packaging/",
-    "imagem_ref": "https://bpando.org/wp-content/uploads/piropo-hot-sauce-packaging-oveja-remi-bpo-review-fanged-lips-jar-1024x720.jpg",
-    "criado_em": "2026-12-29 17:41 UTC"
-  },
-  {
-    "titulo_interno": "Parceria de Natal LATAM e Bauducco",
-    "categoria": "Branding & Marcas",
-    "formato": "Carrossel",
-    "gancho_capa": "Como LATAM e Bauducco criaram uma experiência inesquecível de Natal",
-    "roteiro": [
-      {
-        "parte": "Slide 1 (Capa)",
-        "texto": "Como LATAM e Bauducco criaram uma experiência inesquecível de Natal",
-        "visual": "Mockup 3D fotorrealista de um avião da LATAM com elementos visuais natalinos da Bauducco"
-      },
-      {
-        "parte": "Slide 2",
-        "texto": "Ação de Natal 2026: LATAM e Bauducco renovam parceria de sucesso para surpreender passageiros.",
-        "visual": "Tela dividida com os logotipos oficiais da LATAM e da Bauducco em destaque"
-      },
-      {
-        "parte": "Slide 3",
-        "texto": "Experiência a bordo: Mais de 50 mil fatias de panetone serão distribuídas em 280 voos nacionais.",
-        "visual": "Foto em close de uma fatia de panetone Bauducco embalada com branding festivo"
-      },
-      {
-        "parte": "Slide 4",
-        "texto": "Datas estratégicas: A ação acontece exclusivamente nos dias 24 e 25 de dezembro durante o serviço de bordo.",
-        "visual": "Ícone de calendário estilizado destacando os dias 24 e 25 com paleta de cores natalina"
-      },
-      {
-        "parte": "Slide 5",
-        "texto": "Branding na prática: Marcas que se unem no Natal geram conexão emocional imediata com o consumidor. O que você acha dessa estratégia?",
-        "visual": "Design minimalista com bullet points destacando 'Conexão Emocional' e 'Experiência de Marca'"
-      }
-    ],
-    "legenda": "Parcerias inteligentes geram lembrança de marca de longo prazo. \n\nA LATAM e a Bauducco anunciaram a renovação da sua parceria para o Natal de 2026. Nos dias 24 e 25 de dezembro, mais de 50 mil fatias de panetone serão distribuídas aos passageiros em 280 voos nacionais.\n\nMais do que um simples mimo, é um case clássico de marketing de experiência e associação de marcas fortes em datas sazonais.\n\nO que você achou dessa estratégia de branding a 30 mil pés? Conta aqui nos comentários! 👇\n\n#branding #marketingdeexperiencia #latam #bauducco #designgrafico #estrategiademarcas",
-    "hashtags": "#branding #marketingdeexperiencia #latam #bauducco #designgrafico #estrategiademarcas",
-    "id": "rs-282eeb30bd",
-    "fonte": "Portal Publicitário - Publicidade (BR)",
-    "link_original": "https://portalpublicitario.com.br/atam-e-bauducco-panetone-natal/",
-    "imagem_ref": "",
-    "criado_em": "2026-12-29 17:41 UTC"
-  },
-  {
-    "titulo_interno": "Análise B9 Grand Prix 2026",
-    "categoria": "Branding & Marcas",
-    "formato": "Carrossel",
-    "gancho_capa": "As melhores campanhas de design e criatividade do ano",
-    "roteiro": [
-      {
-        "parte": "Slide 1 (Capa)",
-        "texto": "As melhores campanhas do ano: B9 Grand Prix 2026",
-        "visual": "Fundo escuro moderno, tipografia bold em destaque com o título do carrossel."
-      },
-      {
-        "parte": "Slide 2",
-        "texto": "O B9 Grand Prix selecionou as 20 ideias mais criativas e relevantes do ano.",
-        "visual": "Layout limpo com elementos gráficos em tons de azul e branco, destacando o número 20."
-      },
-      {
-        "parte": "Slide 3",
-        "texto": "A seleção abrange duas frentes principais: projetos de destaque no Brasil e no cenário internacional.",
-        "visual": "Gráfico dividido em duas colunas: Brasil vs Internacional, com ícones minimalistas."
-      },
-      {
-        "parte": "Slide 4",
-        "texto": "O que esses cases têm em comum? Estratégia afiada, execução impecável e branding que gera impacto real.",
-        "visual": "Destaque tipográfico para as palavras: Estratégia, Execução e Impacto."
-      },
-      {
-        "parte": "Slide 5",
-        "texto": "Quer elevar o nível dos seus projetos? Estude referências que vão além do óbvio. Salve este post para conferir a lista completa!",
-        "visual": "Card final com botão simulado de salvar e CTA clara."
-      }
-    ],
-    "legenda": "O B9 Grand Prix divulgou a lista com as 20 ideias mais criativas e relevantes do ano nas categorias Brasil e Internacional.\n\nAnalisar campanhas premiadas é um dos melhores exercícios para quem trabalha com design, branding e publicidade. Não para copiar, mas para entender como grandes marcas resolvem problemas complexos.\n\nJá conferiu os vencedores desta edição? Conta aqui nos comentários qual campanha chamou mais a sua atenção.\n\n#b9grandprix #branding #designgrafico #criatividade #direcaodearte",
-    "hashtags": "#b9grandprix #branding #designgrafico #criatividade #direcaodearte #marketing",
-    "id": "rs-0567f3c1a7",
-    "fonte": "B9 (BR)",
-    "link_original": "https://www.b9.com.br/b9-grand-prix-2026-melhores-campanhas-ano/",
-    "imagem_ref": "https://storage.ghost.io/c/b8/a4/b8a4ba23-e08d-42f7-b459-b1bcab5b8867/content/images/2026/12/B9-Grand-Prix-2026-Capa.png",
-    "criado_em": "2026-12-29 17:25 UTC"
-  },
-  {
-    "titulo_interno": "LFM3 mais rápido em notebooks e celulares com DFlash2",
-    "categoria": "Ferramentas IA",
-    "formato": "Reels",
-    "gancho_capa": "IA até 4,5x mais rápida no seu notebook!",
-    "roteiro": [
-      {
-        "parte": "Cena 1 (0-3s)",
-        "texto": "A Hugging Face acabou de anunciar uma atualização massiva para modelos de IA local.",
-        "visual": "Print do blog da Hugging Face sobre o LFM3 e DFlash2 em tela dividida com um notebook."
-      },
-      {
-        "parte": "Cena 2 (3-7s)",
-        "texto": "Usando novos drafters chamados DFlash2, o LFM3 agora roda até 4,5 vezes mais rápido diretamente em laptops e celulares.",
-        "visual": "Gráfico de velocidade comparando a versão anterior com a nova com DFlash2."
-      },
-      {
-        "parte": "Cena 3 (7-12s)",
-        "texto": "Isso significa inferência local muito mais fluida, abrindo espaço para aplicações pesadas rodarem sem travar no seu próprio hardware.",
-        "visual": "Interface de código rodando um modelo localmente em um ambiente de desenvolvimento."
-      },
-      {
-        "parte": "Cena 4 (12-15s)",
-        "texto": "Quer testar? O link com todos os detalhes técnicos está no post do blog da Hugging Face. Já salva esse vídeo para não esquecer.",
-        "visual": "Close no rosto do Samuel Sena apontando para baixo onde estaria o link."
-      }
-    ],
-    "legenda": "A Hugging Face e a Liquid AI trouxeram uma novidade incrível para quem roda IA localmente.\n\nCom a introdução do DFlash2 drafters, o modelo LFM3 agora consegue ser até 4,5x mais rápido em notebooks e celulares.\n\nEssa otimização é um passo gigante para processamento local, reduzindo a dependência de nuvem para tarefas mais pesadas.\n\n🔗 Quer conferir os detalhes técnicos? Dá uma olhada no post oficial no blog da Hugging Face.\n\nComenta aqui embaixo: você já roda IA direto no seu hardware ou ainda depende 100% da nuvem?\n\n#inteligenciaartificial #huggingface #ia #tecnologia #desenvolvimento #samsenadesigner",
-    "hashtags": "#inteligenciaartificial #huggingface #ia #tecnologia #desenvolvimento #samsenadesigner",
-    "id": "rs-7d88de92a2",
-    "fonte": "Hugging Face Blog",
-    "link_original": "https://huggingface.co/blog/LiquidAI/lfm3-dflash2",
-    "imagem_ref": "",
-    "criado_em": "2026-12-29 17:25 UTC"
-  },
-  {
-    "titulo_interno": "Análise de Marca: Julia Bakery por Hey Studio",
-    "categoria": "Branding & Marcas",
-    "formato": "Carrossel",
-    "gancho_capa": "Tipografia feita à mão que transborda personalidade",
-    "roteiro": [
-      {
-        "parte": "Slide 1 (Capa)",
-        "texto": "Tipografia feita à mão que transborda personalidade",
-        "visual": "Mockup limpo destacando o logotipo da Julia em um ambiente de cafeteria moderna."
-      },
-      {
-        "parte": "Slide 2",
-        "texto": "O Projeto: A Julia é uma padaria artesanal e cafeteria localizada em Poblenou, Barcelona. Comida caseira e atenção aos detalhes no dia a dia.",
-        "visual": "Foto em grid mostrando detalhes do espaço físico e produtos da padaria em Barcelona."
-      },
-      {
-        "parte": "Slide 3",
-        "texto": "O Design: O Hey Studio desenvolveu um wordmark (logotipo tipográfico) totalmente sob medida para a marca.",
-        "visual": "Close no wordmark exclusivo da Julia, destacando as curvas e formas únicas das letras."
-      },
-      {
-        "parte": "Slide 4",
-        "texto": "Por que funciona? A tipografia bespoke (exclusiva) transmite o cuidado artesanal do produto antes mesmo do cliente provar o primeiro café.",
-        "visual": "Detalhe da aplicação da identidade visual em embalagens de papel kraft da padaria."
-      },
-      {
-        "parte": "Slide 5",
-        "texto": "Lição para designers: Quando o produto é feito à mão, a identidade visual precisa carregar essa mesma alma orgânica e autêntica.",
-        "visual": "Slide com fundo neutro e texto centralizado em destaque, estilo citação de design."
-      },
-      {
-        "parte": "Slide 6",
-        "texto": "O que você achou dessa identidade visual? Salva esse post para se inspirar e me conta nos comentários!",
-        "visual": "Tela final com chamada para ação, salvamento e compartilhamento do post."
-      }
-    ],
-    "legenda": "Menos fontes genéricas, mais design com propósito. 🥖☕\n\nA Julia é uma charmosa padaria artesanal e cafeteria em Poblenou, Barcelona, onde a comida caseira e a atenção aos detalhes são o foco.\n\nPara traduzir isso visualmente, o Hey Studio criou um wordmark totalmente sob medida (bespoke), garantindo que a tipografia carregasse a mesma essência artesanal dos produtos.\n\nUm excelente exemplo de como a tipografia exclusiva constrói personalidade de marca no mundo real.\n\nO que você achou desse projeto? Comenta aqui embaixo!\n\n#branding #identidadevisual #designgrafico #logodesign #heystudio",
-    "hashtags": "#branding #identidadevisual #designgrafico #logodesign #heystudio #designers",
-    "id": "rs-7739a31979",
-    "fonte": "Logo Design Love",
-    "link_original": "https://www.logodesignlove.com/julia",
-    "imagem_ref": "https://www.logodesignlove.com/wp-content/uploads/2026/11/julia-logo-ribbon-01.jpg",
-    "criado_em": "2026-12-29 17:25 UTC"
-  },
-  {
-    "titulo_interno": "PlayStation usando dados para IA",
-    "categoria": "Ferramentas IA",
-    "formato": "Reels",
-    "gancho_capa": "A Sony está usando seus dados na IA?",
-    "roteiro": [
-      {
-        "parte": "Cena 1 (0-3s)",
-        "texto": "Atenção: a Sony pode estar treinando IA com os seus dados na PlayStation.",
-        "visual": "Close no rosto do Samuel (narrador) com fundo de tela de carregamento do PlayStation."
-      },
-      {
-        "parte": "Cena 2 (3-10s)",
-        "texto": "Segundo notificações enviadas aos usuários, a política de privacidade atualizada permite o uso de dados coletados automaticamente das contas para treinar sistemas de IA.",
-        "visual": "Gravação de tela mostrando a notificação da política de privacidade da Sony."
-      },
-      {
-        "parte": "Cena 3 (10-20s)",
-        "texto": "O detalhe que gerou polêmica: a mudança já estaria rolando há meses, mas os usuários só foram avisados formalmente semana passada.",
-        "visual": "Gráfico na tela destacando a linha do tempo entre a mudança e o aviso aos jogadores."
-      },
-      {
-        "parte": "Cena 4 (20-30s)",
-        "texto": "Isso abre mais uma discussão gigante sobre privacidade e o uso de dados de usuários sem consentimento prévio claro. Deixe sua opinião nos comentários.",
-        "visual": "Samuel na tela olhando sério para a câmera, com chamada para comentários."
-      }
-    ],
-    "legenda": "Já virou rotina: empresas mudam termos de privacidade e usam nossos dados para treinar IA sem aviso prévio claro.\n\nA Sony notificou jogadores de PlayStation sobre uma atualização na política que permite usar dados coletados automaticamente para treinar seus sistemas de IA — algo que, segundo relatos, já estaria acontecendo há meses.\n\nAté onde vai o limite do uso dos nossos dados pelas grandes techs para alimentar inteligências artificiais?\n\nDeixe sua opinião aqui nos comentários! 👇\n\n#FerramentasIA #PlayStation #Sony #Privacidade #InteligenciaArtificial #TechNews",
-    "hashtags": "#FerramentasIA #PlayStation #Sony #Privacidade #InteligenciaArtificial #TechNews",
-    "id": "rs-3536592551",
-    "fonte": "The Verge AI",
-    "link_original": "https://www.theverge.com/games/1063188/sony-playstation-policy-update-ai-training",
-    "imagem_ref": "https://platform.theverge.com/wp-content/uploads/sites/2/chorus/uploads/chorus_asset/file/22509875/acastro_210511_1777_psRestock_0006.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100",
-    "criado_em": "2026-12-29 17:25 UTC"
   }
 ]
