@@ -1,5 +1,390 @@
 [
   {
+    "titulo_interno": "Análise da sacada de marketing da Lojas Mel no Natal de SP",
+    "categoria": "Branding & Marcas",
+    "formato": "Carrossel",
+    "gancho_capa": "Como a Lojas Mel lucrou com a polêmica de SP",
+    "roteiro": [
+      {
+        "parte": "Slide 1 (Capa)",
+        "texto": "Como a Lojas Mel transformou uma polêmica em marketing de milhões",
+        "visual": "Fundo escuro com tipografia forte em destaque, simulando o post de carrossel da marca."
+      },
+      {
+        "parte": "Slide 2",
+        "texto": "A polêmica: A decoração de Natal da cidade de São Paulo virou alvo de críticas intensas nas redes sociais pelos altos custos.",
+        "visual": "Prints jornalísticos borrados ou mockups de notícias sobre o Natal de SP."
+      },
+      {
+        "parte": "Slide 3",
+        "texto": "A sacada: Em 30 de novembro de 2026, a Lojas Mel entrou na conversa de forma muito rápida e estratégica.",
+        "visual": "Interface simulando o perfil da Lojas Mel no Instagram."
+      },
+      {
+        "parte": "Slide 4",
+        "texto": "A execução: A varejista publicou um carrossel comparando os preços do seu catálogo diretamente com os custos das instalações públicas.",
+        "visual": "Design dividindo a tela: de um lado o custo público, do outro o produto barato da Lojas Mel."
+      },
+      {
+        "parte": "Slide 5",
+        "texto": "O resultado: Relevância instantânea, engajamento orgânico e conversão aproveitando um assunto que todo mundo já estava comentando.",
+        "visual": "Gráficos de engajamento subindo ou ícones de curtidas e compartilhamentos."
+      },
+      {
+        "parte": "Slide 6",
+        "texto": "Lição para marcas: O Real-Time Marketing bem feito exige agilidade, tom de voz adequado e muita coragem para entrar no debate público.",
+        "visual": "Destaque em bullet points com os três pilares do aprendizado."
+      }
+    ],
+    "legenda": "Aproveitar o timing da internet é uma das artes mais difíceis do marketing atual. \n\nA Lojas Mel deu uma verdadeira aula de Real-Time Marketing ao usar a polêmica em torno da decoração de Natal de São Paulo para divulgar o seu catálogo de produtos.\n\nEm vez de ignorar o assunto ou ficar em cima do muro, a marca comparou os preços acessíveis dos seus itens com os altos custos das instalações públicas em um carrossel ácido e assertivo.\n\nIsso mostra que marcas ágeis que entendem o pulso da conversa digital conseguem visibilidade expressiva sem precisar gastar milhões em mídia tradicional.\n\n💬 O que você achou dessa estratégia? A marca foi genial ou passou do ponto?\n\nDeixe sua opinião nos comentários e compartilhe este post com aquele amigo designer ou marqueteiro!\n\n#branding #marketingdemarca #identidadevisual #designgrafico #samsena",
+    "hashtags": "#branding #marketingdemarca #identidadevisual #designgrafico #realtimemarketing #samsena",
+    "id": "rs-c06e2b8d2a",
+    "fonte": "Portal Publicitário - Redes Sociais (BR)",
+    "link_original": "https://portalpublicitario.com.br/lojas-mel-natal-sao-paulo/",
+    "imagem_ref": "https://portalpublicitario.com.br/wp-content/uploads/2026/12/lojas-mel-usa-polemica-natal-sp-c06d.webp",
+    "criado_em": "2027-01-01 05:15 UTC"
+  },
+  {
+    "titulo_interno": "Nvidia e Neoclouds: A tempestade de 2027",
+    "categoria": "Ferramentas IA",
+    "formato": "Reels",
+    "gancho_capa": "O castelo de cartas da IA da Nvidia?",
+    "roteiro": [
+      {
+        "parte": "Cena 1 (0-3s)",
+        "texto": "A Nvidia financiou um boom de empresas de IA... mas pode deixar todo mundo na mão.",
+        "visual": "Samuel Sena sério na câmera, com fundo tecnológico escuro e gráficos de chips da Nvidia subindo na tela."
+      },
+      {
+        "parte": "Cena 2 (3-10s)",
+        "texto": "As 'Neoclouds' — empresas que compram chips da Nvidia e alugam o poder de processamento para desenvolvedores — enfrentam um 2027 tumultuado.",
+        "visual": "Prints rápidos de matérias do The Verge e logotipos de empresas como CoreWeave, Lambda e Nebius aparecendo."
+      },
+      {
+        "parte": "Cena 3 (10-20s)",
+        "texto": "Toda essa indústria cresceu com o apoio pesado e investimentos diretos da própria Nvidia. Se a gigante dos chips mudar a estratégia, o mercado balança.",
+        "visual": "Animação simples mostrando um fluxo de dinheiro da Nvidia para pequenas nuvens e depois colapsando."
+      },
+      {
+        "parte": "Cena 4 (20-30s)",
+        "texto": "Para quem cria com IA, isso significa que a infraestrutura que usamos hoje pode mudar radicalmente muito em breve. Fica de olho no mercado.",
+        "visual": "Samuel Sena voltando para a tela, apontando para baixo onde está o link da notícia."
+      }
+    ],
+    "legenda": "O mercado de IA que conhecemos hoje depende de uma base que pode mudar drasticamente até 2027.\n\nDe acordo com uma reportagem recente do The Verge, as chamadas 'Neoclouds' — empresas que compram chips da Nvidia e alugam o poder de computação para quem desenvolve modelos de IA — foram construídas com forte apoio financeiro da própria Nvidia.\n\nEmpresas como CoreWeave, Crusoe, Lambda, Nebius e outras receberam investimentos diretos. Mas a pergunta que fica é: o que acontece se a gigante dos chips fechar a torneira?\n\nPara nós que usamos e criamos com IA todos os dias, vale a pena acompanhar de perto como essa infraestrutura vai evoluir.\n\n🔗 Leia a matéria completa no link da bio ou nos Stories.\n\nComenta aqui embaixo: você acha que esse mercado vai desacelerar?\n\n#inteligenciaartificial #nvidia #ferramentasia #tecnologia #mercadodeia",
+    "hashtags": "#inteligenciaartificial #nvidia #ferramentasia #tecnologia #mercadodeia",
+    "id": "rs-2801703e32",
+    "fonte": "The Verge AI",
+    "link_original": "https://www.theverge.com/ai-artificial-intelligence/1063028/nvidia-neocloud-coreweave-financing",
+    "imagem_ref": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/11/STKS521_AI_BUBBLE_2.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100",
+    "criado_em": "2027-01-01 05:15 UTC"
+  },
+  {
+    "titulo_interno": "Análise de Marca: Julia Bakery (Barcelon)",
+    "categoria": "Branding & Marcas",
+    "formato": "Carrossel",
+    "gancho_capa": "Tipografia feita à mão que transborda afeto.",
+    "roteiro": [
+      {
+        "parte": "Slide 1 (Capa)",
+        "texto": "Tipografia feita à mão que transborda afeto.",
+        "visual": "Mockup limpo e elegante da fachada da padaria Julia com o logotipo em destaque."
+      },
+      {
+        "parte": "Slide 2",
+        "texto": "O Contexto:\nA Julia é uma pequena padaria artesanal e cafeteria em Poblenou, Barcelona.\nComida caseira e atenção aos detalhes no dia a dia.",
+        "visual": "Fotos em grid estilo moodboard mostrando pães artesanais, café e detalhes da cafeteria."
+      },
+      {
+        "parte": "Slide 3",
+        "texto": "O Projeto:\nO escritório Hey Studio foi o responsável por desenhar um wordmark totalmente sob medida (bespoke) para o negócio.",
+        "visual": "Close-up tipográfico mostrando as curvas exclusivas da letra J do logotipo."
+      },
+      {
+        "parte": "Slide 4",
+        "texto": "Por que funciona?\nUm wordmark personalizado transmite a exclusividade e o cuidado do produto artesanal que sai direto do forno.",
+        "visual": "Aplicações da identidade visual em embalagens de papel kraft e sacolas da marca."
+      },
+      {
+        "parte": "Slide 5",
+        "texto": "Detalhes importam:\nQuando o design reflete a essência do negócio, a marca deixa de ser apenas um logotipo e vira experiência.",
+        "visual": "Detalhes da papelaria e copos com a identidade visual aplicada de forma minimalista."
+      },
+      {
+        "parte": "Slide 6",
+        "texto": "O que achou dessa identidade?\nUm branding simples, charmoso e certeiro para um negócio local.\nConta aqui nos comentários!",
+        "visual": "Tela final com chamada para ação, salvamento e compartilhamento do post."
+      }
+    ],
+    "legenda": "Menos excesso, mais essência.\n\nA identidade criada pelo Hey Studio para a Julia Bakery, em Barcelona, é o exemplo perfeito de como um wordmark exclusivo eleva um negócio local.\n\nComida artesanal pede um design com alma. As curvas e o traço sob medida conversam diretamente com a proposta caseira e cheia de cuidado da marca.\n\nO que você achou desse projeto? Deixa sua opinião nos comentários!\n\n#branding #identidadevisual #designgrafico #logodesign #heystudio #designers",
+    "hashtags": "#branding #identidadevisual #designgrafico #logodesign #heystudio #designers #samsenadesigner",
+    "id": "rs-7739a31979",
+    "fonte": "Logo Design Love",
+    "link_original": "https://www.logodesignlove.com/julia",
+    "imagem_ref": "https://www.logodesignlove.com/wp-content/uploads/2026/11/julia-logo-ribbon-01.jpg",
+    "criado_em": "2027-01-01 05:15 UTC"
+  },
+  {
+    "titulo_interno": "Dieline Awards 2027: Onde inscrever suas embalagens",
+    "categoria": "Branding & Marcas",
+    "formato": "Carrossel",
+    "gancho_capa": "Qual foi o seu melhor trabalho em 2026?",
+    "roteiro": [
+      {
+        "parte": "Slide 1 (Capa)",
+        "texto": "Qual foi o seu melhor trabalho de 2026?",
+        "visual": "Mockup limpo e sofisticado de uma embalagem de design premiado, fundo escuro com iluminação de estúdio"
+      },
+      {
+        "parte": "Slide 2",
+        "texto": "Se você criou embalagens das quais se orgulha este ano, chegou o momento de dar visibilidade global ao seu projeto.",
+        "visual": "Close em detalhes de acabamento de embalagem (hot stamping ou relevo), estilo minimalista"
+      },
+      {
+        "parte": "Slide 3",
+        "texto": "As inscrições para o DIELINE Awards 2027 já estão oficialmente abertas para receber os melhores projetos do mercado.",
+        "visual": "Captura de tela limpa ou arte tipográfica destacando o selo do Dieline Awards 2027"
+      },
+      {
+        "parte": "Slide 4",
+        "texto": "Atenção ao prazo: a taxa promocional de inverno (Winter Rate) vai até esta sexta-feira, 8 de janeiro.",
+        "visual": "Foco em um calendário minimalista ou relógio estilizado em vetor, cores neutras"
+      },
+      {
+        "parte": "Slide 5",
+        "texto": "Quer ver seu nome no Dieline? Salve este post, corra para garantir o valor promocional e envie seu portfólio!",
+        "visual": "Tela final com chamada para ação, ícones de salvar e compartilhar"
+      }
+    ],
+    "legenda": "Se você criou embalagens de destaque em 2026, o seu trabalho merece palco internacional.\n\nEstão abertas as inscrições para o DIELINE Awards 2027, uma das maiores premiações de design de embalagens do mundo.\n\n⚠️ Um lembrete importante: a taxa de inscrição de inverno (Winter rate) é válida somente até esta sexta-feira, 8 de janeiro.\n\nSe você quer economizar na inscrição e colocar seu projeto diante dos maiores nomes do design global, é hora de correr.\n\nLink nos stories ou nos destaques para conferir os detalhes da premiação.\n\nVocê vai inscrever algum projeto este ano? Me conta nos comentários!\n\n#branding #identidadevisual #designgrafico #embalagens #dielineawards #designerdeembalagem",
+    "hashtags": "#branding #identidadevisual #designgrafico #embalagens #dielineawards #designerdeembalagem",
+    "id": "rs-696cdba7b7",
+    "fonte": "The Dieline",
+    "link_original": "https://thedieline.com/dieline-awards-2027-best-work-of-2026/",
+    "imagem_ref": "https://thedieline.com/wp-content/uploads/2026/12/DA27-JAN8-blog-best-work-of-2026-beam.jpg",
+    "criado_em": "2027-01-01 05:15 UTC"
+  },
+  {
+    "titulo_interno": "Os 3 designs mais lidos de 2026 segundo o Design Milk",
+    "categoria": "Branding & Marcas",
+    "formato": "Carrossel",
+    "gancho_capa": "O que o mundo do design mais leu em 2026?",
+    "roteiro": [
+      {
+        "parte": "Slide 1 (Capa)",
+        "texto": "O que o mundo do design mais leu em 2026?",
+        "visual": "Fundo minimalista escuro com tipografia moderna em destaque"
+      },
+      {
+        "parte": "Slide 2",
+        "texto": "O Design Milk divulgou a lista com as 10 histórias mais lidas do ano. E três projetos em especial chamaram muita atenção do público criativo.",
+        "visual": "Mockup limpo mostrando o logotipo do Design Milk"
+      },
+      {
+        "parte": "Slide 3",
+        "texto": "1. Um CD player portátil com estética futurista e nostálgica ao mesmo tempo, provando que o hardware físico ainda tem espaço no design de produto.",
+        "visual": "Imagem limpa e estilizada de um tocador de CD portátil de design moderno"
+      },
+      {
+        "parte": "Slide 4",
+        "texto": "2. Um apartamento compacto de apenas 50 metros quadrados em São Paulo, mostrando soluções inteligentes de aproveitamento de espaço na arquitetura de interiores.",
+        "visual": "Foto com estilo editorial de um interior de apartamento moderno e iluminado"
+      },
+      {
+        "parte": "Slide 5",
+        "texto": "3. Uma café racer elétrica unindo sustentabilidade, performance e o visual clássico das motocicletas customizadas.",
+        "visual": "Render 3D de uma moto elétrica com design retrô e minimalista"
+      },
+      {
+        "parte": "Slide 6",
+        "texto": "Esses projetos mostram que inovação real mistura nostalgia, otimização de espaço e novas tecnologias. Qual deles você usaria no dia a dia? Comenta aqui embaixo.",
+        "visual": "Design tipográfico limpo com chamada para ação"
+      }
+    ],
+    "legenda": "O Design Milk acabou de liberar a lista das histórias mais lidas de 2026 e tem projeto para todos os gostos.\n\nDesde um CD player portátil até um apê super otimizado aqui em São Paulo e uma moto elétrica com pegada clássica, a criatividade continuou ditando as regras este ano.\n\nQual dessas tendências faz mais o seu estilo? Deixa nos comentários.\n\n#design #designindustrial #arquitetura #designcriativo #tendencias2026 #samsena",
+    "hashtags": "#design #designindustrial #arquitetura #designcriativo #tendencias2026 #samsena",
+    "id": "rs-630760394d",
+    "fonte": "Design Milk",
+    "link_original": "https://design-milk.com/most-read-stories-2026/",
+    "imagem_ref": "https://design-milk.com/images/2025/12/Alder-House-Renovation-Seattle-SHED-7-810x540.jpg",
+    "criado_em": "2027-01-01 05:16 UTC"
+  },
+  {
+    "titulo_interno": "6 Princípios Fundamentais do Design Gráfico",
+    "categoria": "Branding & Marcas",
+    "formato": "Carrossel",
+    "gancho_capa": "Pare de criar designs amadores com estas 6 regras",
+    "roteiro": [
+      {
+        "parte": "Slide 1 (Capa)",
+        "texto": "Pare de criar designs amadores com estas 6 regras",
+        "visual": "Fundo escuro moderno com tipografia geométrica forte em destaque. Texto da capa centralizado."
+      },
+      {
+        "parte": "Slide 2",
+        "texto": "1. Alinhamento: Cria uma conexão visual clara entre os elementos. Nada fica solto na página.",
+        "visual": "Exemplo visual dividindo a tela em 'Errado' (elementos espalhados sem eixo) e 'Certo' (elementos alinhados por linhas guias visíveis)."
+      },
+      {
+        "parte": "Slide 3",
+        "texto": "2. Proximidade: Agrupa elementos relacionados para organizar a informação e guiar a leitura.",
+        "visual": "Comparação de um bloco de texto confuso com um bloco organizado onde títulos e subtítulos estão próximos de seus respectivos parágrafos."
+      },
+      {
+        "parte": "Slide 4",
+        "texto": "3. Repetição e Contraste: A repetição cria consistência visual. O contraste destaca o que é mais importante.",
+        "visual": "Tela dividida ao meio: um lado mostrando elementos repetidos (padrão) e outro mostrando um forte contraste de cor e tamanho."
+      },
+      {
+        "parte": "Slide 5",
+        "texto": "4. Hierarquia e Equilíbrio: Hierarquia define o caminho que o olhar percorre. Equilíbrio distribui o peso visual.",
+        "visual": "Esboço de um layout editorial mostrando tamanhos variados de títulos e uma balança abstrata representando o equilíbrio visual."
+      },
+      {
+        "parte": "Slide 6 (CTA)",
+        "texto": "Qual desses princípios você mais peca na hora de criar? Comente aqui embaixo! Salve para não esquecer.",
+        "visual": "Design limpo com ícones de Curtir, Salvar, Comentar e Compartilhar, e a chamada para ação em destaque."
+      }
+    ],
+    "legenda": "Você domina a ferramenta, mas sua composição ainda parece travada? \n\nA diferença entre um design comum e um projeto profissional está nos princípios fundamentais. Quando você aplica alinhamento, proximidade, repetição, contraste, hierarquia e equilíbrio, o layout deixa de ser apenas 'bonito' e passa a funcionar de verdade.\n\nEsses são os pilares que ensino nos meus projetos e que sustentam qualquer identidade visual ou peça gráfica de alto nível.\n\nQual desses 6 princípios você acha mais difícil de aplicar no dia a dia?\n\nMe conta nos comentários e já salva esse post para consultar sempre que estiver travado em um layout!\n\n#branding #identidadevisual #designgrafico #webdesign #dicasdesign",
+    "hashtags": "#branding #identidadevisual #designgrafico #webdesign #dicasdesign",
+    "id": "rs-3e3ee31a94",
+    "fonte": "Clube do Design (BR)",
+    "link_original": "https://clube.design/principios-fundamentais-do-design-grafico/",
+    "imagem_ref": "https://clube.design/wp-content/uploads/2024/08/Alinhamento-2.png",
+    "criado_em": "2027-01-01 05:16 UTC"
+  },
+  {
+    "titulo_interno": "Análise do Rebranding e Nova Linha de Azeites Liza",
+    "categoria": "Branding & Marcas",
+    "formato": "Carrossel",
+    "gancho_capa": "Liza renova embalagens e entra no mercado de azeites",
+    "roteiro": [
+      {
+        "parte": "Slide 1 (Capa)",
+        "texto": "Liza ganha design contemporâneo e embalagens renovadas",
+        "visual": "Mockup elegante das novas garrafas de azeite Liza e embalagens de óleo lado a lado."
+      },
+      {
+        "parte": "Slide 2",
+        "texto": "A marca expande seu portfólio no Brasil com o lançamento de azeites extravirgem.",
+        "visual": "Close nas garrafas de azeite extravirgem com destaque para o novo rótulo."
+      },
+      {
+        "parte": "Slide 3",
+        "texto": "O projeto traz uma proposta visual contemporânea, dividida entre o uso cotidiano e opções premium.",
+        "visual": "Divisão visual mostrando a linha para o dia a dia e a versão premium de origem portuguesa."
+      },
+      {
+        "parte": "Slide 4",
+        "texto": "A linha premium destaca sua origem portuguesa, apostando em um design mais sofisticado para atrair o consumidor exigente.",
+        "visual": "Detalhe da tipografia e dos acabamentos do rótulo da versão premium."
+      },
+      {
+        "parte": "Slide 5",
+        "texto": "A renovação também alcançou a tradicional linha de óleos da marca, modernizando a gôndola.",
+        "visual": "Comparativo visual ou destaque para as novas embalagens dos óleos de cozinha."
+      },
+      {
+        "parte": "Slide 6",
+        "texto": "O que achou do novo posicionamento visual da Liza? Conta aqui nos comentários!",
+        "visual": "Call to action limpa com identidade visual do perfil @samsena.designer."
+      }
+    ],
+    "legenda": "A Liza acabou de anunciar uma grande renovação visual nas suas embalagens e a entrada oficial no mercado de azeites extravirgem no Brasil! 🫒✨\n\nO projeto traz um design contemporâneo, dividindo-se entre opções para o cotidiano e uma linha premium de origem portuguesa que eleva o padrão da marca na gôndola.\n\nMudanças de embalagem em grandes marcas exigem equilíbrio entre tradição e modernidade. O que você acho dessa nova identidade? Deixe sua opinião nos comentários!\n\nFonte: Portal Publicitário\n\n#branding #identidadevisual #designgrafico #embalagem #designembalagem #samsena",
+    "hashtags": "#branding #identidadevisual #designgrafico #embalagem #designembalagem #samsena",
+    "id": "rs-53e1e29cad",
+    "fonte": "Portal Publicitário - Design (BR)",
+    "link_original": "https://portalpublicitario.com.br/liza-azeite-embalagens/",
+    "imagem_ref": "https://portalpublicitario.com.br/wp-content/uploads/2026/12/liza-lanca-azeite-extravirgem-pet-400-h23y.webp",
+    "criado_em": "2027-01-01 05:16 UTC"
+  },
+  {
+    "titulo_interno": "Hugging Face lança Agentic Resource Discovery 1.0 e Banyan",
+    "categoria": "Ferramentas IA",
+    "formato": "Reels",
+    "gancho_capa": "Nova IA do Hugging Face conecta agentes a dados abertos!",
+    "roteiro": [
+      {
+        "parte": "Cena 1 (0-3s)",
+        "texto": "O Hugging Face acabou de lançar o Agentic Resource Discovery 1.0 e o Banyan!",
+        "visual": "Print da tela do blog do Hugging Face destacando o título do post com zoom in rápido."
+      },
+      {
+        "parte": "Cena 2 (3-7s)",
+        "texto": "Essa nova tecnologia foi feita para conectar agentes de IA diretamente ao ecossistema de dados abertos do mundo.",
+        "visual": "Animação gráfica simples mostrando nós se conectando a uma grande rede de dados."
+      },
+      {
+        "parte": "Cena 3 (7-12s)",
+        "texto": "Na prática, isso ajuda agentes autônomos a descobrirem e utilizarem recursos de forma muito mais eficiente e precisa.",
+        "visual": "Interface de código ou terminal executando buscas de forma automatizada."
+      },
+      {
+        "parte": "Cena 4 (12-15s)",
+        "texto": "Quer saber mais? O link completo está na bio ou nos detalhes do blog do Hugging Face. Me siga para mais novidades de IA!",
+        "visual": "Tela final com foto de perfil e chamada para ação para seguir @samsena.designer."
+      }
+    ],
+    "legenda": "O Hugging Face anunciou o lançamento do Agentic Resource Discovery 1.0 e do Banyan, ferramentas focadas em conectar agentes de IA ao vasto ecossistema de dados abertos do mundo.\n\nEssa novidade busca otimizar como agentes autônomos buscam e utilizam informações e recursos disponíveis na web.\n\nPara quem trabalha com desenvolvimento e automações, vale a pena conferir os detalhes direto no blog oficial do Hugging Face.\n\nJá conhecia essa novidade? Deixe sua opinião nos comentários!\n\n#inteligenciaartificial #huggingface #ia #ferramentasia #tecnologia #desenvolvimento",
+    "hashtags": "#inteligenciaartificial #huggingface #ia #ferramentasia #tecnologia #desenvolvimento",
+    "id": "rs-51f1285079",
+    "fonte": "Hugging Face Blog",
+    "link_original": "https://huggingface.co/blog/agentic-resource-discovery",
+    "imagem_ref": "",
+    "criado_em": "2027-01-01 05:16 UTC"
+  },
+  {
+    "titulo_interno": "Testes de Acessibilidade: Manual vs Automático",
+    "categoria": "Web Design",
+    "formato": "Carrossel",
+    "gancho_capa": "Automação sozinha falha em acessibilidade web.",
+    "roteiro": [
+      {
+        "parte": "Slide 1 (Capa)",
+        "texto": "Automação sozinha falha em acessibilidade web.",
+        "visual": "Design minimalista com tipografia forte, dividindo a tela ao meio em tons de contraste alto (amarelo e preto)."
+      },
+      {
+        "parte": "Slide 2",
+        "texto": "Por que priorizar a acessibilidade?\nBeneficia a todos: pessoas com ou sem deficiência, negócios e a comunidade.",
+        "visual": "Ícones limpos representando inclusão, usabilidade e resultados de negócios."
+      },
+      {
+        "parte": "Slide 3",
+        "texto": "O poder dos Testes Automáticos:\nExcelentes para varreduras rápidas, erros de código óbvios, contraste básico e ausência de atributos alt.",
+        "visual": "Interface simulada de código com marcações de erro em verde e vermelho."
+      },
+      {
+        "parte": "Slide 4",
+        "texto": "Onde a Automação falha:\nFerramentas automáticas não conseguem avaliar o contexto real de uso, a lógica de navegação por teclado e a experiência humana.",
+        "visual": "Gráfico simples de alerta mostrando limitação em testes de experiência de usuário."
+      },
+      {
+        "parte": "Slide 5",
+        "texto": "O papel dos Testes Manuais:\nValidam a navegação real, a ordem de leitura dos leitores de tela e a usabilidade em cenários complexos.",
+        "visual": "Ilustração vetorial de uma pessoa navegando por um site usando tecnologias assistivas."
+      },
+      {
+        "parte": "Slide 6",
+        "texto": "A Solução Ideal:\nCombine os dois. Use ferramentas automáticas para a base e testes manuais para garantir acessibilidade real.",
+        "visual": "Ícones de engrenagem (automação) e usuário (manual) convergindo para um checkmark verde."
+      },
+      {
+        "parte": "Slide 7 (CTA)",
+        "texto": "Como você testa a acessibilidade dos seus projetos hoje?\nConta aqui nos comentários! 👇",
+        "visual": "Fundo com cor sólida e destaque para a chamada para ação (CTA)."
+      }
+    ],
+    "legenda": "Garantir acessibilidade na web não é opcional — é essencial para criar produtos digitais que funcionam para todo mundo.\n\nUm erro comum é confiar 100% em ferramentas automáticas ou achar que o teste manual resolve tudo sozinho. A verdade é que cada método tem seu limite:\n\n🤖 O automático pega erros de código, contraste e marcações básicas rapidamente, mas não entende o contexto.\n\n🧑‍💻 O manual testa a experiência real, a navegação por teclado e a usabilidade humana.\n\nA chave para um web design inclusivo e eficiente está em combinar os dois.\n\nDeixe nos comentários: você já inclui testes de acessibilidade no seu fluxo de trabalho?\n\n#webdesign #acessibilidade #designui #uxdesign #desenvolvimentoweb",
+    "hashtags": "#webdesign #acessibilidade #designui #uxdesign #desenvolvimentoweb",
+    "id": "rs-fb7473d9be",
+    "fonte": "Smashing Magazine",
+    "link_original": "https://smashingmagazine.com/2026/12/manual-vs-automated-accessibility-testing/",
+    "imagem_ref": "http://files.smashing.media/articles/manual-vs-automated-accessibility-testing/manual-vs-automated-accessibility-testing.jpg",
+    "criado_em": "2027-01-01 05:16 UTC"
+  },
+  {
     "titulo_interno": "O custo invisível dos data centers de IA da Meta",
     "categoria": "Ferramentas IA",
     "formato": "Carrossel",
@@ -2088,385 +2473,5 @@
     "link_original": "https://designculture.com.br/ferramentas-online-que-todo-designer-grafico-deve-conhecer-e-usar/",
     "imagem_ref": "",
     "criado_em": "2026-12-29 23:03 UTC"
-  },
-  {
-    "titulo_interno": "Análise de Rebranding 2026: 15 marcas que mudaram",
-    "categoria": "Branding & Marcas",
-    "formato": "Carrossel",
-    "gancho_capa": "O que mudou nas marcas em 2026?",
-    "roteiro": [
-      {
-        "parte": "Slide 1 (Capa)",
-        "texto": "O que mudou no visual das maiores marcas em 2026?",
-        "visual": "Fundo escuro moderno com tipografia bold em destaque, exibindo os logotipos borrados da Coca-Cola e da Caixa ao fundo."
-      },
-      {
-        "parte": "Slide 2",
-        "texto": "O ano de 2026 já começou movimentado para o design. Grandes marcas atualizaram suas identidades visuais.",
-        "visual": "Layout limpo com grid mostrando ícones minimalistas de empresas e uma tag destacando 'Rebranding 2026'."
-      },
-      {
-        "parte": "Slide 3",
-        "texto": "Da Caixa à Coca-Cola: ao todo, 15 empresas de peso passaram por processos recentes de rebranding.",
-        "visual": "Mockup dividido mostrando duas telas de dispositivos com aplicações de marcas famosas em transição."
-      },
-      {
-        "parte": "Slide 4",
-        "texto": "O foco dos projetos: simplificação, adaptação para o digital e resgate de essência com um toque moderno.",
-        "visual": "Gráfico simples de antes e depois abstrato, focando em linhas mais limpas e legibilidade em telas pequenas."
-      },
-      {
-        "parte": "Slide 5",
-        "texto": "Quer ver a lista completa com o que mudou, o que ficou e quem assina cada projeto?",
-        "visual": "Print estilizado da matéria do Designerd Notícias com seta indicativa para a legenda."
-      }
-    ],
-    "legenda": "O mercado de branding não para. Só em 2026, 15 marcas de peso — incluindo nomes como Caixa e Coca-Cola — já atualizaram suas identidades visuais.\n\nA grande tônica desses projetos? Simplificação, foco total no digital e adaptação para telas menores, sem perder a essência que o público já conhece.\n\nQuer conferir a lista completa com detalhes do que mudou e quem assina cada projeto? Acesse o link na minha bio ou nos Stories para ler a matéria completa no Designerd.\n\nQual dessas marcas você acha que precisava mesmo de uma mudança? Comenta aqui embaixo. 👇\n\n#branding #identidadevisual #designgrafico #webdesign #rebranding #direcaodearte",
-    "hashtags": "#branding #identidadevisual #designgrafico #webdesign #rebranding #direcaodearte",
-    "id": "rs-931bf236fb",
-    "fonte": "Designerd Notícias (BR)",
-    "link_original": "https://www.designerd.com.br/noticias/rebranding-2026",
-    "imagem_ref": "https://media.designerd.com.br/rebrand-2026-capa-corte-lossless.webp",
-    "criado_em": "2026-12-29 23:03 UTC"
-  },
-  {
-    "titulo_interno": "Calendários na Agenda com CorelDRAW",
-    "categoria": "Illustrator",
-    "formato": "Carrossel",
-    "gancho_capa": "Automatize calendários nas agendas no CorelDRAW",
-    "roteiro": [
-      {
-        "parte": "Slide 1 (Capa)",
-        "texto": "Como inserir calendários nas páginas da agenda com o CorelDRAW",
-        "visual": "Mockup de uma agenda aberta na mesa ao lado de um monitor exibindo o CorelDRAW 2026."
-      },
-      {
-        "parte": "Slide 2",
-        "texto": "O problema clássico: criar centenas de páginas de agenda manualmente é inviável e gera erros de alinhamento.",
-        "visual": "Tela dividida mostrando pilhas de papéis de um lado e um ícone de erro digital do outro."
-      },
-      {
-        "parte": "Slide 3",
-        "texto": "A solução: use a Impressão Mesclada (dados variáveis) do CorelDRAW 2026 para automatizar o processo.",
-        "visual": "Print limpo da ferramenta de impressão mesclada destacada na interface do CorelDRAW."
-      },
-      {
-        "parte": "Slide 4",
-        "texto": "Passo 1: Prepare sua planilha com os dados dos meses e dias correspondentes a cada página.",
-        "visual": "Exemplo visual de uma tabela simples formatada para importação."
-      },
-      {
-        "parte": "Slide 5",
-        "texto": "Passo 2: Vincule os campos de texto variáveis no documento mestre da sua agenda.",
-        "visual": "Indicadores visuais apontando para os campos de mesclagem na área de trabalho do software."
-      },
-      {
-        "parte": "Slide 6",
-        "texto": "Passo 3: Execute a mesclagem e gere todas as páginas personalizadas em segundos.",
-        "visual": "Animação rápida ou sequência de telas mostrando o arquivo final sendo gerado."
-      },
-      {
-        "parte": "Slide 7",
-        "texto": "Gostou da dica? Salve este post para aplicar na sua próxima produção de agendas e compartilhe com um designer!",
-        "visual": "Tela final com ícones de salvar, curtir e compartilhar, além da logo do perfil."
-      }
-    ],
-    "legenda": "Cansado de montar agendas página por página de forma manual? 🥵\n\nNo CorelDRAW 2026, você pode usar o recurso de Impressão Mesclada (dados variáveis) para inserir calendários individuais e automatizar todo o processo de produção.\n\nIsso economiza horas de trabalho e evita erros manuais chatos na hora de fechar o arquivo para a gráfica.\n\nConta aqui nos comentários: você ainda faz agendas manualmente ou já usa automação?\n\nJá aproveita e salva este post para consultar quando for criar seu próximo projeto de papelaria! 📌",
-    "hashtags": "#coreldraw #coreldraw2026 #designgrafico #papelariapersonalizada #agendas #impressaomesclada #dicadesign",
-    "id": "rs-a164a09998",
-    "fonte": "Clube do Design (BR)",
-    "link_original": "https://clube.design/como-inserir-os-calendarios-nas-paginas-da-agenda-com-a-impressao-mesclada-do-coreldraw/",
-    "imagem_ref": "",
-    "criado_em": "2026-12-29 23:03 UTC"
-  },
-  {
-    "titulo_interno": "Fonte Gratuita Feita com 50 mil Letras",
-    "categoria": "Branding & Marcas",
-    "formato": "Carrossel",
-    "gancho_capa": "Uma fonte gratuita feita por 50.000 pessoas!",
-    "roteiro": [
-      {
-        "parte": "Slide 1 (Capa)",
-        "texto": "Uma fonte gratuita feita por 50.000 pessoas!",
-        "visual": "Mockup tipográfico moderno mostrando a palavra 'Community Sans' em destaque sobre fundo escuro."
-      },
-      {
-        "parte": "Slide 2",
-        "texto": "O projeto se chama Community Sans. O objetivo é simples: criar uma tipografia que seja a média exata da caligrafia humana.",
-        "visual": "Tela dividida mostrando vários rabiscos de caligrafia diferentes se fundindo em um vetor limpo."
-      },
-      {
-        "parte": "Slide 3",
-        "texto": "Mais de 50.000 pessoas contribuíram enviando amostras de sua própria escrita à mão para compor a base do projeto.",
-        "visual": "Infográfico minimalista destacando o número '50.000' com ícones de pessoas."
-      },
-      {
-        "parte": "Slide 4",
-        "texto": "O mais legal: você ainda pode participar. A comunidade pode votar em quais formas de letras vão realmente entrar na versão final.",
-        "visual": "Print estilizado de uma interface de votação ou seleção de glifos tipográficos."
-      },
-      {
-        "parte": "Slide 5",
-        "texto": "Quer testar, votar ou baixar assim que estiver pronta? Acesse o site oficial do projeto e participe.",
-        "visual": "Call to action na tela com um balão indicando o link na bio ou nos Stories."
-      }
-    ],
-    "legenda": "Já imaginou usar uma fonte que carrega a escrita de 50 mil pessoas diferentes?\n\nO projeto Community Sans coletou amostras de caligrafia de dezenas de milhares de pessoas para criar uma tipografia que representa a média da escrita humana.\n\nO melhor de tudo é que o projeto é colaborativo e gratuito. Você ainda pode entrar na plataforma e votar em quais variações de letras devem compor a versão final da fonte.\n\n🔗 Quer conferir como ficou e participar das votações? O link original está nos meus Stories hoje!\n\nConta aqui nos comentários: você usaria uma fonte colaborativa nos seus projetos de identidade visual?",
-    "hashtags": "#branding #identidadevisual #designgrafico #tipografia #communitysans #fontesgratuitas #designers",
-    "id": "rs-c681007a5f",
-    "fonte": "Creative Bloq",
-    "link_original": "https://www.creativebloq.com/news/50-000-people-helped-make-a-free-font-that-takes-the-average-of-their-handwriting",
-    "imagem_ref": "https://cdn.mos.cms.futurecdn.net/adkCJRqnaiHXePPm2wEfuf-1920-80.jpg",
-    "criado_em": "2026-12-29 23:03 UTC"
-  },
-  {
-    "titulo_interno": "Prazo Estendido Dieline Awards 2027",
-    "categoria": "Branding & Marcas",
-    "formato": "Carrossel",
-    "gancho_capa": "Prazo prorrogado para o Dieline Awards 2027!",
-    "roteiro": [
-      {
-        "parte": "Slide 1 (Capa)",
-        "texto": "Prazo prorrogado para o Dieline Awards 2027!",
-        "visual": "Design minimalista e elegante destacando a tipografia 'DIELINE AWARDS 2027' com fundo escuro e detalhes em dourado."
-      },
-      {
-        "parte": "Slide 2",
-        "texto": "A organização anunciou que a tarifa de inverno (Winter Rate) agora vai até o dia 8 de janeiro de 2027.",
-        "visual": "Gráfico limpo destacando a data limite: 8 de janeiro de 2027, às 23h59 PT."
-      },
-      {
-        "parte": "Slide 3",
-        "texto": "Essa é a sua chance de inscrever seus projetos de design de embalagem em uma das maiores premiações globais da área.",
-        "visual": "Mockup flutuante de uma embalagem sofisticada e moderna."
-      },
-      {
-        "parte": "Slide 4",
-        "texto": "O Dieline Awards celebra o design de embalagens de consumo e reimagina o futuro das marcas através de embalagens sustentáveis e inovadoras.",
-        "visual": "Imagens em grid mostrando detalhes de embalagens premiadas."
-      },
-      {
-        "parte": "Slide 5",
-        "texto": "Aproveite a extensão do prazo para finalizar sua submissão. O link com todos os detalhes está na bio.",
-        "visual": "Tela final com chamada para ação clara e estética profissional."
-      }
-    ],
-    "legenda": "Ainda dá tempo de garantir sua inscrição no Dieline Awards 2027!\n\nO prazo com a tarifa de inverno (Winter Rate) foi estendido até a próxima sexta-feira, 8 de janeiro de 2027, às 23h59 PT.\n\nSe você trabalha com design de embalagens e quer ver seu projeto reconhecido globalmente, essa é a hora de ajustar os últimos detalhes do case e enviar.\n\n🔗 Acesse o link na minha bio para conferir as categorias e submeter seu projeto.\n\nJá conhecia ou vai inscrever algum trabalho nesta edição? Conta aqui nos comentários! 👇",
-    "hashtags": "#branding #identidadevisual #designgrafico #dielineawards #embalagens #designemdebalagens #packagingdesign",
-    "id": "rs-eb6c433feb",
-    "fonte": "The Dieline",
-    "link_original": "https://thedieline.com/dieline-awards-2027-winter-rate-extended-january-8/",
-    "imagem_ref": "https://thedieline.com/wp-content/uploads/2026/12/DA27-JAN8-blog-its-not-too-late-jin-jin.jpg",
-    "criado_em": "2026-12-29 23:03 UTC"
-  },
-  {
-    "titulo_interno": "Análise de Branding: Casa Macha por Saint-Urbain",
-    "categoria": "Branding & Marcas",
-    "formato": "Carrossel",
-    "gancho_capa": "Tipografia derretida e identidade visual bizarra e genial",
-    "roteiro": [
-      {
-        "parte": "Slide 1 (Capa)",
-        "texto": "Tipografia derretida e identidade visual bizarra e genial",
-        "visual": "Mockup estilizado da embalagem de molho da Casa Macha com fundo texturizado e cores contrastantes"
-      },
-      {
-        "parte": "Slide 2",
-        "texto": "A agência Saint-Urbain (responsável por marcas como Masani Pizza) atacou novamente com a identidade da Casa Macha.",
-        "visual": "Tela dividida mostrando elementos do projeto gráfico e tipografia personalizada"
-      },
-      {
-        "parte": "Slide 3",
-        "texto": "O projeto aposta em uma estética 'mildly unhinged' (levemente desconsertada): bela, intrigante e muito estranha.",
-        "visual": "Close-up nos detalhes gráficos excêntricos e ilustrações da marca"
-      },
-      {
-        "parte": "Slide 4",
-        "texto": "O destaque vai para a tipografia 'gloopy' (com aspecto escorrendo/derretido) e para o charmoso 'goat sucker' (chupador de cabras).",
-        "visual": "Daque em destaque para a letra tipográfica fluida e o mascote do projeto"
-      },
-      {
-        "parte": "Slide 5",
-        "texto": "É a prova de que fugir do óbvio e abraçar o esquisito cria memórias visuais fortes no design de embalagens.",
-        "visual": "Grid mostrando diferentes aplicações da identidade visual em produtos"
-      },
-      {
-        "parte": "Slide 6",
-        "texto": "O que você acha de identidades visuais mais ousadas e fora do padrão corporativo? Salve este post e comente abaixo!",
-        "visual": "Tela final com chamada para ação, ícones de salvar e compartilhar"
-      }
-    ],
-    "legenda": "Quando a gente acha que já viu de tudo no design de embalagens, a agência Saint-Urbain lança a identidade visual da Casa Macha. 🌶️✨\n\nMisturando tipografias com aspecto escorrendo ('gloopy'), elementos gráficos excêntricos e um mascote inspirado no famoso 'chupador de cabras', o projeto foge totalmente do óbvio e entrega uma estética bela, intrigante e levemente bizarra.\n\nÉ o tipo de trabalho que prova como o design ousado e fora da curva consegue capturar a atenção de imediato no PDV.\n\n💬 Me conta nos comentários: você teria coragem de apresentar um conceito tão diferentão para um cliente tradicional?\n\n🔗 Vi lá no BP&O.\n\n#branding #identidadevisual #designgrafico #embalagens #packagingdesign #samsena",
-    "hashtags": "#branding #identidadevisual #designgrafico #embalagens #packagingdesign",
-    "id": "rs-f3a5052f96",
-    "fonte": "BP&O",
-    "link_original": "https://bpando.org/2026/12/22/saint-urbain-casa-macha-salsa/",
-    "imagem_ref": "https://bpando.org/wp-content/uploads/casa-macha-saint-urbain-brand-identity-design-bpo-review-wordmark-logo-1024x576.avif",
-    "criado_em": "2026-12-29 23:04 UTC"
-  },
-  {
-    "titulo_interno": "Análise Masani Pizza por Saint-Urbain",
-    "categoria": "Branding & Marcas",
-    "formato": "Carrossel",
-    "gancho_capa": "Identidade visual impecável para pizzaria de NY",
-    "roteiro": [
-      {
-        "parte": "Slide 1 (Capa)",
-        "texto": "Identidade visual: Masani Pizza por Saint-Urbain",
-        "visual": "Mockup elegante de embalagem de pizza da Masani em fundo neutro"
-      },
-      {
-        "parte": "Slide 2",
-        "texto": "O escritório Saint-Urbain, baseado em Nova York, assina o projeto de branding da Masani Pizza.",
-        "visual": "Imagens da identidade aplicada em materiais de papelaria e menus"
-      },
-      {
-        "parte": "Slide 3",
-        "texto": "O projeto equilibra tradição e modernidade, refletindo a essência da marca no mercado norte-americano.",
-        "visual": "Detalhes tipográficos e elementos gráficos da identidade visual"
-      },
-      {
-        "parte": "Slide 4",
-        "texto": "A escolha de cores e tipografia cria uma presença de marca marcante e memorável no ponto de contato com o cliente.",
-        "visual": "Close nas aplicações da marca em sinalizações e caixas"
-      },
-      {
-        "parte": "Slide 5",
-        "texto": "O que você achou desse projeto? Salve para se inspirar e comente aqui embaixo!",
-        "visual": "Tela final com chamada para ação e branding sutil de @samsena.designer"
-      }
-    ],
-    "legenda": "Já viu essa identidade visual por aí?\n\nO escritório Saint-Urbain, de Nova York, desenvolveu o projeto de branding para a Masani Pizza. Um trabalho que une estética marcante, tipografia forte e aplicações impecáveis.\n\nO design de embalagens e pontos de contato eleva a experiência da marca no mercado.\n\nO que achou do resultado? Conta aqui nos comentários!\n\n#branding #identidadevisual #designgrafico #sainturbain #masanipizza",
-    "hashtags": "#branding #identidadevisual #designgrafico #embalagem #designers",
-    "id": "rs-b64fe7052b",
-    "fonte": "Identity Designed",
-    "link_original": "https://identitydesigned.com/masani-pizza/",
-    "imagem_ref": "https://identitydesigned.com/wp-content/uploads/2026/11/22-Masani-St-Urbain-Sketch.jpg",
-    "criado_em": "2026-12-29 23:04 UTC"
-  },
-  {
-    "titulo_interno": "Symbools: O acervo definitivo de marcas em SVG",
-    "categoria": "Branding & Marcas",
-    "formato": "Carrossel",
-    "gancho_capa": "O melhor arquivo secreto para designers gráficos",
-    "roteiro": [
-      {
-        "parte": "Slide 1 (Capa)",
-        "texto": "O melhor arquivo secreto para designers gráficos",
-        "visual": "Fundo escuro minimalista com tipografia moderna em destaque e o logo do projeto Symbools em vetor."
-      },
-      {
-        "parte": "Slide 2",
-        "texto": "Acabou de ser lançado o 'symbools', um arquivo online incrível baseado na obra clássica 'Trademarks & Symbols' de Yasaburo Kuwayama.",
-        "visual": "Mockup de um livro de design clássico ao lado de uma tela de computador mostrando marcas vetorizadas."
-      },
-      {
-        "parte": "Slide 3",
-        "texto": "O site reúne dezenas de marcas históricas e atemporais, todas redesenhadas e traçadas manualmente em SVG limpo.",
-        "visual": "Tela dividida mostrando vários logotipos geométricos clássicos em alta resolução."
-      },
-      {
-        "parte": "Slide 4",
-        "texto": "Por que isso importa para o seu processo de branding? É a referência definitiva em síntese visual, geometria e grids aplicados.",
-        "visual": "Grades de construção (grid systems) sobrepostas a um logotipo clássico minimalista."
-      },
-      {
-        "parte": "Slide 5",
-        "texto": "Quer estudar como funcionavam as grandes identidades visuais antes do digital? Salve este post e acesse symbools para elevar suas referências.",
-        "visual": "Print da tela do site symbools destacando a interface limpa e organizada."
-      }
-    ],
-    "legenda": "Já ouviu falar do 'symbools'? 🔍\n\nAcabou de ser lançado um arquivo online incrível que traz todas as marcas do clássico livro 'Trademarks & Symbols', de Yasaburo Kuwayama, redesenhadas como SVGs limpos e perfeitos.\n\nPara quem trabalha com branding e identidade visual, ter acesso a essa biblioteca de referências históricas é ouro puro. Dá para estudar proporção, síntese e o design atemporal de marcas que moldaram nossa profissão.\n\n🔗 O link para acessar está na bio do Logo Design Love.\n\n💬 Você costuma estudar marcas clássicas nos seus projetos de identidade visual? Comenta aqui embaixo!\n\n#branding #identidadevisual #designgrafico #logodesign #referencia",
-    "hashtags": "#branding #identidadevisual #designgrafico #logodesign #logodesignlove #vetor #svg",
-    "id": "rs-dc7c81acff",
-    "fonte": "Logo Design Love",
-    "link_original": "https://www.logodesignlove.com/symbools",
-    "imagem_ref": "https://www.logodesignlove.com/wp-content/uploads/2026/10/symbools-02.jpg",
-    "criado_em": "2026-12-29 23:04 UTC"
-  },
-  {
-    "titulo_interno": "Análise Editorial FutureDeluxe X",
-    "categoria": "Branding & Marcas",
-    "formato": "Carrossel",
-    "gancho_capa": "Design editorial tátil na era digital",
-    "roteiro": [
-      {
-        "parte": "Slide 1 (Capa)",
-        "texto": "Design editorial tátil na era digital",
-        "visual": "Mockup realista de um livro de capa preta com acabamento editorial sofisticado sobre fundo escuro."
-      },
-      {
-        "parte": "Slide 2",
-        "texto": "A FutureDeluxe juntou 10 anos de trabalhos em movimento em um livro impresso monumental.",
-        "visual": "Foto close-up de páginas abrindo mostrando projetos visuais complexos e modernos."
-      },
-      {
-        "parte": "Slide 3",
-        "texto": "O projeto assinado pela filthymedia usou divisórias Coral Keaykolour e sobreposições translúcidas.",
-        "visual": "Detalhe macro mostrando o papel colorido texturizado e folhas translúcidas sobrepostas."
-      },
-      {
-        "parte": "Slide 4",
-        "texto": "O resultado une o digital de vanguarda com a fisicalidade e o tato do papel impresso.",
-        "visual": "Mão folheando o livro em um ambiente minimalista com iluminação dramática."
-      },
-      {
-        "parte": "Slide 5",
-        "texto": "O bom design impresso continua vivo e essencial para marcar uma década de história.",
-        "visual": "Visão superior do livro aberto destacando o grid editorial limpo e tipografia forte."
-      },
-      {
-        "parte": "Slide 6",
-        "texto": "O que você acha de misturar motion design com projetos impressos clássicos? Comente aqui embaixo.",
-        "visual": "Card com fundo sólido escuro e texto centralizado convidando para o comentário."
-      }
-    ],
-    "legenda": "Quando o digital encontra o papel. 📖\n\nA FutureDeluxe celebrou 10 anos de trabalhos em moving-image de um jeito que a gente ama por aqui: com um projeto editorial físico e impecável.\n\nAssinado pela filthymedia, o livro físico utilizou divisórias Coral Keaykolour, sobreposições translúcidas e cores com prova d'água (wet-proofed) para trazer uma experiência tátil única para um portfólio digital.\n\nÉ a prova de que o design impresso bem executado continua tendo um poder absurdo de valorizar uma marca.\n\nO que achou dessa fusão entre motion e impresso? Deixe sua opinião nos comentários!\n\n👇 Salve este post para se inspirar e compartilhe com aquele designer que ama editorial.",
-    "hashtags": "#branding #identidadevisual #designeditorial #designgrafico #editorialdesign #futuredeluxe #samsenadesigner",
-    "id": "rs-3f1b917476",
-    "fonte": "Abduzeedo",
-    "link_original": "https://abduzeedo.com/futuredeluxe-x-editorial-design-filthymedia/",
-    "imagem_ref": "https://cms.abduzeedo.com/sites/default/files/originals/hero_how-design-publication-moving-image-archive-filthymedia-brand-identity.jpg",
-    "criado_em": "2026-12-29 23:04 UTC"
-  },
-  {
-    "titulo_interno": "Análise Topzera 2026",
-    "categoria": "Branding & Marcas",
-    "formato": "Carrossel",
-    "gancho_capa": "O que o Topzera 2026 revela sobre marcas?",
-    "roteiro": [
-      {
-        "parte": "Slide 1 (Capa)",
-        "texto": "O que o Topzera 2026 revela sobre marcas e cultura",
-        "visual": "Fundo escuro moderno com tipografia bold em destaque escrito 'TOPZERA 2026', estilo editorial e minimalista."
-      },
-      {
-        "parte": "Slide 2",
-        "texto": "O B9 abriu a votação para o Topzera 2026: os melhores (e os nem tanto) do ano escolhidos pelo público.",
-        "visual": "Print estilizado ou mockup remetendo ao portal B9 com destaque para o título da premiação."
-      },
-      {
-        "parte": "Slide 3",
-        "texto": "São 16 categorias diferentes mapeando o que rolou de mais marcante na cultura pop e no mercado.",
-        "visual": "Ícones minimalistas representando criatividade, marcas, mídia e cultura em um grid limpo."
-      },
-      {
-        "parte": "Slide 4",
-        "texto": "Para quem é de branding e design, acompanhar premiações populares é um termômetro essencial de relevância e comportamento do consumidor.",
-        "visual": "Foto em tom de azul escuro de uma mesa de trabalho com iPad mostrando conceitos de branding."
-      },
-      {
-        "parte": "Slide 5",
-        "texto": "Quais marcas e projetos você acha que merecem levar o prêmio este ano? Comenta aqui embaixo.",
-        "visual": "Tela final com fundo texturizado e call to action clara para interação nos comentários."
-      }
-    ],
-    "legenda": "O Topzera 2026, promovido pelo B9, já está com os finalistas escolhidos pelo público no ar.\n\nSão 16 categorias que mapeiam os destaques (e os micos) do ano, mostrando o pulso da cultura pop e do mercado atual.\n\nPara nós que trabalhamos com design, branding e estratégia, olhar para premiações populares é um exercício fundamental para entender o que realmente conecta com as pessoas.\n\n🔗 Quer conferir todos os indicados? Dá uma olhada no site do B9.\n\nE me conta nos comentários: qual marca ou projeto marcou o seu ano?\n\n#branding #designgrafico #b9 #topzera #culturapop #estrategiademarcas #samsenadesigner",
-    "hashtags": "#branding #designgrafico #b9 #topzera #culturapop #estrategiademarcas #samsenadesigner",
-    "id": "rs-ed492b06d8",
-    "fonte": "B9 (BR)",
-    "link_original": "https://www.b9.com.br/braincast/topzera-2026/",
-    "imagem_ref": "https://storage.ghost.io/c/b8/a4/b8a4ba23-e08d-42f7-b459-b1bcab5b8867/content/images/2026/12/bcast_template-YT.png",
-    "criado_em": "2026-12-29 17:40 UTC"
   }
 ]
