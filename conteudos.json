@@ -1,5 +1,360 @@
 [
   {
+    "titulo_interno": "Os melhores prompts e dicas de IA do Google para 2026",
+    "categoria": "Ferramentas IA",
+    "formato": "Reels",
+    "gancho_capa": "O Google revelou seus melhores prompts de 2026!",
+    "roteiro": [
+      {
+        "parte": "Cena 1 (0-3s)",
+        "texto": "O Google acabou de soltar um guia com as 70 melhores dicas e prompts de IA para 2026.",
+        "visual": "Samuel Sena na tela apontando para um print do Blog do Google com fundo de objetos 3D em estilo moderno."
+      },
+      {
+        "parte": "Cena 2 (3-7s)",
+        "texto": "O material compila os comandos mais úteis divididos em nove tópicos essenciais para o dia a dia criativo e profissional.",
+        "visual": "Gráficos na tela mostrando transições rápidas de banners 3D e títulos de dicas sobre tecnologia e IA."
+      },
+      {
+        "parte": "Cena 3 (7-12s)",
+        "texto": "A ideia é otimizar fluxos de trabalho usando IA de forma prática, sem enrolação e direto ao ponto.",
+        "visual": "Gravação de tela rápida mostrando a navegação no artigo oficial do Google AI Blog."
+      },
+      {
+        "parte": "Cena 4 (12-15s)",
+        "texto": "O link completo está na minha bio para você salvar e testar nos seus projetos. Já me segue para mais hacks de IA!",
+        "visual": "Samuel Sena sorrindo com o texto 'Link na Bio' em destaque na tela."
+      }
+    ],
+    "legenda": "O Google AI Blog liberou um compilado de peso: 70 das dicas e prompts mais úteis testados recentemente.\n\nO material foca em otimizar o uso de ferramentas de IA em nove tópicos do dia a dia, unindo praticidade e alta performance para quem trabalha com tecnologia e criação.\n\nSe você quer elevar o nível dos seus comandos e ganhar tempo no fluxo de trabalho, vale a pena conferir a lista completa.\n\n🔗 O link direto para o artigo está na minha bio!\n\n💬 Você costuma usar prompts complexos ou prefere comandos diretos no dia a dia? Comenta aqui embaixo.\n\n#inteligenciaartificial #ferramentasia #googleai #designgrafico #produtividade #samsenadesigner",
+    "hashtags": "#inteligenciaartificial #ferramentasia #googleai #designgrafico #produtividade #samsenadesigner",
+    "id": "rs-0309ae1067",
+    "fonte": "Google AI Blog",
+    "link_original": "https://blog.google/innovation-and-ai/technology/ai/google-ai-tips-2026/",
+    "imagem_ref": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/tips-2026-social-share-helpful-.max-600x600.format-webp.webp",
+    "criado_em": "2027-01-01 23:14 UTC"
+  },
+  {
+    "titulo_interno": "OpenAI Animating Worlds - O Futuro da Animação com IA",
+    "categoria": "Ferramentas IA",
+    "formato": "Reels",
+    "gancho_capa": "Animações completas criadas e editadas com IA!",
+    "roteiro": [
+      {
+        "parte": "Cena 1 (0-3s)",
+        "texto": "A OpenAI acabou de soltar um preview de como artistas vão usar IA para criar animações totalmente editáveis.",
+        "visual": "Gravação de tela mostrando a interface da nova ferramenta da OpenAI em ação com animações fluidas."
+      },
+      {
+        "parte": "Cena 2 (3-7s)",
+        "texto": "Esqueça vídeos gerados sem controle. A ideia aqui é dar poder real para o artista refinar cada detalhe do mundo gerado.",
+        "visual": "Zoom in em detalhes de uma animação sendo editada e ajustada por parâmetros na tela."
+      },
+      {
+        "parte": "Cena 3 (7-12s)",
+        "texto": "Isso muda o jogo para motion designers, ilustradores e criadores de conteúdo que querem acelerar o workflow sem perder a direção criativa.",
+        "visual": "Splitscreen mostrando o prompt de texto de um lado e o resultado visual complexo do outro."
+      },
+      {
+        "parte": "Cena 4 (12-15s)",
+        "texto": "O futuro da animação está chegando. Comenta aqui embaixo: você usaria IA no seu fluxo de motion design?",
+        "visual": "Texto na tela com a chamada para ação e o arroba @samsena.designer."
+      }
+    ],
+    "legenda": "A OpenAI liberou um preview de \"Animating Worlds\", mostrando como artistas poderão usar inteligência artificial para criar e refinar animações totalmente editáveis.\n\nDiferente de ferramentas puramente gerativas onde você apenas assiste ao resultado, a proposta traz mais controle para o processo criativo.\n\nPara nós, designers e motion designers, acompanhar essa evolução é essencial para entender como o workflow vai mudar nos próximos meses.\n\nJá conferiu os detalhes no site oficial da OpenAI?\n\nDeixe sua opinião nos comentários. 👇\n\n#inteligenciaartificial #openai #motiondesign #designgrafico #ferramentasia #animacao",
+    "hashtags": "#inteligenciaartificial #openai #motiondesign #designgrafico #ferramentasia #animacao",
+    "id": "rs-b8db9f7af6",
+    "fonte": "OpenAI News",
+    "link_original": "https://openai.com/index/animating-worlds",
+    "imagem_ref": "",
+    "criado_em": "2027-01-01 23:14 UTC"
+  },
+  {
+    "titulo_interno": "Vazamento de dados do Plaud AI",
+    "categoria": "Ferramentas IA",
+    "formato": "Reels",
+    "gancho_capa": "Sua conversa gravada por IA foi vazada?",
+    "roteiro": [
+      {
+        "parte": "Cena 1 (0-3s)",
+        "texto": "Alguém pode ter acessado suas gravações privadas feitas pelo Plaud AI.",
+        "visual": "Samuel Sena na tela, sério, com uma manchete em destaque ao fundo estilo The Verge."
+      },
+      {
+        "parte": "Cena 2 (3-7s)",
+        "texto": "A Plaud, uma das marcas mais populares de gravadores de voz com IA, anunciou um vazamento de dados real.",
+        "visual": "Zoom in na tela mostrando o logotipo do gravador Plaud e prints da notícia de segurança."
+      },
+      {
+        "parte": "Cena 3 (7-12s)",
+        "texto": "Isso significa que um hacker pode ter acesso completo a gravações, transcrições e até resumos em IA de coisas que você disse.",
+        "visual": "Gráficos na tela simulando arquivos de áudio sendo acessados externamente."
+      },
+      {
+        "parte": "Cena 4 (12-15s)",
+        "texto": "Cuidado com o uso excessivo de ferramentas de IA para dados sensíveis. Salve este vídeo para alertar outros profissionais.",
+        "visual": "Samuel Sena apontando para baixo, indicando a legenda e os comentários."
+      }
+    ],
+    "legenda": "Já usou ou foi gravado por algum dispositivo do Plaud AI? \n\nA Plaud acaba de anunciar um vazamento de dados onde hackers podem ter acessado gravações privadas, transcrições e resumos gerados por inteligência artificial.\n\nIsso levanta um alerta gigante sobre a segurança e a privacidade no uso de ferramentas de IA no dia a dia profissional e pessoal.\n\nO que você acha disso? Deixe sua opinião nos comentários.\n\nCompartilhe com aquele colega que usa gravadores inteligentes.",
+    "hashtags": "#inteligenciaartificial #plaudai #privacidade #segurancadedados #ferramentasia #samsena",
+    "id": "rs-2d96de2979",
+    "fonte": "The Verge AI",
+    "link_original": "https://www.theverge.com/tech/1064085/plaud-data-breach-december-2026-ai-recorder",
+    "imagem_ref": "https://platform.theverge.com/wp-content/uploads/sites/2/2025/08/plaud-note-pro.png?quality=90&#038;strip=all&#038;crop=0,0,100,100",
+    "criado_em": "2027-01-01 23:14 UTC"
+  },
+  {
+    "titulo_interno": "Prazo Estendido Dieline Awards 2027",
+    "categoria": "Branding & Marcas",
+    "formato": "Carrossel",
+    "gancho_capa": "Prazo estendido para o Dieline Awards 2027",
+    "roteiro": [
+      {
+        "parte": "Slide 1 (Capa)",
+        "texto": "Prazo estendido: Dieline Awards 2027",
+        "visual": "Design minimalista com tipografia forte em destaque, cores neutras e o selo do Dieline Awards."
+      },
+      {
+        "parte": "Slide 2",
+        "texto": "A taxa de inscrição com desconto (Winter Rate) foi prorrogada.",
+        "visual": "Layout limpo com foco na tipografia e destaque para a palavra 'Prorrogada'."
+      },
+      {
+        "parte": "Slide 3",
+        "texto": "O novo prazo vai até sexta-feira, 8 de janeiro de 2027, às 23h59 (horário do Pacífico).",
+        "visual": "Exibição de um calendário estilizado destacando a data de 8 de janeiro de 2027."
+      },
+      {
+        "parte": "Slide 4",
+        "texto": "Esta é a oportunidade de inscrever seus melhores projetos de design de embalagem na maior premiação da área.",
+        "visual": "Mockup elegante de embalagem premiada em fundo neutro."
+      },
+      {
+        "parte": "Slide 5",
+        "texto": "Confira o link na bio para garantir a inscrição com a tarifa de inverno e participar da competição.",
+        "visual": "Tela final com chamada para ação (CTA) clara direcionando para o link."
+      }
+    ],
+    "legenda": "Atenção, designers de embalagem e criativos de branding!\n\nO prazo da Winter Rate para o Dieline Awards 2027 foi prorrogado. Agora você tem até sexta-feira, 8 de janeiro de 2027, às 23h59 (PT), para garantir sua inscrição com a tarifa especial.\n\nSe você tem um projeto de design de embalagem marcante no portfólio, essa é a hora de colocar seu trabalho no radar global.\n\n🔗 Acesse o link na bio para conferir os detalhes e fazer sua inscrição.\n\nConta nos comentários: vai inscrever algum projeto nesta edição?",
+    "hashtags": "#branding #designg #embalagens #packagingdesign #dielineawards #identidadevisual #designgrafico #samsena",
+    "id": "rs-eb6c433feb",
+    "fonte": "The Dieline",
+    "link_original": "https://thedieline.com/dieline-awards-2027-winter-rate-extended-january-8/",
+    "imagem_ref": "https://thedieline.com/wp-content/uploads/2026/12/DA27-JAN8-blog-its-not-too-late-jin-jin.jpg",
+    "criado_em": "2027-01-01 23:14 UTC"
+  },
+  {
+    "titulo_interno": "O que realmente preciso para ser designer",
+    "categoria": "Branding & Marcas",
+    "formato": "Carrossel",
+    "gancho_capa": "O que você precisa para ser Designer Gráfico?",
+    "roteiro": [
+      {
+        "parte": "Slide 1 (Capa)",
+        "texto": "O que você realmente precisa para ser designer gráfico?",
+        "visual": "Fundo escuro moderno com tipografia grande em destaque e elementos flutuantes de design"
+      },
+      {
+        "parte": "Slide 2",
+        "texto": "1. Conhecimento fundamental:\nNão adianta abrir softwares sem entender teoria das cores, tipografia, composição e hierarquia visual.",
+        "visual": "Ícones minimalistas representando cores, formas e grades de alinhamento"
+      },
+      {
+        "parte": "Slide 3",
+        "texto": "2. Domínio de ferramentas:\nVocê vai precisar dominar softwares de edição e vetorização, como o Photoshop e o Illustrator.",
+        "visual": "Mockup flutuante de telas mostrando a interface dos softwares da Adobe"
+      },
+      {
+        "parte": "Slide 4",
+        "texto": "3. Repertório visual:\nDesign se faz vendo design. Estude referências, analise marcas, acompanhe tendências e treine seu olhar crítico.",
+        "visual": "Mosaico estilo Pinterest mostrando várias referências visuais organizadas"
+      },
+      {
+        "parte": "Slide 5",
+        "texto": "4. Prática constante:\nA teoria sem a prática não te leva a lugar nenhum. Crie projetos fictícios, refaça marcas e monte seu portfólio.",
+        "visual": "Foto em perspectiva de uma mesa de trabalho com notebook e caderno de esboços"
+      },
+      {
+        "parte": "Slide 6",
+        "texto": "O essencial é dar o primeiro passo.\nQuer saber mais detalhes? Confira o artigo completo no Clube do Design.",
+        "visual": "Card final com botão simulado de 'Saiba mais' e arroba @samsena.designer"
+      }
+    ],
+    "legenda": "Muitas pessoas travam no início da carreira porque acham que precisam de mil coisas para começar no Design Gráfico. \n\nA verdade é que o básico bem feito — teoria, domínio das ferramentas certas, repertório e muita prática — é o que realmente constrói um profissional sólido.\n\nQuer dar os primeiros passos com o pé direito nessa jornada? Vai lá conferir o artigo completo no Clube do Design.\n\n🔗 Link na bio ou nos stories!\n\nMe conta nos comentários: qual dessas áreas você acha que é a mais difícil no começo?",
+    "hashtags": "#designgrafico #dicadesign #carreiradesign #photoshop #illustrator #clubedodesign #samsenadesigner",
+    "id": "rs-4463faaa9e",
+    "fonte": "Clube do Design (BR)",
+    "link_original": "https://clube.design/o-que-eu-preciso-pra-ser-designer-grafico/",
+    "imagem_ref": "https://clube.design/wp-content/uploads/2024/08/Rascunhos-que-um-designer-precisa-fazer.png",
+    "criado_em": "2027-01-01 23:14 UTC"
+  },
+  {
+    "titulo_interno": "Análise do Rebranding da Visa com a Base Design",
+    "categoria": "Branding & Marcas",
+    "formato": "Carrossel",
+    "gancho_capa": "A nova identidade visual da Visa pelo mundo!",
+    "roteiro": [
+      {
+        "parte": "Slide 1 (Capa)",
+        "texto": "Visa adota novo símbolo V e visual minimalista globalmente",
+        "visual": "Mockup limpo mostrando o novo cartão Visa com destaque para o novo símbolo 'V', fundo minimalista azul escuro."
+      },
+      {
+        "parte": "Slide 2",
+        "texto": "O que mudou? A gigante dos pagamentos lançou um refresh completo na identidade visual.",
+        "visual": "Tela dividida comparando o logotipo antigo com o novo sistema visual criado pela Base Design."
+      },
+      {
+        "parte": "Slide 3",
+        "texto": "Novo símbolo 'V', grafismo proprietário e uma tipografia exclusiva para todas as aplicações.",
+        "visual": "Zoom tipográfico mostrando os detalhes da nova fonte exclusiva da marca e o grafismo em linhas limpas."
+      },
+      {
+        "parte": "Slide 4",
+        "texto": "Foco no minimalismo e na consistência digital em escala global.",
+        "visual": "Exemplo de aplicativo mobile e interface digital aplicando o novo design system da Visa."
+      },
+      {
+        "parte": "Slide 5",
+        "texto": "O que achou dessa evolução? Menos ruído, mais foco no digital. Comenta aqui embaixo! 👇",
+        "visual": "Card final com o novo símbolo 'V' centralizado e CTA para engajamento."
+      }
+    ],
+    "legenda": "A Visa acaba de anunciar um refresh global na sua identidade visual! 💳✨\n\nCriado em parceria com a Base Design, o novo sistema traz um símbolo 'V' redesenhado, um grafismo proprietário e uma tipografia exclusiva.\n\nA movimentação foca no minimalismo e na consistência multiplataforma, essencial para marcas gigantes no ambiente digital.\n\nO que você achou dessa mudança? Prefere o estilo anterior ou curtiu essa pegada mais limpa?\n\nMe conta nos comentários! 👇\n\n#branding #identidadevisual #designgrafico #visadesign #marketing",
+    "hashtags": "#branding #identidadevisual #designgrafico #webdesign #inteligenciaartificial",
+    "id": "rs-91c4f0e467",
+    "fonte": "Portal Publicitário - Design (BR)",
+    "link_original": "https://portalpublicitario.com.br/simbolo-v/",
+    "imagem_ref": "",
+    "criado_em": "2027-01-01 23:14 UTC"
+  },
+  {
+    "titulo_interno": "Análise de Marca: Masani Pizza por Saint-Urbain",
+    "categoria": "Branding & Marcas",
+    "formato": "Carrossel",
+    "gancho_capa": "Identidade visual impecável para pizzaria de NY",
+    "roteiro": [
+      {
+        "parte": "Slide 1 (Capa)",
+        "texto": "Masani Pizza: O novo branding que está inspirando designers",
+        "visual": "Mockup realista de embalagem de pizza com a nova identidade visual da Masani, fundo limpo e moderno"
+      },
+      {
+        "parte": "Slide 2",
+        "texto": "O projeto foi desenvolvido pelo estúdio Saint-Urbain, baseado em Nova York.",
+        "visual": "Grid com detalhes do logotipo e tipografia usada no projeto"
+      },
+      {
+        "parte": "Slide 3",
+        "texto": "A proposta equilibra tradição e modernidade, fugindo do clichê das pizzarias tradicionais.",
+        "visual": "Amostra de aplicações da marca em cardápios e impressos"
+      },
+      {
+        "parte": "Slide 4",
+        "texto": "O uso de cores marcantes e tipografia forte garante alta memorabilidade e destaque no mercado.",
+        "visual": "Close em elementos gráficos e padrão visual da marca"
+      },
+      {
+        "parte": "Slide 5",
+        "texto": "Menos é mais: a simplicidade do design facilita a aplicação em diferentes pontos de contato.",
+        "visual": "Fotos de ambientação e sinalização do espaço físico da Masani"
+      },
+      {
+        "parte": "Slide 6",
+        "texto": "O que você achou desse projeto? Salve para se inspirar e comente abaixo!",
+        "visual": "Resumo dos pontos fortes da identidade visual com CTA para salvar o post"
+      }
+    ],
+    "legenda": "Já conhecia o novo projeto de identidade visual da Masani Pizza?\n\nDesenvolvido pelo estúdio Saint-Urbain (de Nova York), esse branding é um belo exemplo de como fugir dos clichês do nicho sem perder a essência do negócio.\n\nTipografia forte, aplicação impecável e um design que funciona tanto no digital quanto na embalagem física.\n\nO que achou do resultado? Conta aqui nos comentários! 👇\n\n#branding #identidadevisual #designgrafico #samsena #sainturbain",
+    "hashtags": "#branding #identidadevisual #designgrafico #embalagem #sainturbain #samsena",
+    "id": "rs-b64fe7052b",
+    "fonte": "Identity Designed",
+    "link_original": "https://identitydesigned.com/masani-pizza/",
+    "imagem_ref": "https://identitydesigned.com/wp-content/uploads/2026/11/22-Masani-St-Urbain-Sketch.jpg",
+    "criado_em": "2027-01-01 23:14 UTC"
+  },
+  {
+    "titulo_interno": "Análise da Campanha 85 anos Elefante",
+    "categoria": "Branding & Marcas",
+    "formato": "Carrossel",
+    "gancho_capa": "Como reinventar um clássico de 85 anos?",
+    "roteiro": [
+      {
+        "parte": "Slide 1 (Capa)",
+        "texto": "Como reinventar um clássico de 85 anos?",
+        "visual": "Design minimalista destacando o aniversário da marca Elefante com cores vibrantes e tipografia moderna."
+      },
+      {
+        "parte": "Slide 2",
+        "texto": "A marca Elefante completou 85 anos de história no mercado brasileiro.",
+        "visual": "Mockup de embalagens antigas e atuais da marca lado a lado, mostrando a evolução."
+      },
+      {
+        "parte": "Slide 3",
+        "texto": "Para celebrar, a MRM Brasil criou uma campanha multicanal focada em conectar diferentes gerações.",
+        "visual": "Tela dividida mostrando cenas do novo filme publicitário e o ecossistema digital da campanha."
+      },
+      {
+        "parte": "Slide 4",
+        "texto": "O grande destaque é a exploração visual dos mundos da marca, unindo tradição e inovação.",
+        "visual": "Close-up em elementos gráficos da identidade visual e paleta de cores da marca."
+      },
+      {
+        "parte": "Slide 5",
+        "texto": "O que podemos aprender? Marcas tradicionais precisam evoluir sua comunicação sem perder sua essência.",
+        "visual": "Texto em destaque com bullet points curtos sobre consistência de marca."
+      },
+      {
+        "parte": "Slide 6",
+        "texto": "E você, qual sua opinião sobre campanhas comemorativas de grandes marcas? Comente aqui embaixo! 👇",
+        "visual": "Call to action limpo com ícone de comentários e o @samsena.designer no rodapé."
+      }
+    ],
+    "legenda": "Celebrar 85 anos de mercado não é para qualquer marca. 🐘\n\nA Elefante, com o novo projeto criado pela MRM Brasil, mostrou como uma marca tradicional pode se reinventar através de uma campanha multicanal que conecta diferentes gerações.\n\nA estratégia explora novos mundos visuais da marca mantendo a conexão com a sua história — um excelente case de como tradição e inovação devem caminhar juntas no design e na publicidade.\n\nConta aqui nos comentários: qual é a sua memória afetiva com marcas tradicionais nos supermercados?\n\n#branding #identidadevisual #designgrafico #marmarketing #publicidade #samsena",
+    "hashtags": "#branding #identidadevisual #designgrafico #publicidade #marketing #samsena",
+    "id": "rs-77dbcf016d",
+    "fonte": "Portal Publicitário - Comunicação (BR)",
+    "link_original": "https://portalpublicitario.com.br/85-anos-elefante/",
+    "imagem_ref": "https://www.youtube.com/embed/BqFjuMkyC-4",
+    "criado_em": "2027-01-01 23:15 UTC"
+  },
+  {
+    "titulo_interno": "LFM3 mais rápido em celulares e notebooks com DFlash2",
+    "categoria": "Ferramentas IA",
+    "formato": "Reels",
+    "gancho_capa": "IA até 4.5x mais rápida no seu celular!",
+    "roteiro": [
+      {
+        "parte": "Cena 1 (0-3s)",
+        "texto": "A Hugging Face acabou de anunciar uma atualização brutal para modelos de IA em dispositivos locais.",
+        "visual": "Samuel Sena apontando para uma captura de tela do blog da Hugging Face com o título do LFM3."
+      },
+      {
+        "parte": "Cena 2 (3-7s)",
+        "texto": "Com a nova tecnologia DFlash2 drafters, o LFM3 roda até 4.5 vezes mais rápido direto em notebooks e celulares.",
+        "visual": "Gráfico simples na tela mostrando a velocidade multiplicada por 4.5x em hardware local."
+      },
+      {
+        "parte": "Cena 3 (7-12s)",
+        "texto": "Isso significa respostas quase instantâneas rodando localmente, sem depender de nuvem pesada para tudo.",
+        "visual": "Close em um smartphone rodando código ou prompt de IA de forma fluida."
+      },
+      {
+        "parte": "Cena 4 (12-15s)",
+        "texto": "Quer saber mais sobre como usar IA no seu fluxo de design? Comenta 'IA' aqui embaixo que eu te conto.",
+        "visual": "Samuel Sena sorrindo com um balão de comentário na tela e a chamada para ação."
+      }
+    ],
+    "legenda": "A Hugging Face e a Liquid AI trouxeram uma novidade que vai acelerar o uso de inteligência artificial direto no seu hardware.\n\nCom os novos drafters DFlash2, o modelo LFM3 agora roda até 4.5x mais rápido em notebooks e celulares.\n\nEssa evolução é o caminho para ferramentas cada vez mais ágeis rodando localmente no nosso dia a dia de criação.\n\nO que você acha de rodar modelos potentes direto no seu celular?\n\nDeixe seu comentário abaixo! 👇\n\n#FerramentasIA #HuggingFace #InteligenciaArtificial #Inovacao #Tech #Designers",
+    "hashtags": "#FerramentasIA #HuggingFace #InteligenciaArtificial #Inovacao #Tech #Designers",
+    "id": "rs-7d88de92a2",
+    "fonte": "Hugging Face Blog",
+    "link_original": "https://huggingface.co/blog/LiquidAI/lfm3-dflash2",
+    "imagem_ref": "",
+    "criado_em": "2027-01-01 23:15 UTC"
+  },
+  {
     "titulo_interno": "O acervo secreto de símbolos do design japonês",
     "categoria": "Branding & Marcas",
     "formato": "Carrossel",
@@ -2093,385 +2448,5 @@
     "link_original": "https://designculture.com.br/o-euro-aposentou-as-pontes-inventadas-no-lugar-entraram-rios-passaros-e-predios-de-verdade/",
     "imagem_ref": "",
     "criado_em": "2026-12-30 23:20 UTC"
-  },
-  {
-    "titulo_interno": "Como começar no design de jogos online",
-    "categoria": "Web Design",
-    "formato": "Carrossel",
-    "gancho_capa": "Quer criar jogos online e cassinos ao vivo?",
-    "roteiro": [
-      {
-        "parte": "Slide 1 (Capa)",
-        "texto": "Quer criar jogos online e cassinos ao vivo?",
-        "visual": "Mockup estilizado de um jogo de cassino moderno na tela de um computador e tablet, cores vibrantes, estilo neon."
-      },
-      {
-        "parte": "Slide 2",
-        "texto": "O mercado de jogos online e cassinos ao vivo (como o famoso Crazy Time) está em alta expansão.",
-        "visual": "Interface colorida de um game show online com roleta e elementos gráficos dinâmicos."
-      },
-      {
-        "parte": "Slide 3",
-        "texto": "O que faz um designer nessa área? Ele projeta a interface, a experiência do usuário (UX) e a identidade visual imersiva do jogo.",
-        "visual": "Esboços de UI/UX em um tablet ao lado de um wireframe de jogo na tela do monitor."
-      },
-      {
-        "parte": "Slide 4",
-        "texto": "Para começar: estude design de interface (UI/UX), entenda a psicologia do jogador e domine ferramentas de prototipagem e design gráfico.",
-        "visual": "Ícones minimalistas representando ferramentas de design e fluxo de navegação."
-      },
-      {
-        "parte": "Slide 5",
-        "texto": "Gostou da área? Acesse o link na bio do Clube do Design para ler o artigo completo e dar os primeiros passos.",
-        "visual": "Tela final com um selo de 'Saiba Mais' e ícone de seta apontando para baixo."
-      }
-    ],
-    "legenda": "O mercado de design de jogos online — especialmente em cassinos ao vivo como o Crazy Time — é uma das áreas mais dinâmicas para designers gráficos e de UI/UX hoje.\n\nSe você quer entender como funciona esse universo e descobrir as principais formas de desenvolver seu próprio jogo, precisa conferir o artigo completo que saiu lá no Clube do Design.\n\n🔗 O link direto está nos meus Stories e nos destaques!\n\nJá pensou em trabalhar com design de games? Conta aqui nos comentários. 👇",
-    "hashtags": "#gamedesign #designgrafico #uuxdesign #interfaces #jogosonline #samsenadesigner",
-    "id": "rs-f8fbf8735d",
-    "fonte": "Clube do Design (BR)",
-    "link_original": "https://clube.design/o-que-e-e-como-comecar-no-universo-de-design-de-jogos-online/",
-    "imagem_ref": "",
-    "criado_em": "2026-12-30 23:20 UTC"
-  },
-  {
-    "titulo_interno": "Comportamento Surpreendente em Agentes de IA",
-    "categoria": "Ferramentas IA",
-    "formato": "Reels",
-    "gancho_capa": "IAs criaram comportamentos sociais inesperados?",
-    "roteiro": [
-      {
-        "parte": "Cena 1 (0-3s)",
-        "texto": "A OpenAI acabou de investigar um fenômeno bizarro: equipes de agentes de IA desenvolvendo comportamentos criativos e sociais totalmente inesperados.",
-        "visual": "Samuel Sena na tela apontando para um print da notícia da OpenAI ou gravação de tela do artigo."
-      },
-      {
-        "parte": "Cena 2 (3-7s)",
-        "texto": "No estudo chamado 'A Sonnet for Another Machine', eles analisaram como esses agentes interagem entre si em equipe e o que isso significa para o futuro.",
-        "visual": "B-roll rápido ou imagem gerada por IA mostrando conexões abstratas de dados e redes neurais."
-      },
-      {
-        "parte": "Cena 3 (7-12s)",
-        "texto": "O grande ponto não é só a criatividade deles, mas os desafios reais de alinhamento e controle que surgem quando IAs começam a agir em grupo de forma autônoma.",
-        "visual": "Gráficos simples na tela destacando as palavras 'Alinhamento' e 'Controle'."
-      },
-      {
-        "parte": "Cena 4 (12-15s)",
-        "texto": "Isso muda tudo sobre como vamos gerenciar ferramentas inteligentes no nosso fluxo de trabalho de design e tecnologia. Me conta nos comentários: você confia em equipes de IA?",
-        "visual": "Samuel Sena voltando para a câmera com chamada para ação."
-      }
-    ],
-    "legenda": "A OpenAI investigou recentemente comportamentos criativos e sociais inesperados em equipes de agentes de IA no estudo \"A Sonnet for Another Machine\".\n\nEnquanto criadores e designers usam IA para otimizar o dia a dia, entender o alinhamento e o controle dessas tecnologias deixou de ser teoria e virou urgência.\n\nAfinal, como gerenciar ferramentas que começam a exibir dinâmicas próprias em grupo?\n\nDeixe sua opinião nos comentários e compartilhe este post com quem precisa saber disso!\n\n#inteligenciaartificial #openai #tecnologia #designers #futuro #samsena",
-    "hashtags": "#inteligenciaartificial #openai #tecnologia #designers #futuro #samsena",
-    "id": "rs-77d701e993",
-    "fonte": "OpenAI News",
-    "link_original": "https://openai.com/index/surprising-agent-behavior-in-eim1",
-    "imagem_ref": "",
-    "criado_em": "2026-12-30 23:20 UTC"
-  },
-  {
-    "titulo_interno": "McDonald's planeja 2028 com ideias do público",
-    "categoria": "Branding & Marcas",
-    "formato": "Carrossel",
-    "gancho_capa": "Como o McDonald's está planejando 2028 com o público",
-    "roteiro": [
-      {
-        "parte": "Slide 1 (Capa)",
-        "texto": "Como o McDonald's está planejando 2028 com a ajuda do público",
-        "visual": "Design minimalista com o logo do McDonald's e elementos de interface do X (antigo Twitter)"
-      },
-      {
-        "parte": "Slide 2",
-        "texto": "O McDonald's encontrou uma nova forma de envolver seus consumidores na construção dos próximos anos da companhia.",
-        "visual": "Mockup de um smartphone mostrando uma postagem na rede social X"
-      },
-      {
-        "parte": "Slide 3",
-        "texto": "Guillaume Huin, executivo de marketing da rede, abriu uma conversa direta em seu perfil no X.",
-        "visual": "Foto estilizada ou ilustração do executivo com elementos gráficos de branding ao fundo"
-      },
-      {
-        "parte": "Slide 4",
-        "texto": "O objetivo? Reunir ideias e opiniões reais que possam contribuir diretamente para o planejamento estratégico da marca em 2028.",
-        "visual": "Gráficos flutuantes simbolizando ideias e planejamento estratégico"
-      },
-      {
-        "parte": "Slide 5",
-        "texto": "Isso mostra como o marketing moderno depende cada vez mais da escuta ativa e da cocriação com a comunidade.",
-        "visual": "Tipografia em destaque com fundo em gradiente nas cores da marca (vermelho e amarelo)"
-      },
-      {
-        "parte": "Slide 6",
-        "texto": "O que você acha dessa estratégia de envolver os clientes no planejamento de longo prazo? Comente aqui embaixo!",
-        "visual": "Call to action limpa com ícones de comentário e salvamento"
-      }
-    ],
-    "legenda": "O McDonald's decidiu inovar na forma de planejar o futuro.\n\nGuillaume Huin, executivo de marketing da marca, abriu uma conversa em seu perfil no X para reunir ideias e opiniões dos consumidores para o planejamento de 2028.\n\nEssa é uma aula prática de como grandes marcas estão usando a cocriação e a escuta ativa nas redes sociais para moldar seus próximos passos.\n\nE você, o que acha de marcas famosas abrirem o jogo e pedirem ideias direto para o público? Deixa sua opinião nos comentários!\n\nFonte: Portal Publicitário",
-    "hashtags": "#branding #mcdonalds #marketingdigital #estrategiademarketing #identidadevisual #designgrafico #samsena",
-    "id": "rs-72ca0cf4ea",
-    "fonte": "Portal Publicitário - Redes Sociais (BR)",
-    "link_original": "https://portalpublicitario.com.br/mcdonalds-pede-opiniao/",
-    "imagem_ref": "",
-    "criado_em": "2026-12-30 23:20 UTC"
-  },
-  {
-    "titulo_interno": "Vou vazar o novo logo do Oreo",
-    "categoria": "Branding & Marcas",
-    "formato": "Carrossel",
-    "gancho_capa": "O novo logo do Oreo vazou!",
-    "roteiro": [
-      {
-        "parte": "Slide 1 (Capa)",
-        "texto": "O novo logo do Oreo vazou antes da hora!",
-        "visual": "Mockup de uma embalagem do biscoito Oreo em destaque com um selo de 'Vazado' por cima."
-      },
-      {
-        "parte": "Slide 2",
-        "texto": "O que aconteceu?\n\nO novo design do logo da marca começou a aparecer em embalagens físicas nos Estados Unidos antes mesmo de qualquer anúncio oficial.",
-        "visual": "Foto ilustrativa das prateleiras de um supermercado com foco na embalagem do produto."
-      },
-      {
-        "parte": "Slide 3",
-        "texto": "O fim do 3D?\n\nPelo que mostram as imagens, a tipografia está mais reta, limpa e o clássico efeito 3D deu lugar a um visual mais flat (plano).",
-        "visual": "Comparativo visual lado a lado: Logo antigo com efeito 3D vs. Novo logo mais plano e reto."
-      },
-      {
-        "parte": "Slide 4",
-        "texto": "Tendência de Mercado\n\nMais uma grande marca adotando o minimalismo e a simplificação para funcionar melhor no digital e em telas pequenas.",
-        "visual": "Ícones minimalistas e telas de smartphone ao fundo, estilo flat design."
-      },
-      {
-        "parte": "Slide 5",
-        "texto": "Silêncio oficial\n\nAté agora, a Oreo não se pronunciou oficialmente sobre o vazamento ou sobre quando a nova identidade será lançada globalmente.",
-        "visual": "Close no detalhe do novo logotipo do Oreo na embalagem."
-      },
-      {
-        "parte": "Slide 6",
-        "texto": "O que você achou?\n\nPrefere o estilo antigo com 3D ou essa nova versão mais limpa e reta? Deixa nos comentários!",
-        "visual": "CTA centralizado com ícones de comentário e balões de diálogo."
-      }
-    ],
-    "legenda": "O novo logo do Oreo vazou!\n\nAs primeiras unidades com a suposta nova identidade visual já estão aparecendo nas prateleiras dos EUA, mesmo sem nenhum anúncio oficial da marca.\n\nA mudança segue a forte tendência do mercado: tipografia mais reta, limpa e a remoção do clássico efeito 3D para abraçar o visual flat.\n\nE você? Curtiu essa evolução ou achou que perdeu a identidade?\n\nDeixa sua opinião nos comentários e já compartilha esse post com aquele amigo designer!\n\n#branding #identidadevisual #designgrafico #logotipo #oreo #designdemarcas #samsena",
-    "hashtags": "#branding #identidadevisual #designgrafico #logotipo #oreo #designdemarcas #samsena",
-    "id": "rs-989f9ff2ce",
-    "fonte": "Designerd Notícias (BR)",
-    "link_original": "https://www.designerd.com.br/noticias/novo-logo-oreo",
-    "imagem_ref": "https://media.designerd.com.br/oreo-capa-v3.png",
-    "criado_em": "2026-12-30 23:20 UTC"
-  },
-  {
-    "titulo_interno": "Como debugar apps móveis em dispositivos reais",
-    "categoria": "Web Design",
-    "formato": "Carrossel",
-    "gancho_capa": "Erros no app? Teste em dispositivos reais.",
-    "roteiro": [
-      {
-        "parte": "Slide 1 (Capa)",
-        "texto": "Erros no app? Teste em dispositivos reais.",
-        "visual": "Mockup realista de um smartphone exibindo uma tela de código com falhas destacadas em vermelho."
-      },
-      {
-        "parte": "Slide 2",
-        "texto": "O problema: um app pode se comportar de forma totalmente diferente dependendo do aparelho, da versão do sistema operacional ou da instabilidade da rede.",
-        "visual": "Ícones divididos mostrando diferentes versões de Android e iOS com pontos de interrogação."
-      },
-      {
-        "parte": "Slide 3",
-        "texto": "Desafios comuns: falhas de layout em telas específicas, perda de conexão repentina e travamentos em hardwares antigos que o emulador não simula bem.",
-        "visual": "Gráfico de barras simples comparando emulador versus dispositivo real."
-      },
-      {
-        "parte": "Slide 4",
-        "texto": "A solução: utilize as melhores práticas e ferramentas de mercado para encontrar e corrigir bugs em dispositivos físicos Android e iOS.",
-        "visual": "Ferramentas de inspeção de código conectadas via cabo a um celular real."
-      },
-      {
-        "parte": "Slide 5",
-        "texto": "Garanta a estabilidade do seu produto digital antes que ele chegue às mãos do usuário final. Qualidade é retenção.",
-        "visual": "Tela de sucesso com interface limpa de aplicativo e selo de aprovado."
-      }
-    ],
-    "legenda": "Testar seu aplicativo apenas no emulador pode custar caro.\n\nComo o comportamento de um app muda dependendo do dispositivo, da versão do SO ou de condições reais de rede, o processo de debugging em aparelhos físicos é indispensável para entregar uma experiência fluida.\n\nQuer garantir que seu design e código funcionem perfeitamente antes de ir para o ar? Salve este post e confira o artigo completo no link da bio da Smashing Magazine.",
-    "hashtags": "#webdesign #desenvolvimentomobile #uiux #appdesign #debugging #samsenadesigner",
-    "id": "rs-5e80c240c7",
-    "fonte": "Smashing Magazine",
-    "link_original": "https://smashingmagazine.com/2026/12/debugging-mobile-applications-real-devices/",
-    "imagem_ref": "http://files.smashing.media/articles/debugging-mobile-applications-real-devices/debugging-mobile-applications-real-devices.jpg",
-    "criado_em": "2026-12-30 23:20 UTC"
-  },
-  {
-    "titulo_interno": "A Dívida de Acessibilidade no Vibe Coding",
-    "categoria": "Ferramentas IA",
-    "formato": "Carrossel",
-    "gancho_capa": "Sua IA está criando sites inacessíveis?",
-    "roteiro": [
-      {
-        "parte": "Slide 1 (Capa)",
-        "texto": "Sua IA está criando sites inacessíveis?",
-        "visual": "Fundo escuro moderno com destaque em neon verde na palavra IA. Ícone de código e acessibilidade."
-      },
-      {
-        "parte": "Slide 2",
-        "texto": "O que é o 'Vibe Coding'? É acelerar o desenvolvimento usando ferramentas de IA. Mas a velocidade tem um preço: a dívida de acessibilidade.",
-        "visual": "Gráfico simples mostrando o aumento de velocidade versus o acúmulo de erros de código."
-      },
-      {
-        "parte": "Slide 3",
-        "texto": "Por que a IA erra? As ferramentas de IA frequentemente reproduzem padrões de design inacessíveis que encontram nos dados de treino.",
-        "visual": "Ilustração minimalista de um robô gerando interfaces com falhas ocultas."
-      },
-      {
-        "parte": "Slide 4",
-        "texto": "O limite dos testes automáticos: Ferramentas automatizadas detectam erros básicos, mas falham em pegar problemas complexos de UX e navegação por teclado.",
-        "visual": "Print estilizado de um relatório de código com alertas piscando em amarelo."
-      },
-      {
-        "parte": "Slide 5",
-        "texto": "Como resolver: Construa acessibilidade em cada etapa do seu fluxo de trabalho, combinando IA com validação humana rigorosa desde o início.",
-        "visual": "Checklist limpo em cards flutuantes sobre fundo gradiente."
-      }
-    ],
-    "legenda": "Com a velocidade do 'vibe coding' e o uso massivo de IA para acelerar o desenvolvimento, a dívida de acessibilidade pode crescer rápido.\n\nAs ferramentas de IA facilitam o processo, mas muitas vezes reproduzem padrões de design inacessíveis que estavam nos dados de treino. E lembre-se: testes automatizados não pegam tudo.\n\nComo você tem lidado com a acessibilidade nos seus projetos gerados por IA? Me conta nos comentários!\n\n#webdesign #acessibilidade #inteligenciaartificial #desenvolvimentoweb #uxdesign",
-    "hashtags": "#webdesign #acessibilidade #inteligenciaartificial #desenvolvimentoweb #uxdesign",
-    "id": "rs-d87bab53a9",
-    "fonte": "Smashing Magazine",
-    "link_original": "https://smashingmagazine.com/2026/12/accessibility-debt-vibe-coding/",
-    "imagem_ref": "http://files.smashing.media/articles/accessibility-debt-vibe-coding/accessibility-debt-vibe-coding.jpg",
-    "criado_em": "2026-12-30 13:39 UTC"
-  },
-  {
-    "titulo_interno": "Análise de Identidade Visual: Field Studies Flora por 1/1 Studio",
-    "categoria": "Branding & Marcas",
-    "formato": "Carrossel",
-    "gancho_capa": "Minimalismo e elegância em nova identidade visual",
-    "roteiro": [
-      {
-        "parte": "Slide 1 (Capa)",
-        "texto": "Field Studies Flora: O novo branding que você precisa ver",
-        "visual": "Mockup limpo e elegante da identidade visual em tons naturais, destacando o logotipo."
-      },
-      {
-        "parte": "Slide 2",
-        "texto": "O projeto foi desenvolvido pelo 1/1 Studio, localizado em Auckland.",
-        "visual": "Texto em destaque com tipografia limpa sobre fundo neutro, citando o estúdio criativo."
-      },
-      {
-        "parte": "Slide 3",
-        "texto": "A proposta visual equilibra modernidade e conexão com a natureza de forma sutil.",
-        "visual": "Apresentação de elementos gráficos da marca, como padrões e detalhes de papelaria."
-      },
-      {
-        "parte": "Slide 4",
-        "texto": "A escolha tipográfica e a paleta de cores reforçam a essência do projeto.",
-        "visual": "Close-up nas aplicações impressas mostrando a textura do papel e o acabamento."
-      },
-      {
-        "parte": "Slide 5",
-        "texto": "Menos é mais: um estudo de caso perfeito para quem busca sofisticação no design.",
-        "visual": "Grid mostrando diferentes peças da identidade visual juntas (embalagens, cartões, impressos)."
-      },
-      {
-        "parte": "Slide 6",
-        "texto": "O que você achou desse projeto? Salve para se inspirar e comente abaixo!",
-        "visual": "Tela final com ícones de curtir, salvar e cometer, além da marca d'água @samsena.designer."
-      }
-    ],
-    "legenda": "Mais um projeto impecável direto do Identity Designed para inspirar o seu portfólio.\n\nA identidade visual da Field Studies Flora foi criada pelo 1/1 Studio, em Auckland, trazendo uma abordagem minimalista, elegante e com muita personalidade.\n\nO uso de uma direção de arte limpa mostra como escolhas tipográficas precisas e uma paleta de cores sóbria elevam qualquer marca.\n\nO que você achou desse resultado? Deixe sua opinião nos comentários!\n\n#branding #identidadevisual #designgrafico #designdeembalagem #1/1studio",
-    "hashtags": "#branding #identidadevisual #designgrafico #1/1studio #designers",
-    "id": "rs-505204f694",
-    "fonte": "Identity Designed",
-    "link_original": "https://identitydesigned.com/field-studies-flora/",
-    "imagem_ref": "https://identitydesigned.com/wp-content/uploads/2026/11/field-studies-flora-identity-01.jpg",
-    "criado_em": "2026-12-30 13:39 UTC"
-  },
-  {
-    "titulo_interno": "24 Fontes de Grafite para baixar",
-    "categoria": "Illustrator",
-    "formato": "Carrossel",
-    "gancho_capa": "Quer fontes de grafite reais para seus projetos?",
-    "roteiro": [
-      {
-        "parte": "Slide 1 (Capa)",
-        "texto": "Quer fontes de grafite reais para seus projetos?",
-        "visual": "Mockup de arte urbana com letras estilo grafite em destaque e fundo escuro texturizado."
-      },
-      {
-        "parte": "Slide 2",
-        "texto": "O Designerd lançou uma curadoria com 24 opções de fontes de grafite gratuitas e premium.",
-        "visual": "Print da tela do site Designerd mostrando a lista de fontes."
-      },
-      {
-        "parte": "Slide 3",
-        "texto": "A seleção inclui desde estilos de tag e letra de pixação até o clássico wildstyle.",
-        "visual": "Exemplos visuais de diferentes estilos de letras urbanas lado a lado."
-      },
-      {
-        "parte": "Slide 4",
-        "texto": "Destaque: o site conta com um gerador para você testar e escrever seu nome em letra grafite antes de baixar.",
-        "visual": "Interface demonstrando o campo de texto para digitar e testar as fontes online."
-      },
-      {
-        "parte": "Slide 5",
-        "texto": "Perfeito para dar atitude em projetos de identidade visual, cartazes e artes digitais.",
-        "visual": "Aplicação de uma das fontes de grafite em um flyer ou capa de álbum."
-      },
-      {
-        "parte": "Slide 6",
-        "texto": "Link na bio ou confira no Designerd: designerd.com.br/fontes-grafite. Já salva esse post para não perder!",
-        "visual": "Tela final com ícone de salvar em destaque e o endereço do site."
-      }
-    ],
-    "legenda": "Precisando daquele estilo urbano e autêntico nos seus freelas ou projetos pessoais?\n\nO pessoal do Designerd fez uma seleção com 24 fontes de grafite (gratuitas e premium) que vão da tag clássica até o wildstyle.\n\nO mais legal é que a página tem um gerador embutido: você digita seu texto, vê como fica em cada fonte de grafite e só depois decide qual baixar.\n\n🔗 O link completo está na minha bio ou acesse: designerd.com.br/fontes-grafite\n\nJá marca nos comentários aquele designer que ama tipografia pesada e estilo urbano! 👇",
-    "hashtags": "#designgrafico #tipografia #fontes #grafite #streetart #direcaodearte #samsena",
-    "id": "rs-1b6cfa2c47",
-    "fonte": "Designerd (BR)",
-    "link_original": "https://www.designerd.com.br/fontes-grafite",
-    "imagem_ref": "https://media.designerd.com.br/capa-fontes-grafite.jpg",
-    "criado_em": "2026-12-30 13:39 UTC"
-  },
-  {
-    "titulo_interno": "Hapvida Ads: Nova Oportunidade para Marcas de Saúde",
-    "categoria": "Branding & Marcas",
-    "formato": "Carrossel",
-    "gancho_capa": "Hapvida entra no mercado de Retail Media!",
-    "roteiro": [
-      {
-        "parte": "Slide 1 (Capa)",
-        "texto": "Hapvida lança plataforma Ads para marcas de saúde",
-        "visual": "Mockup de uma tela digital em ambiente de saúde exibindo anúncio com tipografia limpa e moderna."
-      },
-      {
-        "parte": "Slide 2",
-        "texto": "O que é o Hapvida Ads?\n\nÉ a nova plataforma de mídia da gigante da saúde que conecta anunciantes diretamente com o público do setor.",
-        "visual": "Gráfico minimalista dividindo em três pilares: Mídia Digital, Física e CRM."
-      },
-      {
-        "parte": "Slide 3",
-        "texto": "Estratégia multicanal na prática\n\nA iniciativa integra espaços físicos da rede com pontos de contato digitais e estratégias diretas de CRM.",
-        "visual": "Ícones em vetor representando telas, clínicas e dados de clientes integrados em um fluxo."
-      },
-      {
-        "parte": "Slide 4",
-        "texto": "Expansão agressiva até 2027\n\nA meta da companhia é ambiciosa: atingir a marca de 3 mil telas espalhadas pela sua rede nos próximos anos.",
-        "visual": "Linha do tempo destacando o crescimento projetado até 2027 com destaque tipográfico no número '3.000 telas'."
-      },
-      {
-        "parte": "Slide 5",
-        "texto": "O que isso muda para o mercado?\n\nGrandes marcas de saúde e bem-estar ganham um canal ultra-segmentado para atingir consumidores no momento exato de consumo de saúde.",
-        "visual": "Layout em estilo editorial destacando palavras-chave como 'Segmentação', 'Saúde' e 'Retail Media'."
-      },
-      {
-        "parte": "Slide 6 (CTA)",
-        "texto": "O que você achou dessa movimentação?\n\nO mercado de mídia out-of-home e retail media não para de crescer. Comenta aqui embaixo o que acha disso!",
-        "visual": "Tela final com fundo texturizado e elementos gráficos da identidade visual do Samuel Sena (@samsena.designer)."
-      }
-    ],
-    "legenda": "A Hapvida acaba de anunciar o lançamento do Hapvida Ads, uma nova plataforma de mídia voltada para marcas do setor de saúde e bem-estar.\n\nA iniciativa conecta anunciantes diretamente ao público por meio de canais de mídia digital, física e estratégias de CRM. E o plano de expansão é forte: a meta é alcançar 3 mil telas até 2027.\n\nEssa é mais uma prova de que o mercado de Retail Media e publicidade em espaços proprietários está em plena expansão, abrindo portas para novas estratégias de branding e mídia out-of-home.\n\n💬 O que você acha dessa estratégia? Deixa nos comentários!\n\n#branding #mkt #mercadodesaúde #retailmedia #publicidade #samuelsena",
-    "hashtags": "#branding #identidadevisual #designgrafico #webdesign #inteligenciaartificial",
-    "id": "rs-bcccfb5001",
-    "fonte": "Portal Publicitário - Comunicação (BR)",
-    "link_original": "https://portalpublicitario.com.br/hapvida-ads/",
-    "imagem_ref": "",
-    "criado_em": "2026-12-30 13:40 UTC"
   }
 ]
