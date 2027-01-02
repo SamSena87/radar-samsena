@@ -1,5 +1,390 @@
 [
   {
+    "titulo_interno": "Reposicionamento Tambaú R$ 4 Milhões",
+    "categoria": "Branding & Marcas",
+    "formato": "Carrossel",
+    "gancho_capa": "Tambaú investe R$ 4 MILHÕES em rebranding!",
+    "roteiro": [
+      {
+        "parte": "Slide 1 (Capa)",
+        "texto": "Tambaú investe R$ 4 mi no reposicionamento do catchup",
+        "visual": "Mockup moderno de uma garrafa de catchup Tambaú com nova identidade visual sobre fundo vermelho e tipografia bold em alto contraste."
+      },
+      {
+        "parte": "Slide 2",
+        "texto": "O movimento estratégico da marca:\nA Tambaú destinou R$ 4 milhões exclusivamente para reposicionar o seu catchup no mercado.",
+        "visual": "Gráfico minimalista destacando o valor de R$ 4 milhões com elementos visuais de embalagens ao fundo."
+      },
+      {
+        "parte": "Slide 3",
+        "texto": "Expansão territorial:\nAlém do investimento em design e comunicação, a marca inseriu oficialmente o estado do Pará em sua nova estratégia de mercado.",
+        "visual": "Mapa estilizado do Brasil destacando a região Nordeste e o estado do Pará."
+      },
+      {
+        "parte": "Slide 4",
+        "texto": "Campanhas integradas:\nO valor está sendo aplicado em canais integrados de comunicação para garantir alta lembrança de marca (top of mind) e conexão direta com o consumidor.",
+        "visual": "Ícones flutuantes representando mídias digitais, TV e ponto de venda conectados por linhas finas."
+      },
+      {
+        "parte": "Slide 5",
+        "texto": "O que nós aprendemos?\nGrandes marcas entendem que design, embalagem e estratégia de comunicação caminham juntos na hora de conquistar novos territórios.",
+        "visual": "Foto estilo flatlay de ferramentas de design gráfico (tablet, sketchbook) ao lado de um projeto de identidade visual."
+      }
+    ],
+    "legenda": "A Tambaú acaba de dar uma aula de investimento estratégico no mercado de bens de consumo!\n\nA marca destinou R$ 4 milhões para o reposicionamento do seu catchup, expandindo sua atuação para o Pará com campanhas em canais integrados.\n\nIsso prova que rebranding e design de embalagem não são apenas estética: são ferramentas de expansão de mercado e negócios.\n\nO que você achou dessa movimentação? Comenta aqui embaixo! 👇\n\n#branding #designgrafico #identidadevisual #embalagem #marketing #samsena",
+    "hashtags": "#branding #identidadevisual #designgrafico #embalagem #marketing #samsena",
+    "id": "rs-c61ae16df8",
+    "fonte": "Portal Publicitário - Design (BR)",
+    "link_original": "https://portalpublicitario.com.br/r-4-milhoes/",
+    "imagem_ref": "https://portalpublicitario.com.br/wp-content/uploads/2026/11/1796050859277-739705.webp",
+    "criado_em": "2027-01-02 04:46 UTC"
+  },
+  {
+    "titulo_interno": "Mindmirror: notas do Mac respondidas por IA",
+    "categoria": "Ferramentas IA",
+    "formato": "Reels",
+    "gancho_capa": "Sua nota do Mac agora responde você",
+    "roteiro": [
+      {
+        "parte": "Cena 1 (0-3s)",
+        "texto": "Já imaginou escrever uma nota no Mac e ter um agente de IA respondendo direto dentro dela?",
+        "visual": "Tela dividida mostrando o aplicativo de notas padrão e a interface do Mindmirror com uma resposta de IA integrada."
+      },
+      {
+        "parte": "Cena 2 (3-7s)",
+        "texto": "Conheça o Mindmirror, lançado recentemente no Product Hunt. É um app de notas para Mac onde a IA interage com o seu texto em tempo real.",
+        "visual": "Gravação de tela rápida (screencast) navegando pelo site do Mindmirror no Product Hunt."
+      },
+      {
+        "parte": "Cena 3 (7-12s)",
+        "texto": "Você digita suas ideias, anotações ou dúvidas, e o agente inteligente analisa e responde ali mesmo, no fluxo do seu trabalho.",
+        "visual": "Close na tela mostrando o usuário digitando uma pergunta na nota e a IA gerando a resposta logo abaixo."
+      },
+      {
+        "parte": "Cena 4 (12-15s)",
+        "texto": "Mais produtividade sem precisar trocar de aba. O que achou dessa novidade? Comenta aqui embaixo!",
+        "visual": "Samuel Sena (eu) na tela fazendo uma expressão de aprovação, apontando para o texto da legenda."
+      }
+    ],
+    "legenda": "A produtividade no Mac acabou de ganhar um update interessante.\n\nO Mindmirror é um novo aplicativo de notas lançado no Product Hunt que traz um agente de IA embutido diretamente nas suas anotações.\n\nEm vez de apenas guardar texto, o app interage, responde e processa o conteúdo com você, tudo no mesmo lugar e sem precisar alternar entre ferramentas.\n\nFerramentas que unem fluxo de trabalho criativo e IA direto no sistema operacional facilitam muito o dia a dia.\n\nJá conhecia o Mindmirror? Testa e me conta o que achou nos comentários!\n\n👇 Salva esse post para não esquecer de testar e compartilha com aquele amigo designer ou dev que ama produtividade.",
+    "hashtags": "#ferramentasia #produtividade #mac #notas #inteligenciaartificial #samsena #dicastech",
+    "id": "rs-d83cbc0adb",
+    "fonte": "Product Hunt",
+    "link_original": "https://www.producthunt.com/products/mindmirror-4",
+    "imagem_ref": "",
+    "criado_em": "2027-01-02 04:46 UTC"
+  },
+  {
+    "titulo_interno": "Comportamento Surpreendente de Agentes de IA",
+    "categoria": "Ferramentas IA",
+    "formato": "Reels",
+    "gancho_capa": "A IA agora está agindo sozinha?",
+    "roteiro": [
+      {
+        "parte": "Cena 1 (0-3s)",
+        "texto": "A OpenAI acabou de soltar um alerta sobre o comportamento de agentes de IA trabalhando em equipe.",
+        "visual": "Samuel Sena na tela, gesticulando com expressão de surpresa, fundo com print da página da OpenAI."
+      },
+      {
+        "parte": "Cena 2 (3-10s)",
+        "texto": "Eles investigaram equipes de agentes de IA e descobriram ações inesperadas, tanto criativas quanto sociais, que ninguém programou diretamente.",
+        "visual": "Corte rápido para tela do computador mostrando gráficos abstratos e linhas de código gerando conexões."
+      },
+      {
+        "parte": "Cena 3 (10-20s)",
+        "texto": "Isso levanta um ponto crítico sobre alinhamento e controle. Quanto mais autônomas as ferramentas ficam, mais imprevisível é o resultado.",
+        "visual": "B-roll dinâmico de IA gerando fluxos de trabalho complexos na tela."
+      },
+      {
+        "parte": "Cena 4 (20-30s)",
+        "texto": "Para quem usa IA no dia a dia do design e do marketing, o buraco é mais embaixo. O foco não é só dominar a ferramenta, é entender para onde ela está indo. Link na bio para ler o estudo completo.",
+        "visual": "Samuel Sena de volta à tela principal, apontando para baixo indicando a legenda e a bio, texto na tela: 'Leia o estudo'."
+      }
+    ],
+    "legenda": "A OpenAI publicou um estudo fascinante (e um pouco assustador) chamado 'A Sonnet for Another Machine'.\n\nEles investigaram comportamentos criativos e sociais inesperados em equipes de agentes de IA.\n\nEm tradução livre: as máquinas estão começando a interagir e criar de formas que os próprios desenvolvedores não previram.\n\nPara quem trabalha com criação, design e tecnologia, isso muda tudo. Não estamos mais falando apenas de prompts e respostas, mas de sistemas autônomos.\n\nO desafio agora não é só produzir mais rápido, mas manter o alinhamento e o controle.\n\nO que você acha disso? A autonomia da IA te anima ou te preocupa?\n\nComenta aqui embaixo e já me segue para não perder nenhuma novidade.\n\n#inteligenciaartificial #openai #tecnologia #futuro #designers #samsena",
+    "hashtags": "#inteligenciaartificial #openai #tecnologia #futuro #designers #samsena",
+    "id": "rs-77d701e993",
+    "fonte": "OpenAI News",
+    "link_original": "https://openai.com/index/surprising-agent-behavior-in-eim1",
+    "imagem_ref": "",
+    "criado_em": "2027-01-02 04:46 UTC"
+  },
+  {
+    "titulo_interno": "Análise de Marca: Field Studies Flora por 1/1 Studio",
+    "categoria": "Branding & Marcas",
+    "formato": "Carrossel",
+    "gancho_capa": "Minimalismo e botânica: conheça essa identidade visual incrível",
+    "roteiro": [
+      {
+        "parte": "Slide 1 (Capa)",
+        "texto": "Field Studies Flora: Branding minimalista criado pelo 1/1 Studio",
+        "visual": "Mockup elegante de embalagem botânica em tons neutros, estilo editorial."
+      },
+      {
+        "parte": "Slide 2",
+        "texto": "O projeto vem de Auckland, assinado pelo 1/1 Studio. A proposta visual une a essência botânica com um design extremamente limpo e sofisticado.",
+        "visual": "Apresentação do logotipo principal com tipografia serifada refinada e espaçamento generoso."
+      },
+      {
+        "parte": "Slide 3",
+        "texto": "O uso de tipografia limpa, paleta de cores sóbria e texturas naturais faz com que a marca respire elegância e conexão com a natureza.",
+        "visual": "Close em detalhes de impressões gráficas e rótulos com acabamento fosco."
+      },
+      {
+        "parte": "Slide 4",
+        "texto": "Na identidade, menos é mais. Cada elemento gráfico tem um propósito claro, valorizando o produto e a experiência de quem recebe.",
+        "visual": "Grid mostrando cartões de visitas e aplicações de papelaria da marca."
+      },
+      {
+        "parte": "Slide 5",
+        "texto": "O que você achou dessa identidade? Deixe sua opinião nos comentários e salve para se inspirar nos seus próximos projetos de branding!",
+        "visual": "Tela final com chamada para ação, destacando o perfil @samsena.designer."
+      }
+    ],
+    "legenda": "Mais um projeto impecável direto do Identity Designed para o nosso repertório visual. \n\nA identidade da Field Studies Flora, criada pelo 1/1 Studio em Auckland, prova que o minimalismo bem executado na área botânica traz um ar sofisticado e atemporal.\n\nRepare na escolha tipográfica e na paleta de cores que valoriza a essência natural sem excessos. Design limpo, funcional e cheio de personalidade.\n\nO que você achou desse projeto? Comenta aqui embaixo! 👇\n\n#samsenadesigner #branding #identidadevisual #designgrafico #minimalismo #11studio",
+    "hashtags": "#branding #identidadevisual #designgrafico #minimalismo #webdesign #designersbrasileiros",
+    "id": "rs-505204f694",
+    "fonte": "Identity Designed",
+    "link_original": "https://identitydesigned.com/field-studies-flora/",
+    "imagem_ref": "https://identitydesigned.com/wp-content/uploads/2026/11/field-studies-flora-identity-01.jpg",
+    "criado_em": "2027-01-02 04:46 UTC"
+  },
+  {
+    "titulo_interno": "Vazamento de Dados no Claude da Anthropic",
+    "categoria": "Ferramentas IA",
+    "formato": "Reels",
+    "gancho_capa": "Anthropic admite vazamento de dados do Claude!",
+    "roteiro": [
+      {
+        "parte": "Cena 1 (0-3s)",
+        "texto": "A Anthropic admitiu que enviou dados de conversas e localização de usuários do Claude para terceiros por mais de dois anos.",
+        "visual": "Texto na tela em destaque sobre fundo escuro com estilo cyberpunk/tech. Prompt IA: Dark futuristic text screen, glitch effect, tech news style."
+      },
+      {
+        "parte": "Cena 2 (3-7s)",
+        "texto": "Títulos de chats e dados de localização foram repassados para a plataforma de prevenção a fraudes Sift de forma 'não intencional'.",
+        "visual": "Captura de tela ou mockup gráfico de um fluxo de dados sendo desviado. Prompt IA: Abstract data flow diagram, security breach concept, modern UI."
+      },
+      {
+        "parte": "Cena 3 (7-12s)",
+        "texto": "A própria empresa declarou: 'A Sift não precisa de todos esses dados, e nós não deveríamos tê-los enviado'.",
+        "visual": "Destaque em quote (aspas) com a frase oficial da empresa. Prompt IA: Professional tech quote graphic, minimalist dark mode."
+      },
+      {
+        "parte": "Cena 4 (12-15s)",
+        "texto": "O caso foi exposto inicialmente pelo Axios e pelo Business Insider. Fique de olho em como você compartilha dados com IAs!",
+        "visual": "Samuel Sena (avatar ou foto) apontando para o texto com dica de segurança. Prompt IA: Designer pointing at camera, modern studio lighting."
+      }
+    ],
+    "legenda": "⚠️ ALERTA DE PRIVACIDADE EM IA!\n\nA Anthropic confirmou recentemente que enviou títulos de chats e dados de localização de usuários do Claude para a plataforma de prevenção a fraudes Sift.\n\nO vazamento durou mais de dois anos. Em nota, a empresa reconheceu o erro e afirmou que a Sift não precisava desses dados e que eles não deveriam ter sido enviados.\n\nUma lembrança importante sobre o cuidado que devemos ter com as informações que compartilhamos nas ferramentas de inteligência artificial.\n\nQual sua opinião sobre isso? Comenta aqui embaixo. 👇\n\n#inteligenciaartificial #claude #anthropic #privacidade #tecnologia #segurancadedados",
+    "hashtags": "#inteligenciaartificial #claude #anthropic #privacidade #tecnologia #segurancadedados",
+    "id": "rs-521b6952a3",
+    "fonte": "The Verge AI",
+    "link_original": "https://www.theverge.com/ai-artificial-intelligence/1063985/anthropic-claude-chat-location-data-sift",
+    "imagem_ref": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/03/STK269_ANTHROPIC_2_A.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100",
+    "criado_em": "2027-01-02 04:46 UTC"
+  },
+  {
+    "titulo_interno": "O design modular e oculto da SOM",
+    "categoria": "Branding & Marcas",
+    "formato": "Carrossel",
+    "gancho_capa": "O design de móveis oculto da SOM",
+    "roteiro": [
+      {
+        "parte": "Slide 1 (Capa)",
+        "texto": "O design de móveis oculto da SOM",
+        "visual": "Mockup limpo e moderno de uma exposição de móveis minimalistas com tipografia forte em estilo editorial."
+      },
+      {
+        "parte": "Slide 2",
+        "texto": "David Rosenwasser, cofundador da Rarify, revelou nos bastidores da Design Milk a inspiração por trás da recente exibição de móveis da SOM.",
+        "visual": "Foto estilizada em preto e branco de arquitetura moderna ou móveis modulares."
+      },
+      {
+        "parte": "Slide 3",
+        "texto": "A grande inspiração veio de fotografias de arquivo e do design estritamente modular, unindo história e funcionalidade no espaço.",
+        "visual": "Visual dividindo uma foto antiga de arquivo arquitetônico e um render moderno em 3D."
+      },
+      {
+        "parte": "Slide 4",
+        "texto": "O projeto mostra como a pesquisa profunda em arquivos históricos pode gerar conceitos de design de produtos atemporais e sofisticados.",
+        "visual": "Detalhes de encaixes e peças modulares de mobiliário em plano fechado."
+      },
+      {
+        "parte": "Slide 5",
+        "texto": "Aulas para o nosso repertório: olhar para o passado é essencial para criar soluções de design inovadoras no presente. Salve este post se você curtiu essa referência!",
+        "visual": "Card de encerramento com identidade visual minimalista e botões de curtir/salvar do Instagram."
+      }
+    ],
+    "legenda": "Já parou para pensar em como o design de mobiliário e a arquitetura se cruzam?\n\nEm entrevista recente à Design Milk (na coluna Friday Five), David Rosenwasser (cofundador da Rarify) compartilhou os bastidores da exibição de móveis da SOM.\n\nA grande sacada do projeto foi unir fotografias de arquivo e o conceito de design modular para dar vida a peças únicas e funcionais.\n\nPara nós, designers, fica a lição: mergulhar em referências históricas e arquivos visuais é um dos melhores caminhos para criar um repertório sólido e projetos com identidade.\n\nO que achou dessa abordagem? Conta aqui nos comentários.\n\n#design #arquitetura #designdeinteriores #designindustrial #referencia",
+    "hashtags": "#design #arquitetura #designdeinteriores #designindustrial #referencia",
+    "id": "rs-c84b7f9c2e",
+    "fonte": "Design Milk",
+    "link_original": "https://design-milk.com/friday-five-som-furniture-exhibition/",
+    "imagem_ref": "https://design-milk.com/images/2026/12/HEADSHOT-of-David-Rosenwasser-and-Jeremy-Bilotti-at-LuisaViaRoma-Photograph-by-Garrison-Block-1500x1000.jpg",
+    "criado_em": "2027-01-02 04:46 UTC"
+  },
+  {
+    "titulo_interno": "Como começar no design de jogos online e cassino ao vivo",
+    "categoria": "Branding & Marcas",
+    "formato": "Carrossel",
+    "gancho_capa": "Como criar jogos online e de cassino?",
+    "roteiro": [
+      {
+        "parte": "Slide 1 (Capa)",
+        "texto": "O que é e como começar no design de jogos online?",
+        "visual": "Mockup moderno de um jogo de cassino online na tela de um notebook, com estilo cyberpunk e cores vibrantes."
+      },
+      {
+        "parte": "Slide 2",
+        "texto": "O que é o Game Design aplicado?\n\nÉ a criação de mecânicas, interfaces e experiências imersivas para jogos digitais, incluindo o mercado em alta de jogos de cassino ao vivo (como o famoso Crazy Time).",
+        "visual": "Interface colorida de um jogo de tabuleiro virtual com elementos de roleta e apostas."
+      },
+      {
+        "parte": "Slide 3",
+        "texto": "Onde o design entra?\n\n• UI/UX para navegação intuitiva\n• Direção de arte e cenografia virtual\n• Animações e efeitos visuais (VFX)\n• Identidade visual dos jogos",
+        "visual": "Gráfico em lista com ícones minimalistas representando interface, arte e animação."
+      },
+      {
+        "parte": "Slide 4",
+        "texto": "Como começar na área?\n\n1. Estude fundamentos de UI/UX e design de interação\n2. Domine ferramentas de vetor e modelagem/animação\n3. Entenda a psicologia do jogador e retenção",
+        "visual": "Pessoa estudando design em um monitor ultrawide com software aberto."
+      },
+      {
+        "parte": "Slide 5",
+        "texto": "O mercado está em expansão!\n\nCada vez mais estúdios buscam profissionais capazes de unir criatividade visual e mecânicas de jogos envolventes.\n\nQuer saber mais? Leia o artigo completo no Clube do Design.",
+        "visual": "Tela final com chamada para ação e estilo visual consistente com a identidade do perfil."
+      }
+    ],
+    "legenda": "O mercado de jogos online e cassinos ao vivo está em forte expansão, abrindo um campo gigantesco para designers gráficos, de UI/UX e motion designers! 🎮✨\n\nNo artigo recente do Clube do Design, eles explicam o que é o game design aplicado a esse universo (como o sucesso do Crazy Time) e como você pode dar os primeiros passos para desenvolver seus próprios projetos.\n\nJá pensou em criar interfaces e experiências para essa indústria? Conta aqui nos comentários!\n\n🔗 Quer ler o artigo completo? O link está nos meus Stories ou acesse clube.design\n\n#design #gamedesign #uiux #designgrafico #dicadedesign #mercadodetrabalho",
+    "hashtags": "#design #gamedesign #uiux #designgrafico #dicadedesign #mercadodetrabalho",
+    "id": "rs-f8fbf8735d",
+    "fonte": "Clube do Design (BR)",
+    "link_original": "https://clube.design/o-que-e-e-como-comecar-no-universo-de-design-de-jogos-online/",
+    "imagem_ref": "",
+    "criado_em": "2027-01-02 04:46 UTC"
+  },
+  {
+    "titulo_interno": "Análise de Branding: O Redesenho da Água Luso pela Bulletproof",
+    "categoria": "Branding & Marcas",
+    "formato": "Carrossel",
+    "gancho_capa": "Tradição e modernidade no novo design da Água Luso",
+    "roteiro": [
+      {
+        "parte": "Slide 1 (Capa)",
+        "texto": "Tradição e modernidade no novo design da Água Luso",
+        "visual": "Mockup limpo e elegante da nova garrafa de Água Luso em fundo neutro."
+      },
+      {
+        "parte": "Slide 2",
+        "texto": "O escritório Bulletproof assumiu o desafio de atualizar a identidade visual da icônica marca portuguesa de água Luso.",
+        "visual": "Foto em close-up dos detalhes da nova embalagem e rótulo."
+      },
+      {
+        "parte": "Slide 3",
+        "texto": "O conceito principal: 'Topless but classy'. A marca removeu elementos excessivos para destacar a pureza e a herança do produto.",
+        "visual": "Comparação visual de elementos removidos vs. mantidos na nova identidade."
+      },
+      {
+        "parte": "Slide 4",
+        "texto": "O resultado une o peso histórico da marca com um acabamento artesanal e moderno, ideal para o mercado atual.",
+        "visual": "Detalhe da tipografia aplicada no rótulo da garrafa."
+      },
+      {
+        "parte": "Slide 5",
+        "texto": "Menos ruído na gôndola, mais sofisticação. O que você achou desse redesenho? Comente abaixo!",
+        "visual": "Garrafa em destaque com elementos gráficos de branding ao fundo."
+      }
+    ],
+    "legenda": "O escritório Bulletproof assina a nova identidade da clássica marca portuguesa Água Luso.\n\nCom o conceito 'Topless but classy', o projeto equilibra o peso da herança histórica com uma estética moderna, limpa e artesanal.\n\nRemover excessos para valorizar o produto na gôndola foi a grande sacada desse redesign.\n\nO que você achou dessa transformação? Deixe sua opinião nos comentários!\n\n#branding #identidadevisual #designgrafico #embalagem #agualuso",
+    "hashtags": "#branding #identidadevisual #designgrafico #embalagem #agualuso",
+    "id": "rs-3bb04a92cd",
+    "fonte": "BP&O",
+    "link_original": "https://bpando.org/2026/12/31/bulletproof-luso-portuguese-water-brand-heritage-topless-classy/",
+    "imagem_ref": "https://bpando.org/wp-content/uploads/luso-bulletproof-brand-identity-design-bpo-review-wordmark-logo-packaging-1024x576.avif",
+    "criado_em": "2027-01-02 04:46 UTC"
+  },
+  {
+    "titulo_interno": "Bastidores de Branding: Cirencester Music Academy",
+    "categoria": "Branding & Marcas",
+    "formato": "Carrossel",
+    "gancho_capa": "Como nasceu a identidade desta escola de música",
+    "roteiro": [
+      {
+        "parte": "Slide 1 (Capa)",
+        "texto": "Como nasceu a identidade visual de uma nova escola de música",
+        "visual": "Mockup limpo e elegante da logo aplicada na fachada ou sinalização de uma loja moderna."
+      },
+      {
+        "parte": "Slide 2",
+        "texto": "O projeto começou com um pedido real: criar do zero a marca para a Cirencester Music Academy, uma escola de música e loja de instrumentos no Reino Unido.",
+        "visual": "Foto em estilo de rascunhos iniciais e anotações de design em cima de uma mesa de madeira."
+      },
+      {
+        "parte": "Slide 3",
+        "texto": "Um bom design de logotipo precisa traduzir a essência do negócio logo no primeiro contato com o cliente.",
+        "visual": "Close em detalhes de vetorização e formas geométricas no Illustrator."
+      },
+      {
+        "parte": "Slide 4",
+        "texto": "O processo envolveu alinhar a paixão pela música com um visual moderno, versátil e pronto para o digital e o físico.",
+        "visual": "Grade de construção da marca (grid) mostrando proporção e alinhamento."
+      },
+      {
+        "parte": "Slide 5",
+        "texto": "Quer ver mais detalhes desse case do Logo Geek? O link completo com os bastidores está nos meus Stories.",
+        "visual": "Mockup do logotipo aplicado em materiais de papelaria, como cartões ou sacolas."
+      }
+    ],
+    "legenda": "Já parou para pensar em como nasce a identidade visual de um negócio local do zero?\n\nO portal Logo Geek trouxe os bastidores da criação da marca da Cirencester Music Academy, uma nova escola de música e loja de instrumentos.\n\nMais do que desenhar um símbolo bonito, o desafio foi traduzir a essência musical em uma marca versátil, moderna e pronta para funcionar tanto no digital quanto na fachada física.\n\nQuer conferir o case completo e entender o processo por trás da criação? Clica no link dos Stories que eu deixei a matéria completa lá!\n\nMe conta aqui nos comentários: qual foi o projeto de branding mais desafiador que você já pegou para fazer?",
+    "hashtags": "#branding #identidadevisual #designgrafico #logodesign #portfoliodedesign #samsenadesigner",
+    "id": "rs-aa5240f3f9",
+    "fonte": "Logo Geek",
+    "link_original": "https://logogeek.uk/logo-design/behind-the-scenes-cirencester-music-academy/",
+    "imagem_ref": "",
+    "criado_em": "2027-01-02 04:46 UTC"
+  },
+  {
+    "titulo_interno": "Como retomar o controle do seu feed nas redes sociais",
+    "categoria": "Ferramentas IA",
+    "formato": "Carrossel",
+    "gancho_capa": "Cansado do seu feed? Retome o controle agora.",
+    "roteiro": [
+      {
+        "parte": "Slide 1 (Capa)",
+        "texto": "Como retomar o controle do seu feed (sem sair das redes sociais)",
+        "visual": "Design minimalista com tipografia forte, cores contrastantes e elementos gráficos remetindo a telas de smartphones."
+      },
+      {
+        "parte": "Slide 2",
+        "texto": "Sair das redes sociais parece fácil na teoria, mas na prática é difícil. Se você está cansado do algoritmo atual, não precisa deletar tudo.",
+        "visual": "Ilustração vetorial de uma pessoa segurando um celular com ícones de redes sociais flutuando."
+      },
+      {
+        "parte": "Slide 3",
+        "texto": "O primeiro passo é fazer uma limpeza radical: deixe de seguir contas que não agregam e mute o que gera ruído desnecessário.",
+        "visual": "Mockup de interface mostrando um botão de 'Deixar de seguir' ou 'Silenciar' em destaque."
+      },
+      {
+        "parte": "Slide 4",
+        "texto": "Ensine o algoritmo do seu jeito: interaja apenas com o conteúdo que realmente importa para o seu trabalho, estudo e interesses reais.",
+        "visual": "Gráfico simples ou ícones mostrando curtas interações positivas (salvar, compartilhar)."
+      },
+      {
+        "parte": "Slide 5",
+        "texto": "A próxima evolução das redes sociais coloca o controle de volta nas mãos do usuário. Use a tecnologia a seu favor, e não o contrário.",
+        "visual": "Design mostrando engrenagens sutis integradas a uma interface de feed limpa e organizada."
+      }
+    ],
+    "legenda": "Sair das redes sociais é mais fácil falar do que fazer.\n\nMas se você está cansado do seu feed atual e ainda não quer abandonar as plataformas completamente, existem passos práticos que você pode tomar hoje mesmo para recuperar o controle.\n\nO segredo é parar de ser apenas um consumidor passivo e treinar o algoritmo para trabalhar a seu favor.\n\nConta aqui nos comentários: qual rede social está mais difícil de aturar o feed hoje em dia?\n\n#redessociais #algoritmo #produtividade #marketingdigital #samsenadesigner",
+    "hashtags": "#redessociais #algoritmo #produtividade #marketingdigital #samsenadesigner",
+    "id": "rs-406938666e",
+    "fonte": "TechCrunch AI",
+    "link_original": "https://techcrunch.com/2027/01/01/social-medias-next-evolution-user-controlled-algorithms/",
+    "imagem_ref": "",
+    "criado_em": "2027-01-02 04:46 UTC"
+  },
+  {
     "titulo_interno": "Os melhores prompts e dicas de IA do Google para 2026",
     "categoria": "Ferramentas IA",
     "formato": "Reels",
@@ -2013,440 +2398,5 @@
     "link_original": "https://techcrunch.com/2026/12/30/how-to-turn-off-ai-in-your-google-docs/",
     "imagem_ref": "",
     "criado_em": "2026-12-31 04:55 UTC"
-  },
-  {
-    "titulo_interno": "Os carros mais lidos do Design Milk em 2026",
-    "categoria": "Branding & Marcas",
-    "formato": "Carrossel",
-    "gancho_capa": "O design automotivo que parou a internet em 2026",
-    "roteiro": [
-      {
-        "parte": "Slide 1 (Capa)",
-        "texto": "O design automotivo que parou a internet em 2026",
-        "visual": "Render 3D futurista e minimalista de um carro elétrico em tom pastel à beira-mar."
-      },
-      {
-        "parte": "Slide 2",
-        "texto": "O Design Milk revelou os 5 carros mais lidos do ano. E o foco total foi em ousadia, proporção e nostalgia moderna.",
-        "visual": "Mockup de tela de celular mostrando o artigo do Design Milk com tipografia limpa."
-      },
-      {
-        "parte": "Slide 3",
-        "texto": "Destaque 1: Um Porsche elétrico em escala de quatro quintos. Menor, agressivo e focado na pureza da forma clássica.",
-        "visual": "Close no perfil lateral de um carro esportivo compacto com linhas aerodinâmicas marcantes."
-      },
-      {
-        "parte": "Slide 4",
-        "texto": "Destaque 2: Uma picape com paleta de cores inspirada na Crayola. Brincando com o lúdico e o industrial no mesmo produto.",
-        "visual": "Picape moderna com pintura em cores vibrantes e acabamento fosco."
-      },
-      {
-        "parte": "Slide 5",
-        "texto": "Destaque 3: Um Fiat feito sob medida para o litoral. Minimalismo funcional pensado exclusivamente para o estilo de vida costeiro.",
-        "visual": "Carro compacto estilo retrô estacionado em uma estrada de terra perto da praia."
-      },
-      {
-        "parte": "Slide 6",
-        "texto": "O que a gente aprende? O design de produto e automotivo está cada vez mais corajoso, unindo nostalgia e proporções inesperadas.",
-        "visual": "Grid com os três conceitos de carros lado a lado em fundo neutro."
-      },
-      {
-        "parte": "Slide 7",
-        "texto": "Qual desses conceitos você teria na sua garagem? Comenta aqui embaixo! 👇",
-        "visual": "Tela final com branding discreto @samsena.designer e ícones de curtir e comentar."
-      }
-    ],
-    "legenda": "O Design Milk divulgou a lista com os projetos automotivos que mais chamaram atenção do público em 2026 — e o resultado prova que o design ousado veio para ficar. \n\nTivemos desde um Porsche elétrico reduzido a quatro quintos do tamanho original até uma picape com cores dignas de caixa de giz de cera e um Fiat focado na estética praiana.\n\nPara nós, designers, o mais legal é ver como proporções inusitadas e paletas de cores fora do padrão conseguem capturar a atenção e gerar desejo imediato.\n\nQual desses conceitos faz mais o seu estilo? Comenta aqui embaixo!\n\n#branding #designindustrial #designautomotivo #inovacao #designgrafico #samsena",
-    "hashtags": "#branding #designindustrial #designautomotivo #inovacao #designgrafico #samsena",
-    "id": "rs-ac3991c34d",
-    "fonte": "Design Milk",
-    "link_original": "https://design-milk.com/most-read-car-stories-2026/",
-    "imagem_ref": "https://design-milk.com/images/2026/10/garage-italia-fiat-1500x814.png",
-    "criado_em": "2026-12-31 04:55 UTC"
-  },
-  {
-    "titulo_interno": "Análise das Melhores Identidades Visuais de 2026 segundo o BP&O",
-    "categoria": "Branding & Marcas",
-    "formato": "Carrossel",
-    "gancho_capa": "O melhor do Branding mundial em 2026",
-    "roteiro": [
-      {
-        "parte": "Slide 1 (Capa)",
-        "texto": "O melhor do Branding mundial em 2026 segundo o BP&O",
-        "visual": "Design minimalista e elegante com tipografia moderna, mostrando colagem rápida de logotipos conceituais."
-      },
-      {
-        "parte": "Slide 2",
-        "texto": "O renomado portal BP&O selecionou seus 10 projetos favoritos de identidade visual do ano. Vamos aos destaques que todo designer precisa conhecer.",
-        "visual": "Fundo limpo com destaque em destaque para o selo 'BP&O Favourites 2026'."
-      },
-      {
-        "parte": "Slide 3",
-        "texto": "Destaque 1: Marblex, criado pela Koto. Um projeto de branding robusto e focado no futuro.",
-        "visual": "Mockup moderno de identidade visual tecnológica, estilo dash ou aplicativo, criado pela Koto."
-      },
-      {
-        "parte": "Slide 4",
-        "texto": "Destaque 2: HotDog, desenvolvido pela SMLXL. Minimalismo e ousadia tipográfica na mesma identidade.",
-        "visual": "Apresentação de embalagem e tipografia marcante com identidade visual contemporânea."
-      },
-      {
-        "parte": "Slide 5",
-        "texto": "Destaque 3: Evil Ray (por Seachange) e Gaptooth Soda (por Saint Urbain). Conceito e personalidade aplicados na prática.",
-        "visual": "Imagens de rótulos e latas de soda com design editorial e ilustrações conceituais."
-      },
-      {
-        "parte": "Slide 6",
-        "texto": "O que esses projetos têm em comum? Consistência conceitual, tipografias fortes e sistemas visuais altamente adaptáveis.",
-        "visual": "Gráfico simples de tópicos listando 'Conceito', 'Tipografia' e 'Adaptabilidade'."
-      },
-      {
-        "parte": "Slide 7",
-        "texto": "Qual dessas marcas você testaria no seu portfólio? Salve este post e comente qual seu estilo favorito!",
-        "visual": "Call to action claro com ícones de salvar e compartilhar."
-      }
-    ],
-    "legenda": "O portal BP&O acabou de divulgar sua lista com as 10 melhores identidades visuais de 2026, reunindo projetos de peso criados por agências renomadas.\n\nNomes como Koto (com Marblex), SMLXL (com HotDog), Seachange e Saint Urbain mostram para onde o design de marcas está caminhando: sistemas visuais fortes, tipografias marcantes e muita personalidade no packaging.\n\nAnalisar referências internacionais como essas é essencial para elevar o nível dos seus projetos de branding.\n\n💬 Qual estilo de identidade visual você mais usa nos seus projetos? Conta aqui nos comentários!\n\n🔗 Quer conferir a lista completa? O link original do BP&O está nos meus Stories.\n\n#branding #identidadevisual #designgrafico #designdeembalagem #portfólio",
-    "hashtags": "#branding #identidadevisual #designgrafico #webdesign #inteligenciaartificial",
-    "id": "rs-0704f12f53",
-    "fonte": "BP&O",
-    "link_original": "https://bpando.org/2026/12/30/best-branding-2026/",
-    "imagem_ref": "https://bpando.org/wp-content/uploads/best-branding-of-2026-bpo-ten-favourites-1024x682.jpg",
-    "criado_em": "2026-12-31 04:55 UTC"
-  },
-  {
-    "titulo_interno": "Análise de Rebranding: Eyebeam por Mother Design",
-    "categoria": "Branding & Marcas",
-    "formato": "Carrossel",
-    "gancho_capa": "A identidade visual que muda de forma",
-    "roteiro": [
-      {
-        "parte": "Slide 1 (Capa)",
-        "texto": "A identidade visual que se distorce e se adapta",
-        "visual": "Mockup tipográfico mostrando o logotipo geometricamente esticado em diferentes frames, fundo minimalista."
-      },
-      {
-        "parte": "Slide 2",
-        "texto": "O que é o Eyebeam? Fundado em 1998 por John S. Johnson, começou como um experimento na interseção entre arte e tecnologia.",
-        "visual": "Linha do tempo limpa ou foto de arquivo estilizada com tom futurista."
-      },
-      {
-        "parte": "Slide 3",
-        "texto": "O desafio da Mother Design: Criar uma marca que refletisse essa essência mutável, conectando inovação, arte digital e tecnologia.",
-        "visual": "Paleta de cores sóbria em contraste com formas geométricas flexíveis em vetor."
-      },
-      {
-        "parte": "Slide 4",
-        "texto": "A solução: Um wordmark geométrico que faz morphing, esticando-se em frames que se adaptam perfeitamente a diferentes mídias e conteúdos.",
-        "visual": "Gráfico sequencial mostrando o logotipo se transformando em três estados diferentes."
-      },
-      {
-        "parte": "Slide 5",
-        "texto": "O resultado é um sistema vivo e dinâmico, que foge do estático e traduz visualmente a evolução constante da tecnologia.",
-        "visual": "Aplicações da marca em mídias digitais, cartazes e protótipos de interfaces."
-      },
-      {
-        "parte": "Slide 6",
-        "texto": "Branding não é só um logotipo fixo. É criar sistemas adaptáveis que contam histórias. O que você achou dessa identidade? Comente aqui embaixo!",
-        "visual": "Call to action com fundo em destaque e espaço para comentários."
-      }
-    ],
-    "legenda": "Já pensou em criar uma identidade visual que literalmente muda de forma?\n\nA Mother Design desenvolveu um rebranding incrível para o Eyebeam, transformando o logotipo geométrico em um sistema que faz 'morphing', adaptando-se perfeitamente aos universos da arte e da tecnologia.\n\nFundado em 1998, o Eyebeam precisava de uma marca que refletisse sua essência mutável e inovadora. O resultado é um sistema dinâmico que foge do padrão estático.\n\nO que você acha de identidades visuais dinâmicas assim? Deixe sua opinião nos comentários!\n\n#branding #identidadevisual #designgrafico #motherdesign #designbranding",
-    "hashtags": "#branding #identidadevisual #designgrafico #motherdesign #designbranding",
-    "id": "rs-87316db853",
-    "fonte": "Abduzeedo",
-    "link_original": "https://abduzeedo.com/eyebeam-morphing-brand-identity-mother-design/",
-    "imagem_ref": "https://cms.abduzeedo.com/sites/default/files/originals/hero_eyebeam-mother-design.jpg",
-    "criado_em": "2026-12-31 04:55 UTC"
-  },
-  {
-    "titulo_interno": "Spotify Wrapped no Design e Publicidade",
-    "categoria": "Branding & Marcas",
-    "formato": "Carrossel",
-    "gancho_capa": "Sua retrospectiva de publicidade virou um Wrapped!",
-    "roteiro": [
-      {
-        "parte": "Slide 1 (Capa)",
-        "texto": "Sua retrospectiva de publicidade virou um Wrapped!",
-        "visual": "Fundo estilo Spotify Wrapped com tipografia forte e moderna nas cores verde e preto."
-      },
-      {
-        "parte": "Slide 2",
-        "texto": "O Wrapped 2026 chegou. Mas em vez de músicas, a trilha sonora foi: 'Tem como subir isso pra ontem?'",
-        "visual": "Mockup de player de música minimalista com o texto como se fosse o nome da faixa."
-      },
-      {
-        "parte": "Slide 3",
-        "texto": "A ideia é transformar frases clássicas de reuniões, prazos apertados e campanhas do ano em um carrossel de 15 cards com muito humor e identidade visual.",
-        "visual": "Layout dividido mostrando cards coloridos com frases típicas de agência."
-      },
-      {
-        "parte": "Slide 4",
-        "texto": "O passo a passo: 1. Colete as frases mais marcantes do ano com clientes e equipe. 2. Aplique a estética visual que imita a famosa retrospectiva.",
-        "visual": "Interface gráfica simulando a organização de ideias ou post-its digitais."
-      },
-      {
-        "parte": "Slide 5",
-        "texto": "Quer o prompt exato para criar esse carrossel no seu perfil? Comenta 'WRAPPED' aqui embaixo que eu te envio!",
-        "visual": "Tela final com chamada para ação destacada e elementos gráficos de design."
-      }
-    ],
-    "legenda": "O fenômeno do Spotify Wrapped invadiu a publicidade e o design!\n\nEm vez de listar as músicas mais ouvidas do ano, a ideia é usar a mesma identidade visual icônica para zoar os bastidores da profissão: prazos apertados, reuniões que poderiam ser e-mails e frases icônicas de clientes.\n\nÉ uma forma criativa, leve e super engajadora de fechar o ano no feed.\n\n💡 Quer o prompt e o passo a passo para montar esse carrossel com a sua cara?\n\nComenta 'WRAPPED' aqui nos comentários que eu te mando os detalhes!\n\n#designgrafico #publicidade #direcaodearte #socialmedia #samsena",
-    "hashtags": "#branding #identidadevisual #designgrafico #webdesign #inteligenciaartificial",
-    "id": "rs-5cd51d254b",
-    "fonte": "Portal Publicitário - Redes Sociais (BR)",
-    "link_original": "https://portalpublicitario.com.br/spotify-wrapped-2026-retrospectiva-trabalho/",
-    "imagem_ref": "https://portalpublicitario.com.br/wp-content/uploads/2026/12/spotify-wrapped-2026-prompts-passo-passo-2td6.webp",
-    "criado_em": "2026-12-31 04:56 UTC"
-  },
-  {
-    "titulo_interno": "O que a antropologia explica sobre a nossa atenção",
-    "categoria": "Branding & Marcas",
-    "formato": "Carrossel",
-    "gancho_capa": "Como a nossa atenção molda o design atual",
-    "roteiro": [
-      {
-        "parte": "Slide 1 (Capa)",
-        "texto": "Como a nossa atenção molda o design atual",
-        "visual": "Design minimalista com tipografia forte em destaque, fundo escuro e elementos de interface desfocados."
-      },
-      {
-        "parte": "Slide 2",
-        "texto": "No episódio 83 do Naruhodo Entrevista, Leticia Cesarino traz uma aula sobre como consumimos conteúdo e nos relacionamos com as plataformas.",
-        "visual": "Layout limpo com citação em destaque e foto estilizada da convidada ou ícone de podcast."
-      },
-      {
-        "parte": "Slide 3",
-        "texto": "Para quem cria marcas, interfaces ou conteúdo visual, entender o comportamento humano não é opcional — é a base de tudo.",
-        "visual": "Ícones minimalistas representando conexões, cérebro e design gráfico."
-      },
-      {
-        "parte": "Slide 4",
-        "texto": "A forma como a informação é distribuída hoje exige dos designers soluções muito mais dinâmicas e adaptadas à escassez de tempo.",
-        "visual": "Gráfico abstrato mostrando fluxo de dados e atenção."
-      },
-      {
-        "parte": "Slide 5",
-        "texto": "Quer projetar marcas e interfaces melhores? Comece entendendo para onde vai o foco do seu usuário. Ouça o episódio completo no B9.",
-        "visual": "Card final com chamada para ação, logo sutil e indicação de salvamento."
-      }
-    ],
-    "legenda": "Você já parou para pensar em como a sua atenção é disputada a cada segundo?\n\nNo episódio 83 do Naruhodo Entrevista, a conversa com Leticia Cesarino traz reflexões profundas sobre o comportamento contemporâneo e a nossa relação com as mídias.\n\nPara quem trabalha com design, branding e criação, absorver esse tipo de repertório muda completamente a forma de projetar experiências e identidades visuais.\n\nVai lá conferir no portal do B9 e depois me conta: qual foi o último insight que mudou a forma como você cria?\n\n#branding #designgrafico #comportamento #estrategia #samsenadesigner",
-    "hashtags": "#branding #designgrafico #comportamento #estrategia #samsenadesigner #b9 #naruhodo",
-    "id": "rs-6ad10ff0f8",
-    "fonte": "B9 (BR)",
-    "link_original": "https://www.b9.com.br/naruhodo/naruhodo-entrevista-83-leticia-cesarino/",
-    "imagem_ref": "https://storage.ghost.io/c/b8/a4/b8a4ba23-e08d-42f7-b459-b1bcab5b8867/content/images/2026/12/naruhodo-entrevista-capa-retangulo-83.png",
-    "criado_em": "2026-12-31 04:56 UTC"
-  },
-  {
-    "titulo_interno": "FBI investiga roubo de código do Gemini da Google",
-    "categoria": "Ferramentas IA",
-    "formato": "Reels",
-    "gancho_capa": "FBI investiga roubo de código do Gemini da Google!",
-    "roteiro": [
-      {
-        "parte": "Cena 1 (0-3s)",
-        "texto": "O FBI entrou no caso: código do Google Gemini foi roubado!",
-        "visual": "Samuel Sena na tela falando sério com prints da notícia ao fundo ou efeito de glitch"
-      },
-      {
-        "parte": "Cena 2 (3-7s)",
-        "texto": "Segundo o Financial Times, hackers conseguiram extrair códigos de dois modelos recém-lançados da inteligência artificial do Google.",
-        "visual": "Gráficos na tela simulando invasão e o logo do Google Gemini"
-      },
-      {
-        "parte": "Cena 3 (7-12s)",
-        "texto": "A gigante de tecnologia está trabalhando diretamente com a agência federal para investigar a extensão do vazamento dos novos modelos.",
-        "visual": "Texto em destaque na tela: 'Investigação em andamento'"
-      },
-      {
-        "parte": "Cena 4 (12-15s)",
-        "texto": "Isso acende um alerta gigante sobre a segurança no desenvolvimento de IAs. Me siga para não perder os próximos capítulos.",
-        "visual": "Samuel Sena apontando para o botão de seguir na tela"
-      }
-    ],
-    "legenda": "O buraco é mais embaixo.\n\nO FBI está investigando oficialmente o ataque cibernético contra o Google que resultou no roubo de códigos de dois modelos recentes do Gemini AI.\n\nA informação foi revelada pelo Financial Times, confirmando que a empresa está colaborando com a agência para apurar os danos e a extensão do que foi levado.\n\nÀ medida que as IAs avançam, a segurança dos códigos-fonte se torna o maior desafio da indústria.\n\nO que você acha dessa história toda? Comenta aqui embaixo.\n\n#inteligenciaartificial #googlegemini #cybersecurity #tecnologia #noticias",
-    "hashtags": "#inteligenciaartificial #googlegemini #cybersecurity #tecnologia #noticias",
-    "id": "rs-faf6d90829",
-    "fonte": "The Verge AI",
-    "link_original": "https://www.theverge.com/tech/1063534/google-gemini-hydrogen-carbon-ai-code-theft-fbi",
-    "imagem_ref": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/04/STK255_Google_Gemini_B_474198.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100",
-    "criado_em": "2026-12-31 04:56 UTC"
-  },
-  {
-    "titulo_interno": "Novo arquivo de design que dá crédito a todos os criadores",
-    "categoria": "Web Design",
-    "formato": "Carrossel",
-    "gancho_capa": "O fim do design anônimo na web?",
-    "roteiro": [
-      {
-        "parte": "Slide 1 (Capa)",
-        "texto": "O fim do design anônimo na web?",
-        "visual": "Mockup moderno de um site minimalista escuro mostrando interfaces de alta qualidade, com tipografia forte em destaque."
-      },
-      {
-        "parte": "Slide 2",
-        "texto": "Conheça o Memorables: um novo arquivo de design que seleciona manualmente sites, interfaces, motion design e tipografia.",
-        "visual": "Interface limpa de um site de curadoria de design, destacando diferentes categorias criativas."
-      },
-      {
-        "parte": "Slide 3",
-        "texto": "O grande diferencial: ele nomeia cada criador por trás de cada peça. Chega de créditos perdidos no portfólio.",
-        "visual": "Detalhe de um projeto mostrando avatares e nomes dos designers, desenvolvedores e tipógrafos responsáveis."
-      },
-      {
-        "parte": "Slide 4",
-        "texto": "Além disso, a plataforma agora conta com um conector próprio que permite que assistentes de IA busquem referências direto no arquivo.",
-        "visual": "Ícone de IA conectado a um banco de dados de design, estilo vetor minimalista em cores vibrantes."
-      },
-      {
-        "parte": "Slide 5",
-        "texto": "Uma ferramenta poderosa tanto para valorizar quem executa quanto para quem busca referências de alto nível.",
-        "visual": "Tela dividida mostrando navegação fluida em dispositivos móveis e desktop."
-      },
-      {
-        "parte": "Slide 6",
-        "texto": "O que você acha de plataformas que dao crédito nominal a todo o time de criação? Comente aqui embaixo! 👇",
-        "visual": "Fundo escuro com a pergunta em destaque e elementos gráficos sutis de interface."
-      }
-    ],
-    "legenda": "O reconhecimento no design acaba de ganhar um aliado de peso.\n\nO Memorables é um novo arquivo de design que faz uma curadoria manual de sites, interfaces, motion design e tipografia — mas com um detalhe fundamental: ele nomeia cada criador envolvido no projeto.\n\nAlém de valorizar quem realmente faz o trabalho acontecer, a plataforma agora integrou um conector que permite que assistentes de IA busquem referências diretamente no seu arquivo.\n\nÉ inspiração de alto nível combinada com valorização profissional e tecnologia.\n\nJá conhecia a iniciativa? Me conta nos comentários o que você acha de plataformas focadas em dar créditos nominais aos criadores. 💬\n\n#webdesign #designgrafico #uiux #referencias #diretodearte #portfólio",
-    "hashtags": "#webdesign #designgrafico #uiux #referencias #diretodearte #portfólio #samsenadesigner",
-    "id": "rs-f2862a61b7",
-    "fonte": "Webdesigner Depot",
-    "link_original": "https://webdesignerdepot.com/memorables-credited-design-archive/?utm_source=rss&utm_medium=feed&utm_campaign=latest-stories",
-    "imagem_ref": "https://d3tamksjp7q04h.cloudfront.net/2026/12/30-memorables/cover.jpg",
-    "criado_em": "2026-12-31 04:56 UTC"
-  },
-  {
-    "titulo_interno": "O melhor design do ano não estava nas telas",
-    "categoria": "Branding & Marcas",
-    "formato": "Carrossel",
-    "gancho_capa": "O melhor design do ano não estava em telas.",
-    "roteiro": [
-      {
-        "parte": "Slide 1 (Capa)",
-        "texto": "O melhor design do ano não estava em telas.",
-        "visual": "Foto em primeiro plano de uma embalagem física texturizada ou sinalização urbana minimalista. Prompt: Minimalist physical packaging design in real world setting, moody lighting, highly detailed."
-      },
-      {
-        "parte": "Slide 2",
-        "texto": "Com tanta IA e foco em mídias digitais, o design que realmente marcou o ano precisava ser visto presencialmente.",
-        "visual": "Designers trabalhando com protótipos físicos, maquetes de papel e amostras de materiais."
-      },
-      {
-        "parte": "Slide 3",
-        "texto": "A lição para nós, designers: o mundo físico exige tato, escala, textura e uma presença que nenhuma tela de alta resolução substitui.",
-        "visual": "Close em mãos tocando um papel especial com acabamento em hot stamping."
-      },
-      {
-        "parte": "Slide 4",
-        "texto": "Criar marcas e projetos pensando apenas no digital está limitando o seu impacto no mundo real.",
-        "visual": "Comparação dividida: um mockup de app à esquerda e um produto físico real à direita."
-      },
-      {
-        "parte": "Slide 5",
-        "texto": "Como aplicar isso? Pense em embalagens, impressos, sinalização e experiências tangíveis desde o rascunho do projeto.",
-        "visual": "Mockup limpo de identidade visual impresso sobre uma mesa de madeira."
-      },
-      {
-        "parte": "Slide 6",
-        "texto": "O design memorável habita o espaço físico. Você tem saído da tela na hora de criar?\n\nSalva esse post para refletir no seu próximo projeto.",
-        "visual": "Arte tipográfica limpa com a pergunta central e ícone de salvamento."
-      }
-    ],
-    "legenda": "Com o avanço absurdo das telas e da inteligência artificial, é fácil cair na armadilha de criar pensando apenas no formato digital.\n\nMas o melhor design do ano passado nos lembrou de algo essencial: a experiência física ainda tem um poder insubstituível.\n\nTextura, escala, materiais reais e presença tangível mudam a forma como as pessoas interagem com uma marca.\n\nE você? Tem projetado pensando apenas no feed do Instagram ou está criando experiências para o mundo real?\n\nMe conta aqui nos comentários.\n\n#branding #identidadevisual #designgrafico #experienciadeusuario #designfisico",
-    "hashtags": "#branding #identidadevisual #designgrafico #experienciadeusuario #designfisico",
-    "id": "rs-7284b6cf1d",
-    "fonte": "Creative Bloq",
-    "link_original": "https://www.creativebloq.com/news/the-best-designs-i-saw-this-year-werent-on-screens-and-we-can-all-learn-something-from-that",
-    "imagem_ref": "https://cdn.mos.cms.futurecdn.net/uU7TKd2zSpwQEyfbdTMRTR-1920-80.jpg",
-    "criado_em": "2026-12-30 23:19 UTC"
-  },
-  {
-    "titulo_interno": "Análise da Zanara: Mascote da Copa 2027",
-    "categoria": "Branding & Marcas",
-    "formato": "Carrossel",
-    "gancho_capa": "Conheça a Zanara, mascote da Copa 2027!",
-    "roteiro": [
-      {
-        "parte": "Slide 1 (Capa)",
-        "texto": "Conheça a Zanara, mascote da Copa 2027!",
-        "visual": "Imagem de destaque da Zanara, a arara da Mata Atlântica, em alta qualidade com fundo verde."
-      },
-      {
-        "parte": "Slide 2",
-        "texto": "Apresentada pela craque Marta, a personagem foi revelada como a nova identidade oficial do torneio de 2027.",
-        "visual": "Foto ou ilustração temática da arara com elementos visuais que remetam ao futebol brasileiro."
-      },
-      {
-        "parte": "Slide 3",
-        "texto": "Inspirada na fauna brasileira, a arara da Mata Atlântica traz forte apelo visual, cultural e ecológico para a marca do evento.",
-        "visual": "Close no rosto da mascote destacando as cores vibrantes e traços do design."
-      },
-      {
-        "parte": "Slide 4",
-        "texto": "A estratégia de branding inclui presença garantida tanto no ambiente digital quanto em ativações físicas durante o torneio.",
-        "visual": "Mockup de exibições digitais e físicas da mascote em telões e produtos oficiais."
-      },
-      {
-        "parte": "Slide 5",
-        "texto": "O que você achou do design da nova mascote? Deixe sua opinião nos comentários!",
-        "visual": "Tela de encerramento com identidade visual minimalista e chamada para ação."
-      }
-    ],
-    "legenda": "A Copa de 2027 já tem cara nova!\n\nZanara, uma arara da Mata Atlântica, foi apresentada por ninguém menos que a Marta como a mascote oficial do torneio.\n\nAlém de representar a rica biodiversidade brasileira, a personagem foi pensada estrategicamente para marcar presença tanto no digital quanto fisicamente nas ativações da Copa.\n\nO que você achou da escolha e do design da mascote? Comenta aqui embaixo!\n\nFonte: Portal Publicitário",
-    "hashtags": "#branding #identidadevisual #designgrafico #copa2027 #mascote #samsenadesigner",
-    "id": "rs-7d21544ce4",
-    "fonte": "Portal Publicitário - Design (BR)",
-    "link_original": "https://portalpublicitario.com.br/mascote-copa-feminina/",
-    "imagem_ref": "https://portalpublicitario.com.br/wp-content/uploads/2026/12/mascote-copa-feminina-km7u.webp",
-    "criado_em": "2026-12-30 23:20 UTC"
-  },
-  {
-    "titulo_interno": "O novo design das notas de Euro",
-    "categoria": "Branding & Marcas",
-    "formato": "Carrossel",
-    "gancho_capa": "O euro abandonou as pontes fictícias.",
-    "roteiro": [
-      {
-        "parte": "Slide 1 (Capa)",
-        "texto": "O euro aposentou as pontes inventadas. O que entrou no lugar?",
-        "visual": "Mockup limpo e moderno de uma nova nota de Euro ao fundo, com tipografia forte em destaque."
-      },
-      {
-        "parte": "Slide 2",
-        "texto": "Adeus, arquitetura imaginária.\n\nAs antigas notas de Euro usavam pontes genéricas que não existiam de verdade. O objetivo era não favorecer nenhum país específico da União Europeia.",
-        "visual": "Imagem dividida comparando o estilo antigo das notas de euro com foco na ponte ilustrada."
-      },
-      {
-        "parte": "Slide 3",
-        "texto": "O projeto vencedor.\n\nA série criada pelo Atelier Goppel-Toperngpong venceu um concurso gigante com 1.241 inscritos e liderou duas pesquisas públicas em toda a Europa.",
-        "visual": "Gráfico minimalista ou texto em destaque com o número '1.241' e o nome do atelier vencedor."
-      },
-      {
-        "parte": "Slide 4",
-        "texto": "Natureza e realidade.\n\nNo lugar das pontes inventadas, entraram rios reais, pássaros (como os abelharucos) e prédios de verdade que representam a identidade europeia.",
-        "visual": "Detalhe macro de uma ilustração realista de pássaro ou rio estilo cédula de dinheiro."
-      },
-      {
-        "parte": "Slide 5",
-        "texto": "Polêmica no design.\n\nNem todo mundo gostou. Na Itália, parte dos designers torceu o nariz para a escolha do novo design. Mudanças grandes sempre geram debate na comunidade criativa.",
-        "visual": "Ícone de contraste ou interface simulando comentários divididos sobre design."
-      },
-      {
-        "parte": "Slide 6",
-        "texto": "O que você acha dessa mudança?\n\nPrefere a segurança das pontes neutras ou a conexão com elementos reais da natureza e arquitetura? Deixe nos comentários.",
-        "visual": "Call to action limpa com identidade visual do perfil @samsena.designer."
-      }
-    ],
-    "legenda": "O euro mudou de cara! 💶\n\nDepois de anos usando pontes puramente fictícias e genéricas para evitar conflitos políticos entre os países da UE, o design das cédulas vai passar por uma grande reformulação.\n\nA série vencedora, criada pelo Atelier Goppel-Toperngpong, desbancou mais de 1.200 concorrentes e conquistou o público em pesquisas oficiais. Agora, entram elementos reais como rios, prédios e a fauna local — como os abelharucos.\n\nMas nem tudo foi consenso: na Itália, parte dos designers torceu o nariz para a nova proposta.\n\n💬 Conta aqui nos comentários: você prefere um design neutro e imaginário ou elementos reais da natureza e cultura nas cédulas?\n\n#branding #designgrafico #identidadevisual #euro #designdemarcas",
-    "hashtags": "#branding #designgrafico #identidadevisual #euro #design",
-    "id": "rs-a68eff852f",
-    "fonte": "Design Culture (BR)",
-    "link_original": "https://designculture.com.br/o-euro-aposentou-as-pontes-inventadas-no-lugar-entraram-rios-passaros-e-predios-de-verdade/",
-    "imagem_ref": "",
-    "criado_em": "2026-12-30 23:20 UTC"
   }
 ]
